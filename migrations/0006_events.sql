@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS events (
+ day TEXT NOT NULL,
+ name TEXT NOT NULL,
+ detail TEXT NOT NULL DEFAULT '',
+ locale TEXT NOT NULL DEFAULT '',
+ count INTEGER NOT NULL DEFAULT 0,
+ PRIMARY KEY (day, name, detail, locale)
+);

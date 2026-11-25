@@ -5,6 +5,8 @@ import { assignments } from '@/lib/homework';
 import { cookies } from 'next/headers';
 import { SESSION_COOKIE } from '@/lib/auth';
 import { allowTutorRequest } from '@/lib/ai-request-limit';
+import { recordEvent } from '@/lib/events';
+import { getScenario } from '@/lib/scenarios';
 export const runtime = 'nodejs';
 const unavailable = () => NextResponse.json({ error: 'Тьютор временно недоступен. Попробуйте позже; текст остаётся у вас.' }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
 export async function POST(request: Request) {
@@ -30,6 +32,8 @@ export async function POST(request: Request) {
    if(!response.ok){if([429,500,502,503,504,404].includes(response.status))continue;break;}
    const result=await response.json();const reply=result.choices?.[0]?.message?.content;
    if(typeof reply!=='string' || !reply.trim()){lastStatus=502;continue;}
+   if(input.mode==='homework') await recordEvent('homework_check',input.assignmentId,localeFromRequest(request));
+   else if(Number(input.turn)===1) await recordEvent('tutor_start',getScenario(input.role).id,localeFromRequest(request));
    return NextResponse.json({reply,provider:gemini?'Gemini':'OpenAI',model});
   }catch{lastStatus=504;}
  }

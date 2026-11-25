@@ -4,6 +4,7 @@ import { useState, type FormEvent } from 'react';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { useI18n } from '@/i18n/client';
 import { serverText } from '@/i18n/runtime';
+import { visitSource } from '@/lib/track';
 import { LEAD_COMMENT_MAX, leadCountries, leadLevels, leadSpheres } from '@/lib/lead-options';
 
 /** Landing-page survey: what German people need. Works without an account. */
@@ -22,7 +23,7 @@ export default function LeadForm() {
     try {
       const response = await fetch('/api/leads', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: field('email'), sphere: field('sphere'), level: field('level'), country: field('country'), comment: field('comment'), consent: form.get('consent') === 'on', website: field('website') }),
+        body: JSON.stringify({ email: field('email'), sphere: field('sphere'), level: field('level'), country: field('country'), comment: field('comment'), consent: form.get('consent') === 'on', website: field('website'), source: visitSource() }),
       });
       if (!response.ok) throw new Error(serverText((await response.json().catch(() => ({}))).error, s.failed));
       setDone(true);

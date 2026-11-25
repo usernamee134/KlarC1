@@ -5,6 +5,7 @@ import { authFailure, authInput, authResponse } from '@/lib/auth-http';
 import { verifiedClientIp } from '@/lib/client-ip';
 import { d1Query } from '@/lib/d1';
 import { isBot, parseLead, upsertLeadParams, upsertLeadSql } from '@/lib/leads';
+import { recordEvent } from '@/lib/events';
 
 export const runtime = 'nodejs';
 
@@ -17,6 +18,7 @@ export async function POST(request: Request) {
     const lead = parseLead(input);
     requireD1();
     await d1Query(upsertLeadSql, upsertLeadParams(lead, localeFromRequest(request), Date.now()));
+    await recordEvent('lead', input.source, localeFromRequest(request));
     return authResponse({ ok: true }, 202);
   } catch (error) { return authFailure(error); }
 }

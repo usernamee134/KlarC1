@@ -3,6 +3,7 @@ import { ArrowRight, BookOpen, Check, Code2, HeartPulse, Home, Leaf, MessageCirc
 import { LanguageSwitcher } from '@/i18n/client';
 import { getDict } from '@/i18n/server';
 import LeadForm from '@/components/lead-form';
+import TrackVisit from '@/components/track-visit';
 
 const featureIcons = [BookOpen, MessageCircle, RotateCcw];
 const sphereIcons = [Home, HeartPulse, Code2];
@@ -13,6 +14,7 @@ export default async function GuestHome() {
   const t = await getDict(); const g = t.guest;
   const features = g.features.map((f, i) => ({ ...f, icon: featureIcons[i] }));
   return <div className="guest-page">
+    <TrackVisit />
     <a href="#guest-main" className="guest-skip">{g.skip}</a>
     <header className="guest-header">
       <Link href="/" className="brand" aria-label={t.common.toHome}><span className="brand-mark"><Leaf size={22} /></span>Lernazo</Link>

@@ -8,6 +8,7 @@ import { defaultStudyTrack } from '@/lib/study-focus';
 import { useCloudLearning } from '@/hooks/use-cloud-learning';
 import Homework from './homework';
 import Link from 'next/link';
+import { track } from '@/lib/track';
 import { useRouter } from 'next/navigation';
 import dynamic from 'next/dynamic';
 import { TUTOR_DRAFT_KEY, viewFromPath, viewPaths, type View } from '@/lib/views';
@@ -79,7 +80,7 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
   const due = dueWords(data, now);
   const next = nextStep(data, data.sphere, level);
 
-  const begin = (r: Run) => { setRun(r); go('session'); };
+  const begin = (r: Run) => { if (r.mode === 'lesson') track('lesson_start', getModule(r.moduleId ?? '')?.sphere); setRun(r); go('session'); };
   const startLesson = (module: Module, lesson: number) => begin(buildLessonRun(module, lesson));
   const startTest = (module: Module) => begin(buildTestRun(module));
   const startReview = () => { if (due.length) begin(buildReviewRun(due.slice(0, REVIEW_LIMIT))); };
@@ -88,6 +89,7 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
   const changeRun = (updated: Run) => {
     if (updated.finished && run && !run.finished) {
       const at = Date.now();
+      if (updated.mode === 'lesson') track('lesson_done', getModule(updated.moduleId ?? '')?.sphere);
       setData(d => updated.mode === 'lesson' ? applyLesson(d, updated, at) : updated.mode === 'review' ? applyReview(d, updated, at) : applyTest(d, updated, at));
       setNow(at);
     }
@@ -144,7 +146,7 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
         </>}
         {view === 'roadmap' && <Roadmap progress={data} level={level} allSpheres={cloud.fullAccess} onSphere={chooseSphere} onLesson={startLesson} onTest={startTest} />}
         {view === 'session' && <LessonScreen run={run} onChange={changeRun} onExit={() => { setRun(null); go('home'); }} onHome={() => go('home')} onTutor={text => { try { sessionStorage.setItem(TUTOR_DRAFT_KEY, text); } catch {} router.push('/tutor'); }} onRestart={r => { const m = r.moduleId && getModule(r.moduleId); if (m) startTest(m); }} />}
-        {view === 'review' && <Words progress={data} due={due.map(d => d.wordId)} nextDue={nextDue(data)} onReview={startReview} onSphere={chooseSphere} onFlashcards={(results, startedAt, title) => { const at = Date.now(); setData(d => applyFlashcards(d, results, title, startedAt, at)); setNow(at); }} />}
+        {view === 'review' && <Words progress={data} due={due.map(d => d.wordId)} nextDue={nextDue(data)} onReview={startReview} onSphere={chooseSphere} onFlashcards={(results, startedAt, title) => { const at = Date.now(); setData(d => applyFlashcards(d, results, title, startedAt, at)); setNow(at); track('cards_done', data.sphere); }} />}
         {view === 'homework' && <Homework key={cloud.owner + ':' + (data.profile?.level || 'A1')} allWork={cloud.snapshot.homework} onChange={(id, work) => cloud.update(s => ({ ...s, homework: { ...s.homework, [id]: work } }))} level={data.profile?.level || 'A1'} sphere={data.sphere} />}
         {view === 'progress' && <ProgressScreen progress={data} onSkill={(i, value) => setData(d => ({ ...d, skills: d.skills.map((v, j) => j === i ? value : v) }))} onStart={() => go('home')} />}
         {view === 'profile' && (cloud.user ? <ProfileScreen key={cloud.user.id} user={cloud.user} progress={data}
