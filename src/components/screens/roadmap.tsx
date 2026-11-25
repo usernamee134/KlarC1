@@ -8,13 +8,13 @@ import SphereTabs from './sphere-tabs';
 import { trSubtitle } from '@/content/translate';
 import { useI18n } from '@/i18n/client';
 
-type Props = { progress: Progress; level: ContentLevel; onSphere: (s: Sphere) => void; onLesson: (module: Module, lesson: number) => void; onTest: (module: Module) => void };
+type Props = { progress: Progress; level: ContentLevel; allSpheres: boolean; onSphere: (s: Sphere) => void; onLesson: (module: Module, lesson: number) => void; onTest: (module: Module) => void };
 
-export default function Roadmap({ progress, level, onSphere, onLesson, onTest }: Props) {
+export default function Roadmap({ progress, level, allSpheres, onSphere, onLesson, onTest }: Props) {
   const profile = progress.profile;
   const r = useI18n().t.roadmap; const ad = r.admission;
   return <><PageTitle label={r.label} title={r.title} text={r.text} />
-    <SphereTabs value={progress.sphere} onChange={onSphere} />
+    <SphereTabs value={progress.sphere} onChange={onSphere} all={allSpheres} />
     {contentLevels.filter(l => modulesFor(progress.sphere, l).length).map(l => <section className="roadmap-section" key={l}>
       <div className="roadmap-number">{l}</div>
       <div className="roadmap-content">

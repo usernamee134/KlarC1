@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState, type SetStateAction } from 'react';
 import { ArrowRight, ArrowUpRight, BookOpen, ChartNoAxesCombined, CheckCircle2, Compass, GraduationCap, Languages, Leaf, Medal, Menu, MessageCircle, RotateCcw, Settings2, Target, UserRound, X } from 'lucide-react';
 import { applyLesson, applyReview, applyTest, contentLevelFor, dueWords, nextDue, nextStep, placement, placementLevel, setSphere, updateProfile, type Profile, type Progress } from '@/lib/learning';
 import { buildLessonRun, buildReviewRun, buildTestRun, type Run } from '@/lib/lesson';
-import { displayWord, getModule, lessonWords, type Module, type Sphere } from '@/content';
+import { displayWord, getModule, lessonWords, publicSpheres, type Module, type Sphere } from '@/content';
 import { defaultStudyTrack, studyStages, studyTracks } from '@/lib/study-focus';
 import { useCloudLearning } from '@/hooks/use-cloud-learning';
 import Homework from './homework';
@@ -94,6 +94,8 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
     setRun(updated);
   };
   const chooseSphere = (sphere: Sphere) => setData(d => setSphere(d, sphere));
+  /** Non-admins with a hidden sphere saved (old progress) are moved to the first public one. */
+  useEffect(() => { if (loaded && !cloud.fullAccess && !publicSpheres.includes(data.sphere)) setData(d => setSphere(d, publicSpheres[0])); }, [loaded, cloud.fullAccess, data.sphere, setData]);
   const sphereLabel = t.spheres[data.sphere];
   const editPlan = () => {
     const name = cloud.user?.name;
@@ -136,11 +138,11 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
             <div className="today-art" aria-hidden="true"><span className="art-stamp">WORTSCHATZ</span><Languages size={130} strokeWidth={.7} /><span className="art-greeting">{next ? next.module.words[0].de : 'Super!'}</span></div>
           </section>
           <h2 className="section-title">{a.sphere}</h2>
-          <SphereTabs value={data.sphere} onChange={chooseSphere} />
+          <SphereTabs value={data.sphere} onChange={chooseSphere} all={cloud.fullAccess} />
           <div className="home-next"><div><h2>{a.yourLevel(level)}</h2><p>{data.profile ? a.levelGoal(data.profile.level, data.profile.exam) : a.levelHint}</p></div><button className="text-button" onClick={() => setOnboard(true)}>{data.profile ? a.editGoal : a.setupProfile}<ArrowUpRight size={18} /></button></div>
           {!data.profile && <details className="home-more"><summary>{a.unknownLevel}</summary><p>{a.quizText}</p><button className="button secondary" onClick={() => { setQuiz(true); setQuizResult(false); setQuizIndex(0); setQuizAnswers([]); }}>{a.tryQuiz} <ArrowRight size={18} /></button></details>}
         </>}
-        {view === 'roadmap' && <Roadmap progress={data} level={level} onSphere={chooseSphere} onLesson={startLesson} onTest={startTest} />}
+        {view === 'roadmap' && <Roadmap progress={data} level={level} allSpheres={cloud.fullAccess} onSphere={chooseSphere} onLesson={startLesson} onTest={startTest} />}
         {view === 'session' && <LessonScreen run={run} onChange={changeRun} onExit={() => { setRun(null); go('home'); }} onHome={() => go('home')} onTutor={text => { try { sessionStorage.setItem(TUTOR_DRAFT_KEY, text); } catch {} router.push('/tutor'); }} onRestart={r => { const m = r.moduleId && getModule(r.moduleId); if (m) startTest(m); }} />}
         {view === 'review' && <Words progress={data} due={due.length} nextDue={nextDue(data)} onReview={startReview} onSphere={chooseSphere} />}
         {view === 'homework' && <Homework key={cloud.owner + ':' + (data.profile?.level || 'A1')} allWork={cloud.snapshot.homework} onChange={(id, work) => cloud.update(s => ({ ...s, homework: { ...s.homework, [id]: work } }))} level={data.profile?.level || 'A1'} track={data.profile?.track || defaultStudyTrack} studyStage={data.profile?.studyStage || 'both'} />}

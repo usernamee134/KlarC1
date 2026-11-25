@@ -81,6 +81,8 @@ export const spheres: { id: Sphere; label: string; de: string }[] = [
   { id: 'alltag', label: 'Повседневная жизнь', de: 'Alltag & Behörden' },
   { id: 'gastro', label: 'Гастрономия и отель', de: 'Gastronomie & Hotel' },
 ];
+/** Spheres everyone sees; the rest are shown to admins only (see isAdmin). */
+export const publicSpheres: Sphere[] = ['alltag', 'pflege'];
 export const contentLevels: ContentLevel[] = ['A1.1', 'A1.2', 'A2.1', 'A2.2'];
 /** Words per lesson; a lesson is split into blocks of BLOCK_SIZE. */
 export const LESSON_SIZE = 8;

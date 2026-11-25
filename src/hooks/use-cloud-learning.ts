@@ -4,7 +4,7 @@ import {emptyLearningState,hasLearningWork,normalizeLearningState,type LearningS
 import type {PublicUser} from '@/lib/auth';
 import {dict,serverText} from '@/i18n/runtime';
 type Cache={snapshot:LearningState;revision:number;dirty:boolean};
-type State={snapshot:LearningState;user:PublicUser|null;owner:string;ready:boolean;revision:number;status:string;error:string;conflict:boolean;canImport:boolean};
+type State={snapshot:LearningState;user:PublicUser|null;fullAccess:boolean;owner:string;ready:boolean;revision:number;status:string;error:string;conflict:boolean;canImport:boolean};
 const cacheKey=(owner:string)=>`klar-cloud-v1:${owner}`;
 function readCache(owner:string):Cache|null{try{const raw=JSON.parse(localStorage.getItem(cacheKey(owner))||'null');return raw?{snapshot:normalizeLearningState(raw.snapshot),revision:Number(raw.revision)||0,dirty:raw.dirty===true}:null;}catch{return null;}}
 function writeCache(owner:string,snapshot:LearningState,revision:number,dirty:boolean){localStorage.setItem(cacheKey(owner),JSON.stringify({snapshot,revision,dirty}));}
@@ -14,7 +14,7 @@ function guestCache():Cache{
  try{writeCache('guest',snapshot,0,false);}catch{}return {snapshot,revision:0,dirty:false};
 }
 export function useCloudLearning(){
- const [state,setState]=useState<State>({snapshot:emptyLearningState(),user:null,owner:'guest',ready:false,revision:0,status:dict().cloud.loading,error:'',conflict:false,canImport:false});
+ const [state,setState]=useState<State>({snapshot:emptyLearningState(),user:null,fullAccess:false,owner:'guest',ready:false,revision:0,status:dict().cloud.loading,error:'',conflict:false,canImport:false});
  const live=useRef(state);const epoch=useRef(0);const dirty=useRef(false);const saving=useRef(false);const seq=useRef(0);
  const commit=useCallback((next:State)=>{live.current=next;setState(next);},[]);
  const persist=useCallback((s:State,pending:boolean)=>{try{writeCache(s.owner,s.snapshot,s.revision,pending);}catch{commit({...s,error:dict().cloud.cacheFailed});}},[commit]);
@@ -32,7 +32,7 @@ export function useCloudLearning(){
    const conflict=!!(result.user&&cached?.dirty&&cached.revision!==result.revision);
    const pending=!!(result.user&&cached?.dirty);
    const snapshot=!result.user?guest.snapshot:pending?cached!.snapshot:remote;
-   const next:State={snapshot,user:result.user,owner,ready:true,revision:pending?cached!.revision:result.revision,status:result.user?pending?dict().cloud.unsaved:dict().cloud.saved:dict().cloud.guest,error:conflict?dict().cloud.cloudChanged:'',conflict,canImport:!!(result.user&&!result.state&&!pending&&hasLearningWork(guest.snapshot))};
+   const next:State={snapshot,user:result.user,fullAccess:result.fullAccess===true,owner,ready:true,revision:pending?cached!.revision:result.revision,status:result.user?pending?dict().cloud.unsaved:dict().cloud.saved:dict().cloud.guest,error:conflict?dict().cloud.cloudChanged:'',conflict,canImport:!!(result.user&&!result.state&&!pending&&hasLearningWork(guest.snapshot))};
    dirty.current=pending;commit(next);persist(next,pending);
   }catch(e){if(generation===epoch.current)commit({...live.current,ready:quiet,error:e instanceof Error?e.message:dict().common.noConnection,status:dict().cloud.offline});}
  },[commit,persist]);

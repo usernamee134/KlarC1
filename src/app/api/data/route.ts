@@ -3,13 +3,14 @@ import {activeSession,SESSION_COOKIE,sessionParams,sessionUser} from '@/lib/auth
 import {authFailure,authResponse,assertSameOrigin} from '@/lib/auth-http';
 import {d1Configured,d1Query} from '@/lib/d1';
 import {normalizeLearningState} from '@/lib/cloud-state';
+import {isAdmin} from '@/lib/ai-request-limit';
 export const runtime='nodejs';
 async function currentUser(){return sessionUser((await cookies()).get(SESSION_COOKIE)?.value);}
 export async function GET(){try{
  const user=await currentUser();if(!user)return authResponse({user:null,state:null,revision:0});
  if(!d1Configured())return authResponse({error:'Cloudflare D1 не настроена.'},503);
  const [row]=await d1Query<{payload:string;revision:number}>('SELECT payload, revision FROM learning_state WHERE user_id=?',[user.id]);
- return authResponse({user,state:row?normalizeLearningState(JSON.parse(row.payload)):null,revision:row?.revision||0});
+ return authResponse({user,fullAccess:isAdmin(user),state:row?normalizeLearningState(JSON.parse(row.payload)):null,revision:row?.revision||0});
 }catch(error){return authFailure(error);}}
 export async function PUT(request:Request){try{
  assertSameOrigin(request);const token=(await cookies()).get(SESSION_COOKIE)?.value;const user=await sessionUser(token);if(!user)return authResponse({error:'Войди в аккаунт для сохранения в облаке.'},401);

@@ -4,11 +4,13 @@ import { sessionUser } from './auth.ts';
 import { verifiedClientIp } from './client-ip.ts';
 
 const DAILY_LIMIT = { requests: 100, windowMs: 86400000 };
-const ADMIN_EMAIL = 'friend@example.com';
+/** Fallback when AI_ADMIN_EMAILS is unset. Admins skip the tutor limit and see the hidden spheres. */
+const ADMIN_EMAILS = 'owner@example.com,friend@example.com';
+export const isAdmin = (user: { email: string; emailVerified?: boolean } | null) => isAiAdmin(user, process.env.AI_ADMIN_EMAILS ?? ADMIN_EMAILS);
 
 export async function allowTutorRequest(token: string | undefined, headers: Headers) {
   const user = token ? await sessionUser(token) : null;
-  if (isAiAdmin(user, process.env.AI_ADMIN_EMAILS ?? ADMIN_EMAIL)) return true;
+  if (isAdmin(user)) return true;
   const ip = verifiedClientIp(headers);
   if (!ip) return false;
   // Keep raw addresses out of persistent storage. Daily rows expire by UTC calendar day.
