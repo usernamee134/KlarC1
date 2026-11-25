@@ -51,17 +51,17 @@ Danach legten sie die Architektur fest und machten einen Entwurf der Oberfläche
     },
     {
       lesson: 1, title: 'Sprint für Sprint',
-      de: `Die Gruppe arbeitete in Sprints von zwei Wochen. Am Anfang schätzten alle den Aufwand für jede Funktion. Oft war die Schätzung zu optimistisch, und manche Aufgaben dauerten doppelt so lange.
+      de: `Das Team arbeitete in Sprints von zwei Wochen. Am Anfang schätzten alle den Aufwand für jede Funktion. Oft war die Schätzung zu optimistisch, und manche Aufgaben dauerten doppelt so lange.
 
 Nach jedem Sprint gab Herr Berger eine Rückmeldung. Einmal sagte er: „Die Schrift ist zu klein, meine Kunden sind nicht mehr jung.“ So wurde die App Schritt für Schritt besser.
 
-Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschrieb das Protokoll. Dann konnte die Gruppe die App ausliefern. Zum Schluss schrieb Selin die Dokumentation, denn die Wartung übernimmt im nächsten Jahr eine andere Gruppe. Ohne gute Dokumentation versteht niemand den Code.`,
-      ru: `Группа работала спринтами по две недели. В начале все оценивали трудозатраты на каждую функцию. Часто оценка оказывалась слишком оптимистичной, и некоторые задачи занимали вдвое больше времени.
+Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschrieb das Protokoll. Dann konnte das Team die App ausliefern. Zum Schluss schrieb Selin die Dokumentation, denn die Wartung übernimmt im nächsten Jahr ein anderes Team. Ohne gute Dokumentation versteht niemand den Code.`,
+      ru: `Команда работала спринтами по две недели. В начале все оценивали трудозатраты на каждую функцию. Часто оценка оказывалась слишком оптимистичной, и некоторые задачи занимали вдвое больше времени.
 
 После каждого спринта господин Бергер давал обратную связь. Однажды он сказал: «Шрифт слишком мелкий, мои клиенты уже не молоды». Так приложение шаг за шагом становилось лучше.
 
-В июне была приёмка. Господин Бергер протестировал все варианты использования и подписал акт. После этого группа смогла выпустить приложение. В конце Селин написала документацию, потому что в следующем году сопровождение берёт на себя другая группа. Без хорошей документации никто не поймёт код.`,
-      gloss: {
+В июне была приёмка. Господин Бергер протестировал все варианты использования и подписал акт. После этого команда смогла выпустить приложение. В конце Селин написала документацию, потому что в следующем году сопровождение берёт на себя другая команда. Без хорошей документации никто не поймёт код.`,
+      gloss: { chefin: 'начальница',
         gruppe: 'группа', arbeitete: 'работала', wochen: 'недели', anfang: 'начало', schätzten: 'оценивали', funktion: 'функция', schätzung: 'оценка', optimistisch: 'оптимистичный', aufgaben: 'задачи',
         dauerten: 'длились, занимали', doppelt: 'вдвое', berger: 'Бергер (фамилия)', einmal: 'однажды', sagte: 'сказал', schrift: 'шрифт', jung: 'молодой', wurde: 'становилась', app: 'приложение',
         schritt: 'шаг', besser: 'лучше', juni: 'июнь', testete: 'протестировал', anwendungsfälle: 'варианты использования', unterschrieb: 'подписал', protokoll: 'протокол, акт (документ)', konnte: 'смогла',
@@ -72,7 +72,7 @@ Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschr
         { q: 'Wie lange dauerte ein Sprint?', ru: 'Сколько длился спринт?', options: ['Zwei Wochen', 'Einen Monat', 'Drei Tage'], answer: 'Zwei Wochen' },
         { q: 'Was war oft das Problem mit der Schätzung?', ru: 'В чём часто была проблема с оценкой?', options: ['Sie war zu optimistisch.', 'Sie war zu pessimistisch.', 'Herr Berger hat sie nicht verstanden.'], answer: 'Sie war zu optimistisch.' },
         { q: 'Was sagte Herr Berger über die Schrift?', ru: 'Что господин Бергер сказал о шрифте?', options: ['Sie ist zu klein.', 'Sie ist zu groß.', 'Sie ist zu bunt.'], answer: 'Sie ist zu klein.' },
-        { q: 'Warum schrieb Selin die Dokumentation?', ru: 'Почему Селин написала документацию?', options: ['Eine andere Gruppe übernimmt die Wartung.', 'Herr Berger wollte sie lesen.', 'Die Professorin hat sie vergessen.'], answer: 'Eine andere Gruppe übernimmt die Wartung.' },
+        { q: 'Warum schrieb Selin die Dokumentation?', ru: 'Почему Селин написала документацию?', options: ['Ein anderes Team übernimmt die Wartung.', 'Herr Berger wollte sie lesen.', 'Die Chefin hat sie vergessen.'], answer: 'Ein anderes Team übernimmt die Wartung.' },
       ],
       translate: [
         { de: 'Wir schätzen den Aufwand für jede Funktion.', ru: 'Мы оцениваем трудозатраты на каждую функцию.', wrongRu: ['Мы уменьшаем трудозатраты на каждую функцию.', 'Мы оценивали трудозатраты на каждую функцию.'] },
