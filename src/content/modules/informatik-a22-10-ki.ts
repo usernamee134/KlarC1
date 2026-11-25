@@ -27,66 +27,50 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Ein Modell für Vögel',
-      de: `Amira studiert Informatik und arbeitet an einem kleinen Projekt im Labor für maschinelles Lernen. Ihr Modell soll auf Fotos Vögel erkennen, zum Beispiel Amseln und Spatzen.
+      de: `Amira arbeitet bei einem Start-up in Freiburg, das Software für Naturschutz entwickelt. Ihr Modell soll auf Fotos Vögel erkennen, zum Beispiel Amseln und Spatzen.
 
-Zuerst brauchte Amira einen guten Datensatz. Studierende der Biologie hatten tausende Fotos gesammelt und auf jedem Foto den Namen des Vogels notiert. Diese Trainingsdaten waren sehr wertvoll.
+Zuerst brauchte Amira einen guten Datensatz. Freiwillige aus einem Naturschutzverein hatten tausende Fotos gesammelt und auf jedem Foto den Namen des Vogels notiert. Diese Trainingsdaten waren sehr wertvoll.
 
 Dann trainierte Amira das Modell. Es lernte selbst, welche Merkmale wichtig sind: die Farbe, die Form des Schnabels, die Größe. Danach testete sie das Modell mit neuen Fotos, die es noch nie gesehen hatte. Die Genauigkeit war am Anfang nur mittelmäßig, denn viele Vorhersagen waren falsch. Mit mehr Daten wurde das Modell aber deutlich besser.`,
-      ru: `Амира изучает информатику и работает над небольшим проектом в лаборатории машинного обучения. Её модель должна распознавать птиц на фотографиях, например чёрных дроздов и воробьёв.
+      ru: `Амира работает в стартапе во Фрайбурге, который разрабатывает ПО для охраны природы. Её модель должна распознавать птиц на фотографиях, например дроздов и воробьёв.
 
-Сначала Амире был нужен хороший набор данных. Студенты-биологи собрали тысячи фотографий и на каждой записали название птицы. Эти обучающие данные были очень ценными.
+Сначала Амире нужен был хороший набор данных. Волонтёры из общества охраны природы собрали тысячи фотографий и на каждой записали название птицы. Эти обучающие данные были очень ценными.
 
-Потом Амира обучила модель. Модель сама выучила, какие признаки важны: цвет, форма клюва, размер. После этого Амира протестировала модель на новых фотографиях, которые та ещё никогда не видела. Точность вначале была лишь средней, потому что многие предсказания были неверными. Но с бóльшим количеством данных модель стала заметно лучше.`,
-      gloss: {
-        merkmalen: 'признаками, характеристиками (дат. мн.)',
-        amira: 'Амира (имя)', amiras: 'Амиры (чья?)', informatik: 'информатику', kleinen: 'небольшом', projekt: 'проект', labor: 'лаборатория', maschinelles: 'машинное', lernen: 'обучение; учиться',
-        fotos: 'фотографии', vögel: 'птицы', zum: 'к; (zum Beispiel — например)', amseln: 'чёрные дрозды', spatzen: 'воробьи', brauchte: 'нужен был', guten: 'хороший', studierende: 'студенты',
-        biologie: 'биология', hatten: 'имели; (Plusquamperfekt) -', tausende: 'тысячи', gesammelt: 'собрали', foto: 'фотография', namen: 'название, имя', vogels: 'птицы', notiert: 'записали', wertvoll: 'ценный',
-        trainierte: 'обучила', lernte: 'выучила, научилась', selbst: 'сама', farbe: 'цвет', form: 'форма', schnabels: 'клюва', größe: 'размер', testete: 'протестировала', neuen: 'новых', gesehen: 'видела',
-        anfang: 'начало', mittelmäßig: 'средне, посредственно', falsch: 'неверный', daten: 'данные', wurde: 'стала', deutlich: 'заметно', besser: 'лучше', gesichter: 'лица', fehler: 'ошибки', code: 'код',
-        museum: 'музей', graz: 'Грац (город)', womit: 'чем, с помощью чего', fragebogen: 'анкета', computer: 'компьютер', weniger: 'меньше', vielen: 'многих', wichtige: 'важные', gut: 'хорошей',
-      },
+Потом Амира обучила модель. Модель сама научилась, какие признаки важны: цвет, форма клюва, размер. После этого Амира протестировала модель на новых фотографиях, которых та ещё никогда не видела. Точность сначала была средней, потому что многие предсказания были неверными. Но с большим количеством данных модель стала заметно лучше.`,
+      gloss: { amira: 'Амира (имя)', freiburg: 'Фрайбург', naturschutz: 'охрана природы', vögel: 'птицы', amseln: 'дрозды', spatzen: 'воробьи', freiwillige: 'волонтёры', naturschutzverein: 'общество охраны природы', tausende: 'тысячи', vogels: 'птицы (чей?)', wertvoll: 'ценный', trainierte: 'обучила', schnabels: 'клюва', mittelmäßig: 'средний, посредственный', deutlich: 'заметно', amiras: 'Амиры (чей?)', perfekt: 'идеальный', 'start-up': 'стартап', software: 'программа, ПО', brauchte: 'нужен был', lernte: 'училась, научилась', farbe: 'цвет', testete: 'протестировала', anfang: 'начало', autos: 'машины',},
       questions: [
-        { q: 'Was soll Amiras Modell erkennen?', ru: 'Что должна распознавать модель Амиры?', options: ['Vögel auf Fotos', 'Gesichter auf Fotos', 'Fehler im Code'], answer: 'Vögel auf Fotos' },
-        { q: 'Wer hat die Fotos gesammelt?', ru: 'Кто собрал фотографии?', options: ['Studierende der Biologie', 'Amira selbst', 'Ein Museum in Graz'], answer: 'Studierende der Biologie' },
-        { q: 'Womit testete Amira das Modell?', ru: 'На чём Амира протестировала модель?', options: ['Mit neuen Fotos', 'Mit den Trainingsdaten', 'Mit einem Fragebogen'], answer: 'Mit neuen Fotos' },
-        { q: 'Wie wurde das Modell besser?', ru: 'Как модель стала лучше?', options: ['Mit mehr Daten', 'Mit einem neuen Computer', 'Mit weniger Merkmalen'], answer: 'Mit mehr Daten' },
+        { q: 'Was soll Amiras Modell erkennen?', ru: 'Что должна распознавать модель Амиры?', options: ['Vögel auf Fotos', 'Gesichter', 'Autos'], answer: 'Vögel auf Fotos' },
+        { q: 'Wer hat die Fotos gesammelt?', ru: 'Кто собрал фотографии?', options: ['Freiwillige aus einem Verein', 'Amira allein', 'Ein Chatbot'], answer: 'Freiwillige aus einem Verein' },
+        { q: 'Wie war die Genauigkeit am Anfang?', ru: 'Какой была точность сначала?', options: ['Mittelmäßig', 'Perfekt', 'Null'], answer: 'Mittelmäßig' },
       ],
       translate: [
-        { de: 'Amira trainierte das Modell mit vielen Fotos.', ru: 'Амира обучила модель на многих фотографиях.', wrongRu: ['Амира протестировала модель на многих фотографиях.', 'Амира обучила модель на нескольких фотографиях.'] },
-        { de: 'Die Genauigkeit war am Anfang nicht gut.', ru: 'Вначале точность была плохой.', wrongRu: ['Вначале точность была хорошей.', 'В конце точность была плохой.'] },
-        { de: 'Das Modell erkennt wichtige Merkmale.', ru: 'Модель распознаёт важные признаки.', wrongRu: ['Модель распознаёт неважные признаки.', 'Модель распознавала важные признаки.', 'Модель не распознаёт важные признаки.'] },
+        { de: 'Das Modell erkennt Vögel.', ru: 'Модель распознаёт птиц.', wrongRu: ['Модель рисует птиц.', 'Модель не видит птиц.'] },
+        { de: 'Die Trainingsdaten sind wertvoll.', ru: 'Обучающие данные ценные.', wrongRu: ['Обучающие данные бесполезные.', 'Тестовые данные ценные.'] },
+        { de: 'Mit mehr Daten wurde das Modell besser.', ru: 'С большим количеством данных модель стала лучше.', wrongRu: ['С большим количеством данных модель стала хуже.', 'Модели не нужны данные.'] },
       ],
     },
     {
       lesson: 1, title: 'Kann man der KI vertrauen?',
-      de: `In einem Seminar über künstliche Intelligenz diskutierten die Studierenden über Chancen und Risiken. Tobias zeigte, wie ein Chatbot funktioniert: Dahinter steht ein großes Sprachmodell, also ein neuronales Netz, das mit riesigen Mengen Text trainiert wurde. Es findet Muster in der Sprache und schreibt so neue Sätze.
+      de: `Im Start-up gibt es jeden Monat ein Team-Frühstück mit einem Vortrag. Diesmal ging es um Chancen und Risiken der künstlichen Intelligenz. Tobias zeigte, wie ein Chatbot funktioniert: Dahinter steht ein großes Sprachmodell, also ein neuronales Netz, das mit riesigen Mengen Text trainiert wurde. Es findet Muster in der Sprache und schreibt so neue Sätze.
 
 Dann sprach Amira über Bilderkennung. Ein bekanntes System erkannte Gesichter von Menschen mit heller Haut viel besser als Gesichter von Menschen mit dunkler Haut. Der Grund war eine Verzerrung in den Daten: Es gab fast nur Fotos von hellen Gesichtern.
 
-Die Professorin sagte am Ende: „Man muss die Ergebnisse immer kritisch auswerten. Ein Modell ist nur so gut wie seine Daten.“`,
-      ru: `На семинаре об искусственном интеллекте студенты обсуждали возможности и риски. Тобиас показал, как работает чат-бот: за ним стоит большая языковая модель, то есть нейронная сеть, которую обучили на огромных объёмах текста. Она находит закономерности в языке и так пишет новые предложения.
+Die Chefin sagte am Ende: „Man muss die Ergebnisse immer kritisch auswerten. Ein Modell ist nur so gut wie seine Daten.“`,
+      ru: `В стартапе каждый месяц бывает командный завтрак с докладом. На этот раз речь шла о возможностях и рисках искусственного интеллекта. Тобиас показал, как работает чат-бот: за ним стоит большая языковая модель, то есть нейронная сеть, обученная на огромных объёмах текста. Она находит закономерности в языке и так пишет новые предложения.
 
 Потом Амира рассказала о распознавании изображений. Одна известная система распознавала лица людей со светлой кожей гораздо лучше, чем лица людей с тёмной кожей. Причиной было смещение в данных: там были почти только фотографии светлых лиц.
 
-В конце профессор сказала: «Результаты всегда нужно критически анализировать. Модель хороша ровно настолько, насколько хороши её данные».`,
-      gloss: {
-        seminar: 'семинар', diskutierten: 'обсуждали', studierenden: 'студенты', chancen: 'шансы, возможности', risiken: 'риски', tobias: 'Тобиас (имя)', zeigte: 'показал', dahinter: 'за этим, за ним',
-        großes: 'большая', riesigen: 'огромными', mengen: 'количества, объёмы', text: 'текст', trainiert: 'обучена', sprache: 'язык', sätze: 'предложения', sprach: 'говорил(а)', amira: 'Амира (имя)',
-        bekanntes: 'известная', system: 'система', erkannte: 'распознавала', gesichter: 'лица', gesichtern: 'лиц', menschen: 'люди, людей', heller: 'светлой', haut: 'кожа', besser: 'лучше', dunkler: 'тёмной',
-        grund: 'причина', daten: 'данные', fotos: 'фотографии', hellen: 'светлых', professorin: 'профессор (женщина)', sagte: 'сказала', ergebnisse: 'результаты', kritisch: 'критически', seine: 'его, её',
-        mensch: 'человек', büro: 'офис', einfache: 'простая', tabelle: 'таблица', erkannt: 'распознавала', schlechter: 'хуже', tieren: 'животных', fehler: 'ошибка', langsame: 'медленная', kamera: 'камера',
-        starke: 'сильное', hatten: 'имели', müssen: 'должны', zu: 'слишком; к', netz: 'сеть', neuronales: 'нейронная',
-      },
+В конце начальница сказала: «Результаты всегда нужно оценивать критически. Модель хороша ровно настолько, насколько хороши её данные».`,
+      gloss: { 'team-frühstück': 'командный завтрак', vortrag: 'доклад', chancen: 'возможности, шансы', künstlichen: 'искусственного', dahinter: 'за этим', riesigen: 'огромными', sprach: 'говорила (sprechen)', amira: 'Амира (имя)', bekanntes: 'известная', dunkler: 'тёмной', hellen: 'светлых', gesichtern: 'лицах, лица', langsamer: 'медленный', ki: 'ИИ (искусственный интеллект)', 'start-up': 'стартап', diesmal: 'на этот раз', tobias: 'Тобиас (имя)', zeigte: 'показала', großes: 'большое', system: 'система', menschen: 'люди', heller: 'светлой', chefin: 'начальница', mensch: 'человек',},
       questions: [
-        { q: 'Was steht hinter einem Chatbot?', ru: 'Что стоит за чат-ботом?', options: ['Ein großes Sprachmodell', 'Ein Mensch im Büro', 'Eine einfache Tabelle'], answer: 'Ein großes Sprachmodell' },
-        { q: 'Was hat das System schlechter erkannt?', ru: 'Что система распознавала хуже?', options: ['Gesichter von Menschen mit dunkler Haut', 'Gesichter von Menschen mit heller Haut', 'Fotos von Tieren'], answer: 'Gesichter von Menschen mit dunkler Haut' },
-        { q: 'Was war der Grund für das Problem?', ru: 'Что было причиной проблемы?', options: ['Eine Verzerrung in den Daten', 'Ein Fehler im Chatbot', 'Eine zu langsame Kamera'], answer: 'Eine Verzerrung in den Daten' },
+        { q: 'Was steht hinter einem Chatbot?', ru: 'Что стоит за чат-ботом?', options: ['Ein großes Sprachmodell', 'Ein Mensch', 'Eine Datenbank mit Antworten'], answer: 'Ein großes Sprachmodell' },
+        { q: 'Was war das Problem bei der Bilderkennung?', ru: 'В чём была проблема распознавания изображений?', options: ['Eine Verzerrung in den Daten', 'Zu wenig Speicher', 'Ein langsamer Server'], answer: 'Eine Verzerrung in den Daten' },
+        { q: 'Was sagt die Chefin am Ende?', ru: 'Что говорит начальница в конце?', options: ['Ein Modell ist nur so gut wie seine Daten.', 'KI macht keine Fehler.', 'Man braucht keine Daten.'], answer: 'Ein Modell ist nur so gut wie seine Daten.' },
       ],
       translate: [
-        { de: 'Ein Chatbot findet Muster in der Sprache.', ru: 'Чат-бот находит закономерности в языке.', wrongRu: ['Чат-бот находит ошибки в языке.', 'Чат-бот не находит закономерностей в языке.'] },
-        { de: 'Die Daten hatten eine starke Verzerrung.', ru: 'В данных было сильное смещение.', wrongRu: ['В данных не было смещения.', 'В данных было слабое смещение.'] },
-        { de: 'Wir müssen die Ergebnisse kritisch auswerten.', ru: 'Мы должны критически анализировать результаты.', wrongRu: ['Мы не должны критически анализировать результаты.', 'Мы должны критически анализировать данные.'] },
+        { de: 'Das Modell findet Muster in der Sprache.', ru: 'Модель находит закономерности в языке.', wrongRu: ['Модель находит ошибки в коде.', 'Модель не понимает язык.'] },
+        { de: 'Die Daten haben eine Verzerrung.', ru: 'В данных есть смещение.', wrongRu: ['Данные идеальные.', 'Данных нет.'] },
+        { de: 'Man muss die Ergebnisse kritisch auswerten.', ru: 'Результаты нужно оценивать критически.', wrongRu: ['Результатам можно всегда доверять.', 'Результаты не нужно проверять.'] },
       ],
     },
   ],

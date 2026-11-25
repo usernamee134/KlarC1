@@ -4,7 +4,7 @@ import type { Module } from '../types.ts';
 
 export const module: Module = {
   id: 'informatik-a22-08-netzwerke', sphere: 'informatik', level: 'A2.2',
-  title: 'Netzwerke vertieft', subtitle: 'Пакет, протокол, порт, узел: как данные путешествуют по сети — язык курса «Компьютерные сети».',
+  title: 'Netzwerke vertieft', subtitle: 'Пакет, протокол, порт, узел: как данные путешествуют по сети.',
   words: [
     { id: 'inf-a22-08-paket', icon: 'Package', imageQuery: 'parcel package', de: 'Paket', pos: 'noun', article: 'das', plural: 'Pakete', ru: 'пакет (данных)', note: 'Das Datenpaket — пакет данных.', collocation: { de: 'ein Paket senden', ru: 'отправить пакет', accept: ['das Paket senden', 'ein Paket schicken'] }, example: { de: 'Jedes Paket findet seinen eigenen Weg.', ru: 'Каждый пакет находит свой собственный путь.', cloze: 'Paket' } },
     { id: 'inf-a22-08-uebertragen', icon: 'Send', de: 'übertragen', pos: 'verb', ru: 'передавать (данные)', forms: 'er überträgt · hat übertragen', note: 'Приставка über- здесь неотделяемая: er überträgt, hat übertragen. + Akk.', collocation: { de: 'Daten übertragen', ru: 'передавать данные', accept: ['die Daten übertragen'] }, example: { de: 'Das Netz überträgt die Daten sehr schnell.', ru: 'Сеть передаёт данные очень быстро.', cloze: 'überträgt' } },
@@ -18,7 +18,7 @@ export const module: Module = {
     { id: 'inf-a22-08-weiterleitung', icon: 'Forward', imageQuery: 'road sign detour', de: 'Weiterleitung', pos: 'noun', article: 'die', plural: 'Weiterleitungen', ru: 'пересылка, переадресация', example: { de: 'Der Router übernimmt die Weiterleitung der Daten.', ru: 'Маршрутизатор берёт на себя пересылку данных.', cloze: 'Weiterleitung' } },
     { id: 'inf-a22-08-weiterleiten', icon: 'Forward', de: 'weiterleiten', pos: 'verb', ru: 'пересылать, передавать дальше', forms: 'er leitet weiter · hat weitergeleitet', note: 'Отделяемая приставка: der Router leitet das Paket weiter.', collocation: { de: 'ein Paket weiterleiten', ru: 'переслать пакет', accept: ['das Paket weiterleiten'] }, example: { de: 'Der Router leitet das Paket an den Server weiter.', ru: 'Маршрутизатор пересылает пакет на сервер.', cloze: 'leitet' } },
     { id: 'inf-a22-08-verzoegerung', icon: 'Hourglass', imageQuery: 'delayed train board', de: 'Verzögerung', pos: 'noun', article: 'die', plural: 'Verzögerungen', ru: 'задержка', note: 'В сетях также говорят die Latenz.', example: { de: 'Bei Videoanrufen stört eine große Verzögerung.', ru: 'При видеозвонках мешает большая задержка.', cloze: 'Verzögerung' } },
-    { id: 'inf-a22-08-switch', icon: 'EthernetPort', imageQuery: 'network switch', de: 'Switch', pos: 'noun', article: 'der', plural: 'Switches', ru: 'коммутатор, свитч', note: 'Из английского; в немецком мужской род: der Switch.', example: { de: 'Alle Rechner im Labor hängen an einem Switch.', ru: 'Все компьютеры в лаборатории подключены к одному коммутатору.', cloze: 'Switch' } },
+    { id: 'inf-a22-08-switch', icon: 'EthernetPort', imageQuery: 'network switch', de: 'Switch', pos: 'noun', article: 'der', plural: 'Switches', ru: 'коммутатор, свитч', note: 'Из английского; в немецком мужской род: der Switch.', example: { de: 'Alle Rechner im Büro hängen an einem Switch.', ru: 'Все компьютеры в офисе подключены к одному коммутатору.', cloze: 'Switch' } },
     { id: 'inf-a22-08-topologie', icon: 'Share2', imageQuery: 'network topology diagram', de: 'Topologie', pos: 'noun', article: 'die', plural: 'Topologien', ru: 'топология (сети)', example: { de: 'Die Topologie zeigt, wie die Knoten verbunden sind.', ru: 'Топология показывает, как соединены узлы.', cloze: 'Topologie' } },
     { id: 'inf-a22-08-zuverlaessig', icon: 'ShieldCheck', de: 'zuverlässig', pos: 'adj', ru: 'надёжный', collocation: { de: 'eine zuverlässige Verbindung', ru: 'надёжное соединение' }, example: { de: 'TCP gilt als zuverlässiges Protokoll.', ru: 'TCP считается надёжным протоколом.', cloze: 'zuverlässiges' } },
     { id: 'inf-a22-08-bestaetigung', icon: 'CheckCheck', de: 'Bestätigung', pos: 'noun', article: 'die', plural: 'Bestätigungen', ru: 'подтверждение', note: 'bestätigen — подтверждать; в TCP это ACK.', example: { de: 'Der Server schickt eine Bestätigung zurück.', ru: 'Сервер отправляет подтверждение обратно.', cloze: 'Bestätigung' } },
@@ -27,66 +27,50 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Wie reist eine Nachricht?',
-      de: `Im Kurs „Rechnernetze“ an der TU Wien sollte Jonas letzte Woche eine Frage beantworten: Wie kommt eine Nachricht von seinem Laptop zu einem Server in Graz?
+      de: `Jonas hat eine neue Stelle als Netzwerkadministrator bei einem Krankenhaus in Nürnberg. In der ersten Woche sollte er eine Frage beantworten: Wie kommt eine Nachricht von seinem Laptop zu einem Server in Frankfurt?
 
-Die Professorin erklärte es so: Die Nachricht wird nicht als Ganzes übertragen. Sie wird in viele kleine Pakete geteilt. Jedes Paket hat einen Kopf mit der IP-Adresse des Absenders und des Empfängers. Dazu kommt ein Port, damit der Empfänger weiß, welches Programm die Daten bekommt.
+Seine Chefin erklärte es so: Die Nachricht wird nicht als Ganzes übertragen. Sie wird in viele kleine Pakete geteilt. Jedes Paket hat einen Kopf mit der IP-Adresse des Absenders und des Empfängers. Dazu kommt ein Port, damit der Empfänger weiß, welches Programm die Daten bekommt.
 
-Ein Netzwerk arbeitet in Schichten, und jede Schicht hat ihr eigenes Protokoll. Die Prüfsumme zeigt, ob ein Paket unterwegs beschädigt wurde. Jonas fand das am Anfang schwierig, aber nach der Übung war es ihm klar.`,
-      ru: `На курсе «Компьютерные сети» в Венском техническом университете Йонасу на прошлой неделе нужно было ответить на вопрос: как сообщение попадает с его ноутбука на сервер в Граце?
+Ein Netzwerk arbeitet in Schichten, und jede Schicht hat ihr eigenes Protokoll. Die Prüfsumme zeigt, ob ein Paket unterwegs beschädigt wurde. Jonas fand das am Anfang schwierig, aber nach einer Woche war es ihm klar.`,
+      ru: `Йонас получил новую должность сетевого администратора в больнице в Нюрнберге. В первую неделю ему нужно было ответить на вопрос: как сообщение попадает с его ноутбука на сервер во Франкфурте?
 
-Профессор объяснила это так: сообщение передаётся не целиком. Его делят на много маленьких пакетов. У каждого пакета есть заголовок с IP-адресом отправителя и получателя. К этому добавляется порт, чтобы получатель знал, какая программа получит данные.
+Его начальница объяснила так: сообщение передаётся не целиком. Его делят на много маленьких пакетов. У каждого пакета есть заголовок с IP-адресом отправителя и получателя. К этому добавляется порт, чтобы получатель знал, какая программа получает данные.
 
-Сеть работает по уровням, и у каждого уровня свой протокол. Контрольная сумма показывает, был ли пакет повреждён по дороге. Сначала Йонасу это показалось сложным, но после практического занятия ему всё стало ясно.`,
-      gloss: {
-        'empfängers': 'получателя',
-        kurs: 'курс', rechnernetze: 'компьютерные сети', tu: 'TU — технический университет', wien: 'Вена', sollte: 'должен был, нужно было', jonas: 'Йонас (имя)', letzte: 'прошлой', frage: 'вопрос',
-        beantworten: 'ответить на', nachricht: 'сообщение', seinem: 'его', laptop: 'ноутбук', server: 'сервер', graz: 'Грац (город в Австрии)', professorin: 'профессор (женщина)', erklärte: 'объяснила',
-        ganzes: 'целое (als Ganzes — целиком)', viele: 'много', kleine: 'маленьких', geteilt: 'разделено, делят', kopf: 'голова; заголовок (пакета)', absenders: 'отправителя', dazu: 'к этому', welches: 'какая (программа)',
-        programm: 'программа', daten: 'данные', netzwerk: 'сеть', eigenes: 'собственный, свой', unterwegs: 'по дороге', beschädigt: 'повреждён', fand: 'находил, считал', anfang: 'начало', schwierig: 'сложный, трудный',
-        übung: 'практическое занятие, упражнение', klar: 'ясно', wohin: 'куда', geht: 'идёт', zeigt: 'показывает', ganze: 'целое, всё', groß: 'большой', wofür: 'для чего', name: 'имя', handy: 'мобильный телефон', schnell: 'быстро',
-        teilt: 'делит', geschickt: 'отправлено', werden: 'становятся; (пассив)', wird: '(пассив) -ся', eigenen: 'собственный', jede: 'каждая', jedes: 'каждый', stimmt: 'верно',
-      },
+Сеть работает по уровням, и у каждого уровня свой протокол. Контрольная сумма показывает, не был ли пакет повреждён по дороге. Сначала Йонасу это казалось сложным, но через неделю всё стало понятно.`,
+      gloss: { netzwerkadministrator: 'сетевой администратор', nürnberg: 'Нюрнберг', absenders: 'отправителя', empfängers: 'получателя', beschädigt: 'повреждён', paketen: 'пакетах', jonas: 'Йонас (имя)', beantworten: 'отвечать на (что-то)', frankfurt: 'Франкфурт', chefin: 'начальница', ganzes: 'целый', dazu: 'к этому', eigenes: 'собственная, своя', fand: '(fand das schwierig) считал это трудным', anfang: 'начало', schwierig: 'трудный', klar: 'ясно', universität: 'университет', kleinen: 'маленьких',},
       questions: [
-        { q: 'Wohin geht die Nachricht von Jonas?', ru: 'Куда идёт сообщение Йонаса?', options: ['Zu einem Server in Graz', 'Zu einem Server in Wien', 'Zu seinem Handy'], answer: 'Zu einem Server in Graz' },
-        { q: 'Was steht im Kopf von jedem Paket?', ru: 'Что написано в заголовке каждого пакета?', options: ['Die IP-Adresse des Absenders und des Empfängers', 'Die ganze Nachricht', 'Der Name der Professorin'], answer: 'Die IP-Adresse des Absenders und des Empfängers' },
-        { q: 'Wofür braucht man den Port?', ru: 'Для чего нужен порт?', options: ['Der Empfänger weiß, welches Programm die Daten bekommt.', 'Der Empfänger weiß, wie groß das Paket ist.', 'Die Daten werden schneller übertragen.'], answer: 'Der Empfänger weiß, welches Programm die Daten bekommt.' },
-        { q: 'Was zeigt die Prüfsumme?', ru: 'Что показывает контрольная сумма?', options: ['Ob ein Paket unterwegs beschädigt wurde', 'Welche Schicht das Paket geschickt hat', 'Wie viele Pakete die Nachricht hat'], answer: 'Ob ein Paket unterwegs beschädigt wurde' },
+        { q: 'Wo arbeitet Jonas jetzt?', ru: 'Где сейчас работает Йонас?', options: ['In einem Krankenhaus', 'An einer Universität', 'In einem Supermarkt'], answer: 'In einem Krankenhaus' },
+        { q: 'Wie wird eine Nachricht übertragen?', ru: 'Как передаётся сообщение?', options: ['In vielen kleinen Paketen', 'Als Ganzes', 'Per Post'], answer: 'In vielen kleinen Paketen' },
+        { q: 'Was zeigt die Prüfsumme?', ru: 'Что показывает контрольная сумма?', options: ['Ob ein Paket beschädigt wurde', 'Wie groß ein Paket ist', 'Wer der Absender ist'], answer: 'Ob ein Paket beschädigt wurde' },
       ],
       translate: [
-        { de: 'Die Nachricht wird in Pakete geteilt.', ru: 'Сообщение делится на пакеты.', wrongRu: ['Сообщение не делится на пакеты.', 'Файл делится на пакеты.'] },
-        { de: 'Jede Schicht hat ihr eigenes Protokoll.', ru: 'У каждого уровня свой протокол.', wrongRu: ['У каждого пакета свой протокол.', 'У всех уровней один протокол.'] },
-        { de: 'Die Daten werden schnell übertragen.', ru: 'Данные передаются быстро.', wrongRu: ['Данные передаются медленно.', 'Данные быстро сохраняются.', 'Данные были быстро переданы.'] },
+        { de: 'Die Nachricht wird in Pakete geteilt.', ru: 'Сообщение делят на пакеты.', wrongRu: ['Сообщение передают целиком.', 'Пакеты объединяют в сообщение.'] },
+        { de: 'Jede Schicht hat ihr eigenes Protokoll.', ru: 'У каждого уровня свой протокол.', wrongRu: ['У всех уровней один протокол.', 'У уровня нет протокола.'] },
+        { de: 'Das Paket wurde unterwegs beschädigt.', ru: 'Пакет был повреждён по дороге.', wrongRu: ['Пакет дошёл без повреждений.', 'Пакет потерялся на сервере.'] },
       ],
     },
     {
-      lesson: 1, title: 'Im Netzwerklabor',
-      de: `Am Donnerstag waren Jonas und seine Kollegin Mira im Netzwerklabor. Dort stehen mehrere Switches, und jeder Computer ist ein Knoten im Netz. Zuerst mussten sie die Topologie zeichnen: Welche Knoten sind direkt verbunden?
+      lesson: 1, title: 'Im Serverraum',
+      de: `Am Donnerstag waren Jonas und seine Kollegin Mira im Testnetz des Krankenhauses. Dort stehen mehrere Switches, und jeder Computer ist ein Knoten im Netz. Zuerst mussten sie die Topologie zeichnen: Welche Knoten sind direkt verbunden?
 
 Dann schickte Mira Pakete an einen Rechner am anderen Ende. Jeder Switch leitet die Pakete weiter, bis sie am Ziel sind. Die Verzögerung war zuerst sehr klein. Als Jonas ein Kabel herauszog, gingen einige Pakete verloren.
 
-Der Tutor erklärte: „Das Protokoll TCP ist zuverlässig. Der Empfänger schickt für jedes Paket eine Bestätigung. Fehlt die Bestätigung, wird das Paket noch einmal gesendet.“ Bei UDP gibt es keine Bestätigung, aber dafür ist es schneller.`,
-      ru: `В четверг Йонас и его однокурсница Мира были в сетевой лаборатории. Там стоят несколько коммутаторов, и каждый компьютер — это узел в сети. Сначала им нужно было нарисовать топологию: какие узлы соединены напрямую?
+Mira erklärte: „Das Protokoll TCP ist zuverlässig. Der Empfänger schickt für jedes Paket eine Bestätigung. Fehlt die Bestätigung, wird das Paket noch einmal gesendet.“ Bei UDP gibt es keine Bestätigung, aber dafür ist es schneller.`,
+      ru: `В четверг Йонас и его коллега Мира были в тестовой сети больницы. Там стоят несколько коммутаторов, и каждый компьютер — это узел сети. Сначала им нужно было нарисовать топологию: какие узлы соединены напрямую?
 
-Потом Мира отправила пакеты на компьютер на другом конце. Каждый коммутатор передаёт пакеты дальше, пока они не дойдут до цели. Задержка сначала была очень маленькой. Когда Йонас выдернул кабель, некоторые пакеты потерялись.
+Потом Мира отправила пакеты на компьютер на другом конце. Каждый коммутатор передаёт пакеты дальше, пока они не дойдут до цели. Задержка сначала была очень маленькой. Когда Йонас выдернул кабель, часть пакетов потерялась.
 
-Тьютор объяснил: «Протокол TCP надёжный. Получатель отправляет подтверждение для каждого пакета. Если подтверждения нет, пакет отправляется ещё раз». В UDP подтверждений нет, но зато он быстрее.`,
-      gloss: {
-        herausziehen: 'вытащить, выдернуть',
-        donnerstag: 'четверг', jonas: 'Йонас (имя)', kollegin: 'коллега, однокурсница', mira: 'Мира (имя)', netzwerklabor: 'сетевая лаборатория', mehrere: 'несколько', switches: 'коммутаторы', computer: 'компьютер',
-        netz: 'сеть', mussten: 'должны были, нужно было', zeichnen: 'рисовать, чертить', direkt: 'напрямую', verbunden: 'соединены', schickte: 'отправила', rechner: 'компьютер', anderen: 'другом',
-        ziel: 'цель, место назначения', klein: 'маленькой', kabel: 'кабель', herauszog: 'выдернул', gingen: 'шли (verloren gingen — потерялись)', einige: 'некоторые', tutor: 'тьютор, ассистент на практике',
-        tcp: 'TCP (сетевой протокол)', udp: 'UDP (сетевой протокол)', fehlt: 'отсутствует, нет', einmal: 'раз (noch einmal — ещё раз)', gesendet: 'отправлен', dafür: 'зато', schneller: 'быстрее',
-        passierte: 'произошло', wurde: 'стала', kleiner: 'меньше', zwei: 'два', sind: 'являются; (Perfekt) -', gegangen: 'ушли (verloren gegangen — потерялись)', langsam: 'медленный', machen: 'делать', pakete: 'пакеты',
-      },
+Мира объяснила: «Протокол TCP надёжный. Получатель отправляет подтверждение для каждого пакета. Если подтверждения нет, пакет отправляется ещё раз». У UDP подтверждения нет, зато он быстрее.`,
+      gloss: { testnetz: 'тестовая сеть', krankenhauses: 'больницы', mehrere: 'несколько', herauszog: 'выдернул', gingen: '(gingen verloren) потерялись', tcp: 'TCP (сетевой протокол)', udp: 'UDP (сетевой протокол)', passierte: 'случилось', vorteil: 'преимущество', zuverlässiger: 'надёжнее', donnerstag: 'четверг', jonas: 'Йонас (имя)', mira: 'Мира (имя)', mussten: 'пришлось, должны были', schickte: 'отправила', rechner: 'компьютеры', kabel: 'кабель', dafür: 'для этого',},
       questions: [
-        { q: 'Was mussten Jonas und Mira zuerst machen?', ru: 'Что Йонасу и Мире нужно было сделать сначала?', options: ['Die Topologie zeichnen', 'Ein Kabel herausziehen', 'Pakete an einen Rechner schicken'], answer: 'Die Topologie zeichnen' },
-        { q: 'Was passierte, als Jonas ein Kabel herauszog?', ru: 'Что произошло, когда Йонас выдернул кабель?', options: ['Einige Pakete gingen verloren.', 'Die Verzögerung wurde kleiner.', 'Der Switch schickte eine Bestätigung.'], answer: 'Einige Pakete gingen verloren.' },
-        { q: 'Warum ist TCP zuverlässig?', ru: 'Почему TCP надёжный?', options: ['Der Empfänger schickt für jedes Paket eine Bestätigung.', 'TCP ist schneller als UDP.', 'Jeder Knoten hat zwei Kabel.'], answer: 'Der Empfänger schickt für jedes Paket eine Bestätigung.' },
+        { q: 'Was mussten Jonas und Mira zuerst zeichnen?', ru: 'Что Йонас и Мира должны были сначала нарисовать?', options: ['Die Topologie', 'Einen Switch', 'Ein Paket'], answer: 'Die Topologie' },
+        { q: 'Was passierte, als Jonas ein Kabel herauszog?', ru: 'Что случилось, когда Йонас выдернул кабель?', options: ['Einige Pakete gingen verloren.', 'Das Netz wurde schneller.', 'Nichts.'], answer: 'Einige Pakete gingen verloren.' },
+        { q: 'Was ist der Vorteil von UDP?', ru: 'В чём преимущество UDP?', options: ['Es ist schneller.', 'Es ist zuverlässiger.', 'Es hat eine Bestätigung.'], answer: 'Es ist schneller.' },
       ],
       translate: [
-        { de: 'Der Switch leitet die Pakete weiter.', ru: 'Коммутатор передаёт пакеты дальше.', wrongRu: ['Коммутатор удаляет пакеты.', 'Коммутатор передавал пакеты дальше.'] },
-        { de: 'Einige Pakete sind verloren gegangen.', ru: 'Некоторые пакеты потерялись.', wrongRu: ['Все пакеты потерялись.', 'Некоторые пакеты дошли.'] },
-        { de: 'Das Protokoll ist zuverlässig, aber langsam.', ru: 'Протокол надёжный, но медленный.', wrongRu: ['Протокол ненадёжный, но быстрый.', 'Протокол надёжный и быстрый.'] },
+        { de: 'Der Switch leitet die Pakete weiter.', ru: 'Коммутатор передаёт пакеты дальше.', wrongRu: ['Коммутатор удаляет пакеты.', 'Коммутатор создаёт пакеты.'] },
+        { de: 'Einige Pakete gingen verloren.', ru: 'Часть пакетов потерялась.', wrongRu: ['Все пакеты дошли.', 'Пакеты пришли дважды.'] },
+        { de: 'TCP ist zuverlässig.', ru: 'TCP надёжный.', wrongRu: ['TCP ненадёжный.', 'UDP надёжный.'] },
       ],
     },
   ],

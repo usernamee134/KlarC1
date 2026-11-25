@@ -5,7 +5,7 @@ import type { Module } from '../types.ts';
 
 export const module: Module = {
   id: 'informatik-a21-07-datenbanken', sphere: 'informatik', level: 'A2.1',
-  title: 'Datenbanken', subtitle: 'Таблицы, записи, запросы и резервные копии на примере школьной библиотеки.',
+  title: 'Datenbanken', subtitle: 'Таблицы, записи, запросы и резервные копии на примере библиотеки.',
   words: [
     { id: 'inf-a21-07-datenbank', icon: 'Database', imageQuery: 'database server', de: 'Datenbank', pos: 'noun', article: 'die', plural: 'Datenbanken', ru: 'база данных', parts: ['Daten', 'bank'], collocation: { de: 'eine Datenbank anlegen', ru: 'создать базу данных', accept: ['eine Datenbank erstellen'] }, example: { de: 'Alle Bücher sind jetzt in der Datenbank.', ru: 'Все книги теперь в базе данных.', cloze: 'Datenbank' } },
     { id: 'inf-a21-07-tabelle', icon: 'Table', imageQuery: 'spreadsheet', de: 'Tabelle', pos: 'noun', article: 'die', plural: 'Tabellen', ru: 'таблица', collocation: { de: 'eine Tabelle anlegen', ru: 'создать таблицу', accept: ['eine Tabelle erstellen'] }, example: { de: 'Die Tabelle hat Spalten für Titel und Autor.', ru: 'В таблице есть столбцы для названия и автора.', cloze: 'Tabelle' } },

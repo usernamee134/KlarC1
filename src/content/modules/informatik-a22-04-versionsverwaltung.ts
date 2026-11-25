@@ -27,21 +27,21 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Wer hat das geändert?',
-      de: `Felix macht im Sommer ein Praktikum bei einer kleinen Softwarefirma in Wien. Am ersten Tag erklärte ihm seine Kollegin Sara, wie das Team mit Versionsverwaltung arbeitet.
+      de: `Felix macht im Sommer ein Praktikum bei einer kleinen Softwarefirma in Hamburg. Am ersten Tag erklärte ihm seine Kollegin Sara, wie das Team mit Versionsverwaltung arbeitet.
 
 Der ganze Code liegt in einem Repository. Wenn jemand etwas ändert, speichert er die Änderung mit einem Commit. Jeder Commit hat eine kurze Nachricht, damit die anderen wissen, was passiert ist.
 
 Im Verlauf sieht man alle Commits: wer etwas geändert hat und wann. Mit einem Befehl kann man zwei Versionen vergleichen.
 
 Am Nachmittag machte Felix einen Fehler, und die App startete nicht mehr. Er war nervös, aber Sara blieb ruhig: „Kein Problem, wir setzen den Code einfach auf den letzten Stand zurück.“ Nach einer Minute funktionierte alles wieder.`,
-      ru: `Летом Феликс проходит практику в небольшой софтверной фирме в Вене. В первый день его коллега Сара объяснила ему, как команда работает с системой контроля версий.
+      ru: `Летом Феликс проходит практику в небольшой софтверной фирме в Гамбурге. В первый день его коллега Сара объяснила ему, как команда работает с системой контроля версий.
 
 Весь код лежит в одном репозитории. Когда кто-то что-то меняет, он сохраняет изменение коммитом. У каждого коммита есть короткое сообщение, чтобы остальные знали, что произошло.
 
 В истории видны все коммиты: кто что изменил и когда. С помощью одной команды можно сравнить две версии.
 
 После обеда Феликс сделал ошибку, и приложение перестало запускаться. Он нервничал, но Сара оставалась спокойной: «Не проблема, мы просто откатим код к последнему состоянию». Через минуту всё снова работало.`,
-      gloss: {
+      gloss: { hamburg: 'Гамбург',
         felix: 'Феликс (имя)', sara: 'Сара (имя)', sommer: 'лето', praktikum: 'практика, стажировка', kleinen: 'небольшой', softwarefirma: 'софтверная фирма',
         wien: 'Вена', ersten: 'первый', erklärte: 'объяснила', kollegin: 'коллега (женщина)', team: 'команда', ganze: 'весь', code: 'код', liegt: 'лежит',
         ändert: 'меняет', speichert: 'сохраняет', kurze: 'короткое', nachricht: 'сообщение', anderen: 'остальные', geändert: 'изменил', befehl: 'команда',

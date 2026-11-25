@@ -27,17 +27,17 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Wie kommt die Seite auf den Bildschirm?',
-      de: `Jonas studiert Informatik an der TU Wien und macht ein Praktikum bei einem kleinen Start-up. Die Firma entwickelt eine Webanwendung für Leihräder in Wien. Am ersten Tag erklärte ihm seine Kollegin Mira, wie das Web funktioniert.
+      de: `Jonas hat gerade seine Ausbildung beendet und macht jetzt ein Praktikum bei einem kleinen Start-up. Die Firma entwickelt eine Webanwendung für Leihräder in Leipzig. Am ersten Tag erklärte ihm seine Kollegin Mira, wie das Web funktioniert.
 
 „Wenn du die Seite öffnest, schickt der Client eine Anfrage an den Server“, sagte sie. „Die Anfrage wird vom Server verarbeitet, und dann kommt eine Antwort zurück. In der Antwort steht immer ein Statuscode. Wenn etwas fehlt, sieht man den bekannten Fehler ‚Nicht gefunden‘.“
 
 Danach zeigte Mira ihm die Schnittstelle der Firma. Sie hat viele Endpunkte: Ein Endpunkt liefert die freien Räder, ein anderer die Preise. Jonas durfte selbst eine Anfrage schreiben. Zuerst war er nervös, aber die Antwort kam sofort.`,
-      ru: `Йонас изучает информатику в Венском техническом университете и проходит практику в небольшом стартапе. Фирма разрабатывает веб-приложение для прокатных велосипедов в Вене. В первый день его коллега Мира объяснила ему, как работает веб.
+      ru: `Йонас только что закончил профобучение и теперь проходит практику в небольшом стартапе. Фирма разрабатывает веб-приложение для прокатных велосипедов в Лейпциге. В первый день его коллега Мира объяснила ему, как работает веб.
 
 «Когда ты открываешь страницу, клиент отправляет запрос на сервер, — сказала она. — Запрос обрабатывается сервером, и потом приходит ответ. В ответе всегда есть код состояния. Если чего-то нет, видишь известную ошибку „Не найдено“».
 
 Потом Мира показала ему API фирмы. У него много эндпоинтов: один эндпоинт отдаёт свободные велосипеды, другой — цены. Йонасу разрешили самому написать запрос. Сначала он нервничал, но ответ пришёл сразу.`,
-      gloss: {
+      gloss: { leipzig: 'Лейпциг', universität: 'университет',
         jonas: 'Йонас (имя)', mira: 'Мира (имя)', informatik: 'информатика', tu: 'TU — технический университет', wien: 'Вена', praktikum: 'практика, стажировка',
         kleinen: 'небольшом', 'start-up': 'стартап', firma: 'фирма', entwickelt: 'разрабатывает', leihräder: 'прокатные велосипеды',
         ersten: 'первый', tag: 'день', erklärte: 'объяснила', kollegin: 'коллега (женщина)', web: 'веб, интернет', funktioniert: 'работает, функционирует',
@@ -48,7 +48,7 @@ Danach zeigte Mira ihm die Schnittstelle der Firma. Sie hat viele Endpunkte: Ein
         wo: 'где', macht: 'делает', großen: 'большой', bank: 'банк', namen: 'имена', kollegen: 'коллег', wie: 'как', fühlte: 'чувствовал', müde: 'усталый', wütend: 'злой', was: 'что', welche: 'какие',
       },
       questions: [
-        { q: 'Wo macht Jonas ein Praktikum?', ru: 'Где Йонас проходит практику?', options: ['Bei einem kleinen Start-up', 'An der TU Wien', 'Bei einer großen Bank'], answer: 'Bei einem kleinen Start-up' },
+        { q: 'Wo macht Jonas ein Praktikum?', ru: 'Где Йонас проходит практику?', options: ['Bei einem kleinen Start-up', 'An einer Universität', 'Bei einer großen Bank'], answer: 'Bei einem kleinen Start-up' },
         { q: 'Was steht immer in der Antwort?', ru: 'Что всегда есть в ответе?', options: ['Ein Statuscode', 'Ein Endpunkt', 'Die Preise'], answer: 'Ein Statuscode' },
         { q: 'Was liefert ein Endpunkt der Schnittstelle?', ru: 'Что отдаёт один из эндпоинтов API?', options: ['Die freien Räder', 'Die Namen der Kollegen', 'Den Statuscode der Firma'], answer: 'Die freien Räder' },
         { q: 'Wie fühlte sich Jonas zuerst?', ru: 'Как Йонас чувствовал себя сначала?', options: ['Er war nervös.', 'Er war müde.', 'Er war wütend.'], answer: 'Er war nervös.' },
@@ -65,13 +65,13 @@ Danach zeigte Mira ihm die Schnittstelle der Firma. Sie hat viele Endpunkte: Ein
 
 Mira arbeitet im Backend, ihr Kollege Daniel ist für das Frontend verantwortlich. Das Frontend wurde mit einem modernen Framework gebaut. Es ruft die Daten über die Schnittstelle ab und stellt sie als Karte dar.
 
-Jonas fand das Problem schnell: Das Frontend rief bei jedem Klick alle Räder in Wien ab, nicht nur die Räder in der Nähe. Außerdem schickte das Backend die Daten in einem sehr großen Format. Gemeinsam mit Mira änderte Jonas beide Teile. Danach konnte man die Seite in einer Sekunde laden, und die Chefin war zufrieden.`,
+Jonas fand das Problem schnell: Das Frontend rief bei jedem Klick alle Räder in Leipzig ab, nicht nur die Räder in der Nähe. Außerdem schickte das Backend die Daten in einem sehr großen Format. Gemeinsam mit Mira änderte Jonas beide Teile. Danach konnte man die Seite in einer Sekunde laden, und die Chefin war zufrieden.`,
       ru: `Через две недели Йонас получил своё первое собственное задание. Время загрузки страницы с велосипедами было слишком долгим, а иногда страница вообще не реагировала.
 
 Мира работает над бэкендом, её коллега Даниэль отвечает за фронтенд. Фронтенд был сделан на современном фреймворке. Он получает данные через API и отображает их в виде карты.
 
-Йонас быстро нашёл проблему: при каждом клике фронтенд запрашивал все велосипеды в Вене, а не только велосипеды поблизости. Кроме того, бэкенд отправлял данные в очень большом формате. Вместе с Мирой Йонас изменил обе части. После этого страница загружалась за одну секунду, и начальница была довольна.`,
-      gloss: {
+Йонас быстро нашёл проблему: при каждом клике фронтенд запрашивал все велосипеды в Лейпциге, а не только велосипеды поблизости. Кроме того, бэкенд отправлял данные в очень большом формате. Вместе с Мирой Йонас изменил обе части. После этого страница загружалась за одну секунду, и начальница была довольна.`,
+      gloss: { leipzig: 'Лейпциг',
         reagierte: 'реагировал(а), отреагировал(а)',
         jonas: 'Йонас (имя)', mira: 'Мира (имя)', daniel: 'Даниэль (имя)', wien: 'Вена', zwei: 'две', wochen: 'недели', bekam: 'получил', erste: 'первое', eigene: 'собственное', aufgabe: 'задание',
         fahrradseite: 'страница с велосипедами', zu: 'слишком', lang: 'долгий, длинный', manchmal: 'иногда', gar: 'вообще (gar nicht — вообще не)', seite: 'страница',
@@ -85,7 +85,7 @@ Jonas fand das Problem schnell: Das Frontend rief bei jedem Klick alle Räder in
       questions: [
         { q: 'Was war das Problem der Fahrradseite?', ru: 'В чём была проблема страницы с велосипедами?', options: ['Die Ladezeit war zu lang.', 'Die Preise waren zu hoch.', 'Das Framework war zu alt.'], answer: 'Die Ladezeit war zu lang.' },
         { q: 'Wer ist für das Frontend verantwortlich?', ru: 'Кто отвечает за фронтенд?', options: ['Daniel', 'Mira', 'Jonas'], answer: 'Daniel' },
-        { q: 'Welche Daten rief das Frontend bei jedem Klick ab?', ru: 'Какие данные запрашивал фронтенд при каждом клике?', options: ['Alle Räder in Wien', 'Nur die Räder in der Nähe', 'Die Daten der Kunden'], answer: 'Alle Räder in Wien' },
+        { q: 'Welche Daten rief das Frontend bei jedem Klick ab?', ru: 'Какие данные запрашивал фронтенд при каждом клике?', options: ['Alle Räder in Leipzig', 'Nur die Räder in der Nähe', 'Die Daten der Kunden'], answer: 'Alle Räder in Leipzig' },
         { q: 'Wie lange dauerte das Laden danach?', ru: 'Сколько длилась загрузка после этого?', options: ['Eine Sekunde', 'Zehn Sekunden', 'Eine Minute'], answer: 'Eine Sekunde' },
       ],
       translate: [
