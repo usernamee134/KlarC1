@@ -84,7 +84,7 @@ import { module as m80 } from './informatik-a21-06-apps.ts';
 import { module as m81 } from './informatik-a21-07-datenbanken.ts';
 import { module as m82 } from './informatik-a21-08-team.ts';
 import { module as m83 } from './informatik-a21-09-cloud.ts';
-import { module as m84 } from './informatik-a21-10-studium.ts';
+import { module as m84 } from './informatik-a21-10-jobsuche.ts';
 import { module as m85 } from './informatik-a22-02-datenstrukturen.ts';
 import { module as m86 } from './informatik-a22-03-objektorientierung.ts';
 import { module as m87 } from './informatik-a22-04-versionsverwaltung.ts';

@@ -25,24 +25,24 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Hanna lernt online',
-      de: `Hanna ist fünfzehn und wohnt in Wien. Sie macht online einen Kurs: Programmieren für Anfänger. Jede Woche gibt es eine neue Lektion.
+      de: `Hanna ist dreißig und wohnt in Dresden. Sie macht online einen Kurs: Programmieren für Anfänger. Jede Woche gibt es eine neue Lektion.
 
-Heute schaut Hanna das Video zur dritten Lektion an. Das Video ist zwanzig Minuten lang. Hanna setzt ihre Kopfhörer auf, denn ihr Bruder spielt laut Gitarre.
+Heute schaut Hanna das Video zur dritten Lektion an. Das Video ist zwanzig Minuten lang. Hanna setzt ihre Kopfhörer auf, denn ihr Sohn spielt laut Gitarre.
 
 Danach hat der Kurs eine Live-Stunde. Hanna schaltet die Webcam ein. Der Lehrer fragt: „Hallo! Wer hat eine Frage?“ Hanna will etwas fragen, aber ihr Mikrofon funktioniert nicht. Sie startet den Computer neu, und jetzt geht es.
 
 Am Ende macht Hanna die Aufgabe. Sie ist nicht leicht, aber Hanna schafft es.`,
-      ru: `Ханне пятнадцать лет, она живёт в Вене. Она проходит онлайн-курс: программирование для начинающих. Каждую неделю есть новый урок.
+      ru: `Ханне тридцать лет, она живёт в Дрездене. Она проходит онлайн-курс: программирование для начинающих. Каждую неделю есть новый урок.
 
-Сегодня Ханна смотрит видео к третьему уроку. Видео длится двадцать минут. Ханна надевает наушники, потому что её брат громко играет на гитаре.
+Сегодня Ханна смотрит видео к третьему уроку. Видео длится двадцать минут. Ханна надевает наушники, потому что её сын громко играет на гитаре.
 
 Потом у курса онлайн-занятие. Ханна включает веб-камеру. Учитель спрашивает: «Привет! У кого есть вопрос?» Ханна хочет что-то спросить, но её микрофон не работает. Она перезагружает компьютер, и теперь всё работает.
 
 В конце Ханна выполняет задание. Оно нелёгкое, но Ханна справляется.`,
-      gloss: { hanna: 'Ханна (имя)', fünfzehn: 'пятнадцать', wien: 'Вена', anfänger: 'начинающие', dritten: 'третьему', gitarre: 'гитара', 'live-stunde': 'онлайн-занятие в прямом эфире', startet: 'запускает (neu starten — перезагрузить)', neu: 'заново (neu starten — перезагрузить); новый', englisch: 'английский язык', setzt: 'надевает (aufsetzen)', auf: 'на; (aufsetzen) надевать', ein: 'включает (einschalten — приставка ein)', an: '(anschauen — смотреть) отделяемая приставка', laut: 'громко', schafft: 'справляется (es schaffen)' },
+      gloss: { dresden: 'Дрезден', hanna: 'Ханна (имя)', fünfzehn: 'пятнадцать', wien: 'Вена', anfänger: 'начинающие', dritten: 'третьему', gitarre: 'гитара', 'live-stunde': 'онлайн-занятие в прямом эфире', startet: 'запускает (neu starten — перезагрузить)', neu: 'заново (neu starten — перезагрузить); новый', englisch: 'английский язык', setzt: 'надевает (aufsetzen)', auf: 'на; (aufsetzen) надевать', ein: 'включает (einschalten — приставка ein)', an: '(anschauen — смотреть) отделяемая приставка', laut: 'громко', schafft: 'справляется (es schaffen)' },
       questions: [
         { q: 'Was lernt Hanna im Kurs?', ru: 'Что Ханна изучает на курсе?', options: ['Programmieren', 'Englisch', 'Gitarre'], answer: 'Programmieren' },
-        { q: 'Warum setzt Hanna ihre Kopfhörer auf?', ru: 'Почему Ханна надевает наушники?', options: ['Ihr Bruder spielt laut Gitarre.', 'Das Video ist sehr leise.', 'Ihr Mikrofon ist kaputt.'], answer: 'Ihr Bruder spielt laut Gitarre.' },
+        { q: 'Warum setzt Hanna ihre Kopfhörer auf?', ru: 'Почему Ханна надевает наушники?', options: ['Ihr Sohn spielt laut Gitarre.', 'Das Video ist sehr leise.', 'Ihr Mikrofon ist kaputt.'], answer: 'Ihr Sohn spielt laut Gitarre.' },
         { q: 'Was funktioniert in der Live-Stunde nicht?', ru: 'Что не работает на онлайн-занятии?', options: ['Das Mikrofon', 'Die Webcam', 'Die Kopfhörer'], answer: 'Das Mikrofon' },
       ],
       translate: [
@@ -53,17 +53,17 @@ Am Ende macht Hanna die Aufgabe. Sie ist nicht leicht, aber Hanna schafft es.`,
     },
     {
       lesson: 1, title: 'Deutsch am Abend',
-      de: `Niko studiert an der TU Wien. Am Abend lernt er online Deutsch. Die Lernplattform ist einfach: Da findet er Videos, Texte und einen Chat.
+      de: `Niko arbeitet als Entwickler in München. Am Abend lernt er online Deutsch. Die Lernplattform ist einfach: Da findet er Videos, Texte und einen Chat.
 
-Heute ist die Stunde live. Die Lehrerin spricht, aber der Ton ist schlecht. Niko schreibt in den Chat: „Ich höre nichts!“ Ein Student hat laut Musik im Zimmer. Die Lehrerin sagt: „Bitte schaltet alle das Mikrofon stumm.“ Jetzt ist der Ton gut.
+Heute ist die Stunde live. Die Lehrerin spricht, aber der Ton ist schlecht. Niko schreibt in den Chat: „Ich höre nichts!“ Ein Teilnehmer hat laut Musik im Zimmer. Die Lehrerin sagt: „Bitte schaltet alle das Mikrofon stumm.“ Jetzt ist der Ton gut.
 
 Nach einer Stunde machen alle eine Pause. Dann wiederholt die Lehrerin die Wörter von gestern. Am Freitag hat Niko einen Test geschrieben. Er hat ihn geschafft und bekommt jetzt ein Zertifikat.`,
-      ru: `Нико учится в Венском техническом университете. Вечером он онлайн изучает немецкий. Учебная платформа простая: там он находит видео, тексты и чат.
+      ru: `Нико работает разработчиком в Мюнхене. Вечером он онлайн изучает немецкий. Учебная платформа простая: там он находит видео, тексты и чат.
 
-Сегодня занятие в прямом эфире. Учительница говорит, но звук плохой. Нико пишет в чат: «Я ничего не слышу!» У одного студента в комнате громко играет музыка. Учительница говорит: «Пожалуйста, все выключите микрофон». Теперь звук хороший.
+Сегодня занятие в прямом эфире. Учительница говорит, но звук плохой. Нико пишет в чат: «Я ничего не слышу!» У одного участника в комнате громко играет музыка. Учительница говорит: «Пожалуйста, все выключите микрофон». Теперь звук хороший.
 
 Через час все делают перерыв. Потом учительница повторяет вчерашние слова. В пятницу Нико написал тест. Он его сдал и теперь получает сертификат.`,
-      gloss: { niko: 'Нико (имя)', tu: 'TU — технический университет', wien: 'Вена', deutsch: 'немецкий язык', live: 'в прямом эфире', spricht: 'говорит', freitag: 'пятница', 'live-stunde': 'онлайн-занятие в прямом эфире', texte: 'тексты', wörter: 'слова', laut: 'громко', geschafft: 'справился; (тест) сдал' },
+      gloss: { teilnehmer: 'участник', münchen: 'Мюнхен', niko: 'Нико (имя)', tu: 'TU — технический университет', wien: 'Вена', deutsch: 'немецкий язык', live: 'в прямом эфире', spricht: 'говорит', freitag: 'пятница', 'live-stunde': 'онлайн-занятие в прямом эфире', texte: 'тексты', wörter: 'слова', laut: 'громко', geschafft: 'справился; (тест) сдал' },
       questions: [
         { q: 'Was ist in der Live-Stunde das Problem?', ru: 'В чём проблема на онлайн-занятии?', options: ['Der Ton ist schlecht.', 'Die Webcam ist kaputt.', 'Der Chat funktioniert nicht.'], answer: 'Der Ton ist schlecht.' },
         { q: 'Was macht die Lehrerin nach der Pause?', ru: 'Что делает учительница после перерыва?', options: ['Sie wiederholt die Wörter.', 'Sie schreibt einen Test.', 'Sie zeigt ein Video.'], answer: 'Sie wiederholt die Wörter.' },

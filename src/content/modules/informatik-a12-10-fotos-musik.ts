@@ -49,17 +49,17 @@ Dann macht sie ein Album. Es heißt „Prater“. Emma teilt das Album mit der K
     },
     {
       lesson: 1, title: 'Musik in der WG',
-      de: `Valentin studiert an der TU Wien und wohnt mit Pia in einer WG. Valentin hört gern Musik. Er streamt jeden Tag Lieder auf dem Handy.
+      de: `Valentin arbeitet in Leipzig und wohnt mit Pia in einer WG. Valentin hört gern Musik. Er streamt jeden Tag Lieder auf dem Handy.
 
-Am Freitag hat Pia Geburtstag. Valentin macht eine Playlist für die Party. Sie hat fünfzig Lieder. Das erste Lied ist von Falco, denn Pia liebt Musik aus Österreich.
+Am Freitag hat Pia Geburtstag. Valentin macht eine Playlist für die Party. Sie hat fünfzig Lieder. Das erste Lied ist von Nena, denn Pia liebt Musik aus den Achtzigern.
 
 Am Abend kommen viele Freunde. Der Lautsprecher ist neu und sehr laut. Um elf klopft die Nachbarin: „Bitte leise! Ich muss morgen früh arbeiten.“ Valentin macht die Musik leise. Die Party geht weiter.`,
-      ru: `Валентин учится в Венском техническом университете и живёт с Пией в общей квартире. Валентин любит слушать музыку. Каждый день он слушает песни онлайн на телефоне.
+      ru: `Валентин работает в Лейпциге и живёт с Пией в общей квартире. Валентин любит слушать музыку. Каждый день он слушает песни онлайн на телефоне.
 
-В пятницу у Пии день рождения. Валентин делает плейлист для вечеринки. В нём пятьдесят песен. Первая песня — Фалько, потому что Пия любит музыку из Австрии.
+В пятницу у Пии день рождения. Валентин делает плейлист для вечеринки. В нём пятьдесят песен. Первая песня — Нены, потому что Пия любит музыку восьмидесятых.
 
 Вечером приходит много друзей. Колонка новая и очень громкая. В одиннадцать стучит соседка: «Потише, пожалуйста! Мне завтра рано на работу». Валентин делает музыку тише. Вечеринка продолжается.`,
-      gloss: { valentin: 'Валентин (имя)', tu: 'TU — технический университет', wien: 'Вена', pia: 'Пия (имя)', wg: 'WG — общая квартира (Wohngemeinschaft)', freitag: 'пятница', geburtstag: 'день рождения', party: 'вечеринка', fünfzig: 'пятьдесят', falco: 'Фалько (австрийский певец)', liebt: 'любит', österreich: 'Австрия', klopft: 'стучит', nachbarin: 'соседка', früh: 'рано', worauf: 'на чём', fernseher: 'телевизор', fünfzehn: 'пятнадцать', mitfeiern: 'праздновать вместе', weiter: 'дальше (weitergehen — продолжаться)', macht: 'делает' },
+      gloss: { nena: 'Нена (немецкая певица)', achtzigern: '(aus den Achtzigern) из восьмидесятых', leipzig: 'Лейпциг', valentin: 'Валентин (имя)', tu: 'TU — технический университет', wien: 'Вена', pia: 'Пия (имя)', wg: 'WG — общая квартира (Wohngemeinschaft)', freitag: 'пятница', geburtstag: 'день рождения', party: 'вечеринка', fünfzig: 'пятьдесят', falco: 'Фалько (австрийский певец)', liebt: 'любит', österreich: 'Австрия', klopft: 'стучит', nachbarin: 'соседка', früh: 'рано', worauf: 'на чём', fernseher: 'телевизор', fünfzehn: 'пятнадцать', mitfeiern: 'праздновать вместе', weiter: 'дальше (weitergehen — продолжаться)', macht: 'делает' },
       questions: [
         { q: 'Worauf streamt Valentin die Lieder?', ru: 'На чём Валентин слушает песни онлайн?', options: ['Auf dem Handy', 'Auf dem Computer', 'Auf dem Fernseher'], answer: 'Auf dem Handy' },
         { q: 'Wie viele Lieder hat die Playlist?', ru: 'Сколько песен в плейлисте?', options: ['Fünfzig', 'Fünfzehn', 'Elf'], answer: 'Fünfzig' },

@@ -77,13 +77,13 @@ Am Abend sucht Lea die Datei. Wo ist sie? Lea öffnet den Ordner „Schule“. D
   },
   {
     lesson: 1, title: 'Ein Tag mit Technik',
-    de: `Tom studiert Informatik. Am Morgen lädt er eine App auf sein Handy herunter. Die App ist kostenlos. Dann liest er seine E-Mails. Eine E-Mail ist Werbung. Tom löscht sie sofort.
+    de: `Tom arbeitet im Büro. Am Morgen lädt er eine App auf sein Handy herunter. Die App ist kostenlos. Dann liest er seine E-Mails. Eine E-Mail ist Werbung. Tom löscht sie sofort.
 
 Am Nachmittag will Tom ein Dokument drucken. Aber der Drucker druckt nicht. Tom drückt jede Taste. Nichts passiert! Er sucht im Internet eine Lösung. Ein neues Programm hilft. Tom lädt das Programm herunter, und jetzt funktioniert der Drucker wieder.`,
-    ru: `Том изучает информатику. Утром он скачивает приложение на свой телефон. Приложение бесплатное. Потом он читает свои письма. Одно письмо — реклама. Том сразу его удаляет.
+    ru: `Том работает в офисе. Утром он скачивает приложение на свой телефон. Приложение бесплатное. Потом он читает свои письма. Одно письмо — реклама. Том сразу его удаляет.
 
 Днём Том хочет распечатать документ. Но принтер не печатает. Том нажимает каждую клавишу. Ничего не происходит! Он ищет решение в интернете. Помогает новая программа. Том скачивает программу, и теперь принтер снова работает.`,
-    gloss: { tom: 'Том (имя)', informatik: 'информатика', technik: 'техника', app: 'приложение', werbung: 'реклама', nachmittag: 'вторая половина дня', dokument: 'документ', drucken: 'печатать, распечатывать', druckt: 'печатает', lösung: 'решение', zweimal: 'два раза', langsam: 'медленный; медленно' },
+    gloss: { büro: 'офис', tom: 'Том (имя)', informatik: 'информатика', technik: 'техника', app: 'приложение', werbung: 'реклама', nachmittag: 'вторая половина дня', dokument: 'документ', drucken: 'печатать, распечатывать', druckt: 'печатает', lösung: 'решение', zweimal: 'два раза', langsam: 'медленный; медленно' },
     questions: [
       { q: 'Was macht Tom mit der Werbung?', ru: 'Что Том делает с рекламой?', options: ['Er löscht sie.', 'Er druckt sie.', 'Er liest sie zweimal.'], answer: 'Er löscht sie.' },
       { q: 'Was ist am Nachmittag das Problem?', ru: 'В чём проблема днём?', options: ['Der Drucker druckt nicht.', 'Das Handy ist kaputt.', 'Das Internet ist langsam.'], answer: 'Der Drucker druckt nicht.' },

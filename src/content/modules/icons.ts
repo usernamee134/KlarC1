@@ -83,7 +83,7 @@ import { icons as i80 } from './informatik-a21-06-apps.icons.ts';
 import { icons as i81 } from './informatik-a21-07-datenbanken.icons.ts';
 import { icons as i82 } from './informatik-a21-08-team.icons.ts';
 import { icons as i83 } from './informatik-a21-09-cloud.icons.ts';
-import { icons as i84 } from './informatik-a21-10-studium.icons.ts';
+import { icons as i84 } from './informatik-a21-10-jobsuche.icons.ts';
 import { icons as i85 } from './informatik-a22-02-datenstrukturen.icons.ts';
 import { icons as i86 } from './informatik-a22-03-objektorientierung.icons.ts';
 import { icons as i87 } from './informatik-a22-04-versionsverwaltung.icons.ts';
