@@ -48,7 +48,7 @@ function serverMessages() {
   const files: string[] = [];
   const walk = (dir: string) => { for (const name of readdirSync(dir)) { const p = join(dir, name); if (statSync(p).isDirectory()) walk(p); else if (p.endsWith('.ts')) files.push(p); } };
   walk('src/app/api');
-  files.push(...['auth', 'auth-local', 'auth-http', 'email-verification', 'password-reset'].map(f => `src/lib/${f}.ts`));
+  files.push(...['auth', 'auth-local', 'auth-http', 'email-verification', 'password-reset', 'leads'].map(f => `src/lib/${f}.ts`));
   const found = new Set<string>();
   for (const file of files) for (const m of readFileSync(file, 'utf8').matchAll(/'([^'\n]*[А-Яа-яЁё][^'\n]*)'/g)) found.add(m[1]);
   return [...found].filter(text => text !== 'УДАЛИТЬ' && text !== 'ВИДАЛИТИ');

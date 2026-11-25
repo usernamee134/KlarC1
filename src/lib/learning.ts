@@ -25,16 +25,20 @@ export const skillNames = ['Lesen', 'Hören', 'Schreiben', 'Sprechen', 'Grammati
 /** Content exists up to A2.2 so far: A1 → A1.1, A2 → A2.1, B1 and above start with A2.2 until new modules arrive. */
 export const contentLevelFor = (level: Level | undefined): ContentLevel => !level || level === 'A1' ? 'A1.1' : level === 'A2' ? 'A2.1' : 'A2.2';
 
+/** Work-oriented exam goals offered in onboarding. Older profiles may still hold a study exam (e.g. ÖSD C1) — kept as is. */
+export const workExams = ['Ohne Prüfung', 'Goethe-Zertifikat A2', 'telc Deutsch A2', 'ÖSD Zertifikat A2', 'DTZ (A2/B1)', 'Goethe-Zertifikat B1', 'telc Deutsch B1', 'ÖSD Zertifikat B1', 'telc Deutsch B1·B2 Pflege'];
+export const defaultWorkExam = 'Ohne Prüfung';
+
 // ---------- placement (unchanged short screening) ----------
 export const placement = [
   { question: 'Hallo! Ich ___ Mila.', options: ['heiße', 'heißt', 'heißen'], correct: 0 },
-  { question: 'Wo wohnst du? — Ich wohne ___ Wien.', options: ['aus', 'in', 'nach'], correct: 1 },
-  { question: 'Ich interessiere mich ___ ein Studium in Wien.', options: ['an', 'für', 'mit'], correct: 1 },
-  { question: 'Ich lerne Deutsch, ___ ich in Wien studieren möchte.', options: ['weil', 'obwohl', 'trotzdem'], correct: 0 },
-  { question: 'Wenn ich mehr Zeit hätte, ___ ich häufiger Vorlesungen besuchen.', options: ['werde', 'würde', 'wurde'], correct: 1 },
-  { question: 'Die Daten, ___ wir ausgewertet haben, bestätigen die Hypothese.', options: ['denen', 'deren', 'die'], correct: 2 },
-  { question: 'Welche Formulierung passt in einen wissenschaftlichen Text?', options: ['Das ist halt so.', 'Die Ergebnisse deuten darauf hin, dass …', 'Ich finde das mega.'], correct: 1 },
-  { question: '„Ungeachtet der methodischen Einschränkungen sind die Befunde konsistent.“ bedeutet:', options: ['Die Einschränkungen widerlegen die Befunde.', 'Trotz Einschränkungen stimmen die Ergebnisse überein.', 'Die Methode ist uneingeschränkt gültig.'], correct: 1 },
+  { question: 'Wo wohnst du? — Ich wohne ___ Berlin.', options: ['aus', 'in', 'nach'], correct: 1 },
+  { question: 'Ich interessiere mich ___ eine Stelle in der Pflege.', options: ['an', 'für', 'mit'], correct: 1 },
+  { question: 'Ich lerne Deutsch, ___ ich in Deutschland arbeiten möchte.', options: ['weil', 'obwohl', 'trotzdem'], correct: 0 },
+  { question: 'Wenn ich mehr Zeit hätte, ___ ich einen Sprachkurs besuchen.', options: ['werde', 'würde', 'wurde'], correct: 1 },
+  { question: 'Die Unterlagen, ___ wir geschickt haben, sind vollständig.', options: ['denen', 'deren', 'die'], correct: 2 },
+  { question: 'Welche Formulierung passt in eine Bewerbung?', options: ['Ich will den Job halt.', 'Hiermit bewerbe ich mich um die Stelle als …', 'Ich finde den Job mega.'], correct: 1 },
+  { question: '„Ungeachtet der kurzfristigen Personalengpässe ist die Versorgung gesichert.“ bedeutet:', options: ['Wegen der Engpässe gibt es keine Versorgung.', 'Trotz fehlender Mitarbeiter ist die Versorgung sicher.', 'Es gibt genug Personal für alle Schichten.'], correct: 1 },
 ];
 export function placementLevel(answers: number[]): Level {
   const score = placement.reduce((n, q, i) => n + Number(q.correct === answers[i]), 0);

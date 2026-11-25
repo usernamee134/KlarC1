@@ -113,7 +113,6 @@ export default function ProfileScreen({ user, progress, onEditPlan, onUserChange
         {plan ? <dl className="account-plan">
           <dt>{p.planName}</dt><dd>{plan.name || user.name}</dd>
           <dt>{p.level}</dt><dd>{plan.level}</dd>
-          <dt>{p.track}</dt><dd>{t.tracks[plan.track] ?? plan.track}</dd>
           <dt>{p.exam}</dt><dd>{plan.exam}</dd>
           <dt>{p.examDate}</dt><dd>{plan.date ? plan.date.split('-').reverse().join('.') : p.noDate}</dd>
         </dl> : <p className="muted">{p.noPlan}</p>}

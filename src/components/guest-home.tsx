@@ -1,9 +1,13 @@
 import Link from 'next/link';
-import { ArrowRight, BookOpen, Check, GraduationCap, Leaf, MessageCircle, RotateCcw } from 'lucide-react';
+import { ArrowRight, BookOpen, Check, Code2, HeartPulse, Home, Leaf, MessageCircle, RotateCcw } from 'lucide-react';
 import { LanguageSwitcher } from '@/i18n/client';
 import { getDict } from '@/i18n/server';
+import LeadForm from '@/components/lead-form';
 
 const featureIcons = [BookOpen, MessageCircle, RotateCcw];
+const sphereIcons = [Home, HeartPulse, Code2];
+const sphereDe = ['Alltag & Behörden', 'Pflege & Medizin', 'IT & Software'];
+const readyLevels = new Set(['A1', 'A2']);
 
 export default async function GuestHome() {
   const t = await getDict(); const g = t.guest;
@@ -29,17 +33,22 @@ export default async function GuestHome() {
           <p className="guest-note">{g.already}<Link href="/login">{g.continue}</Link></p>
         </div>
         <div className="guest-preview" aria-label={g.previewAria}>
-          <div className="guest-preview-top"><span>{g.firstStep}</span><span className="pill">A2 · Cybersecurity</span></div>
-          <div className="guest-postcard"><span>WIEN, ÖSTERREICH</span><GraduationCap size={65} strokeWidth={1} aria-hidden="true" /><p lang="de">die Schwachstelle</p><span>{g.compound}</span></div>
+          <div className="guest-preview-top"><span>{g.firstStep}</span><span className="pill">A1 · Pflege</span></div>
+          <div className="guest-postcard"><span>DEUTSCHLAND · ÖSTERREICH</span><HeartPulse size={65} strokeWidth={1} aria-hidden="true" /><p lang="de">die Pflegekraft</p><span>{g.compound}</span></div>
           <div className="guest-preview-content"><h2>{g.previewTitle}</h2><p>{g.previewText}</p><ul>{g.steps.map(text => <li key={text}><Check size={17} aria-hidden="true" />{text}</li>)}</ul></div>
           <div className="guest-preview-bottom"><BookOpen size={17} aria-hidden="true" />{g.previewFooter}</div>
         </div>
+      </section>
+      <section className="guest-spheres" aria-labelledby="guest-spheres-title">
+        <div className="guest-section-heading"><span className="eyebrow">{g.spheresEyebrow}</span><h2 id="guest-spheres-title">{g.spheresTitle}</h2></div>
+        <div className="guest-sphere-grid">{g.spheres.map(({ title, text }, i) => { const Icon = sphereIcons[i]; return <article key={title}><span className="guest-feature-icon"><Icon size={25} strokeWidth={1.5} aria-hidden="true" /></span><span className="guest-sphere-de" lang="de">{sphereDe[i]}</span><h3>{title}</h3><p>{text}</p><span className="pill">{g.spheresMeta}</span></article>; })}</div>
       </section>
       <section id="how-it-works" className="guest-features" aria-labelledby="guest-features-title">
         <div className="guest-section-heading"><span className="eyebrow">{g.featuresEyebrow}</span><h2 id="guest-features-title">{g.featuresTitle}</h2><p>{g.featuresText}</p></div>
         <div className="guest-feature-grid">{features.map(({ icon: Icon, title, text }) => <article key={title}><span className="guest-feature-icon"><Icon size={25} strokeWidth={1.5} aria-hidden="true" /></span><h3>{title}</h3><p>{text}</p></article>)}</div>
       </section>
-      <section className="guest-route" aria-labelledby="guest-route-title"><div><span className="eyebrow">{g.routeEyebrow}</span><h2 id="guest-route-title">{g.routeTitle[0]}<br />{g.routeTitle[1]}</h2><p>{g.routeText}</p></div><div className="guest-levels"><ol aria-label={g.levelsAria}>{['A1', 'A2', 'B1', 'B2', 'C1'].map(level => <li key={level}>{level}</li>)}</ol><p>{g.levelsText}</p></div></section>
+      <section className="guest-route" aria-labelledby="guest-route-title"><div><span className="eyebrow">{g.routeEyebrow}</span><h2 id="guest-route-title">{g.routeTitle[0]}<br />{g.routeTitle[1]}</h2><p>{g.routeText}</p></div><div className="guest-levels"><ol aria-label={g.levelsAria}>{['A1', 'A2', 'B1', 'B2', 'C1'].map(level => <li key={level} className={readyLevels.has(level) ? 'ready' : undefined}>{level}</li>)}</ol><p>{g.levelsText}</p></div></section>
+      <section id="survey" className="guest-survey" aria-labelledby="guest-survey-title"><div className="guest-section-heading"><span className="eyebrow">{g.survey.eyebrow}</span><h2 id="guest-survey-title">{g.survey.title}</h2><p>{g.survey.text}</p></div><LeadForm /></section>
       <section className="guest-start" aria-labelledby="guest-start-title"><span className="eyebrow" lang="de">DEIN WEG BEGINNT HIER</span><h2 id="guest-start-title">{g.startTitle}</h2><p>{g.startText}</p><Link href="/register" className="button primary">{g.createAccount} <ArrowRight size={19} /></Link></section>
     </main>
     <footer className="guest-footer"><span>{g.footer}</span><Link href="/login">{g.footerLogin} <ArrowRight size={15} /></Link></footer>
