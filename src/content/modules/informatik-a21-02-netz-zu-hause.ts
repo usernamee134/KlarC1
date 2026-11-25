@@ -27,17 +27,17 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Kein Internet in der WG',
-      de: `Valentina studiert Elektrotechnik an der TU Wien und wohnt seit Oktober in einer WG. Am ersten Abend gibt es kein Internet. Ihre Mitbewohnerin Kerstin sagt: „Der Anbieter hat das Modem schon geschickt, aber niemand hat es angeschlossen.“
+      de: `Valentina arbeitet als Elektrikerin in Köln und wohnt seit Oktober in einer WG. Am ersten Abend gibt es kein Internet. Ihre Mitbewohnerin Kerstin sagt: „Der Anbieter hat das Modem schon geschickt, aber niemand hat es angeschlossen.“
 
 Valentina findet das Modem und den Router in einer Kiste. Sie verbindet die beiden Geräte mit einem Netzwerkkabel. Nach zehn Minuten leuchtet eine grüne Lampe, und das WLAN funktioniert.
 
 Kerstin ist froh, weil sie jetzt drahtlos im Bett arbeiten kann. Aber in Valentinas Zimmer ist das Signal schwach. Deshalb legt sie für ihren Computer ein langes Netzwerkkabel durch den Flur. Kerstin lacht: „Du bist wirklich eine Technikerin!“`,
-      ru: `Валентина изучает электротехнику в Венском техническом университете и с октября живёт в съёмной квартире с соседями. В первый вечер интернета нет. Её соседка Керстин говорит: «Провайдер уже прислал модем, но никто его не подключил».
+      ru: `Валентина работает электриком в Кёльне и с октября живёт в съёмной квартире с соседями. В первый вечер интернета нет. Её соседка Керстин говорит: «Провайдер уже прислал модем, но никто его не подключил».
 
 Валентина находит модем и роутер в коробке. Она соединяет оба устройства сетевым кабелем. Через десять минут загорается зелёная лампочка, и Wi-Fi работает.
 
 Керстин рада, потому что теперь она может работать без провода прямо в кровати. Но в комнате Валентины сигнал слабый. Поэтому она протягивает для своего компьютера длинный сетевой кабель через коридор. Керстин смеётся: «Ты настоящий техник!»`,
-      gloss: {
+      gloss: { elektrikerin: 'электрик (женщина)', köln: 'Кёльн',
         valentina: 'Валентина (имя)', valentinas: 'Валентины (чей?)', kerstin: 'Керстин (имя)', kerstins: 'Керстин (чей?)', elektrotechnik: 'электротехника', tu: 'TU — Технический университет', wien: 'Вена',
         oktober: 'октябрь', wg: 'WG — квартира, которую снимают вместе', mitbewohnerin: 'соседка по квартире', geschickt: 'прислал', angeschlossen: 'подключил (anschließen)',
         kiste: 'коробка, ящик', beiden: 'оба', geräte: 'устройства', leuchtet: 'горит, светится', grüne: 'зелёная', lampe: 'лампочка',
@@ -45,7 +45,7 @@ Kerstin ist froh, weil sie jetzt drahtlos im Bett arbeiten kann. Aber in Valenti
         küche: 'кухня', wlan: 'Wi-Fi, беспроводная сеть', aufräumt: 'убирает (aufräumen)', womit: 'чем, с помощью чего',
       },
       questions: [
-        { q: 'Wer hat das Modem geschickt?', ru: 'Кто прислал модем?', options: ['Der Anbieter', 'Kerstins Mutter', 'Die TU Wien'], answer: 'Der Anbieter' },
+        { q: 'Wer hat das Modem geschickt?', ru: 'Кто прислал модем?', options: ['Der Anbieter', 'Kerstins Mutter', 'Der Vermieter'], answer: 'Der Anbieter' },
         { q: 'Womit verbindet Valentina die beiden Geräte?', ru: 'Чем Валентина соединяет оба устройства?', options: ['Mit einem Netzwerkkabel', 'Drahtlos über das WLAN', 'Mit einem Verstärker'], answer: 'Mit einem Netzwerkkabel' },
         { q: 'Warum ist Kerstin froh?', ru: 'Почему Керстин рада?', options: ['Weil sie jetzt drahtlos im Bett arbeiten kann.', 'Weil das Modem kostenlos war.', 'Weil Valentina ihr Zimmer aufräumt.'], answer: 'Weil sie jetzt drahtlos im Bett arbeiten kann.' },
         { q: 'Wo ist das Signal schwach?', ru: 'Где сигнал слабый?', options: ['In Valentinas Zimmer', 'In der Küche', 'Im Flur'], answer: 'In Valentinas Zimmer' },

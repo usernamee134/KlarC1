@@ -70,64 +70,52 @@ Sie klickt nicht auf den Link, sondern meldet die Mail der IT-Abteilung. Dort ar
 
 export const informatikA21Readings: Reading[] = [
   {
-    lesson: 0, title: 'Probleme im Computerraum',
-    de: `Sophie studiert im ersten Semester Informatik. Heute hat sie ihre erste Übung im Computerraum der TU Wien. Aber der Raum ist voll, und die Verbindung zum Server ist sehr langsam. Der Tutor Paul sagt: „Das Netzwerk hat heute ein Problem. Wir müssen ein bisschen warten.“
+    lesson: 0, title: 'Der erste Arbeitstag',
+    de: `Sophie ist Junior-Entwicklerin und hat heute ihren ersten Arbeitstag bei einer IT-Firma in Berlin. Paul aus dem IT-Support gibt ihr einen Laptop. Aber die Verbindung zum Server ist sehr langsam. Paul sagt: „Das Netzwerk hat heute ein Problem. Wir müssen ein bisschen warten.“
 
-Sophie will ein Programm installieren, aber das geht nicht. Auf ihrem Laptop ist noch ein altes Betriebssystem. Paul erklärt ihr, dass sie zuerst das Betriebssystem aktualisieren muss. Das Update dauert fast eine halbe Stunde.
+Sophie will ein Programm installieren, aber das geht nicht. Auf dem Laptop ist noch ein altes Betriebssystem. Paul erklärt ihr, dass sie zuerst das Betriebssystem aktualisieren muss. Das Update dauert fast eine halbe Stunde.
 
-Danach startet Sophie das Programm, aber es zeigt einen Fehler. Sophie ist nervös, weil die Übung bald zu Ende ist. Paul schaut sich den Fehler an und lacht: „Du hast nur das falsche Passwort eingegeben!“ Sophie lacht auch. Zum Glück funktioniert jetzt alles.`,
-    ru: `Софи учится на первом семестре информатики. Сегодня у неё первое практическое занятие в компьютерном классе TU Wien. Но класс переполнен, и соединение с сервером очень медленное. Тьютор Пауль говорит: «У сети сегодня проблема. Нам придётся немного подождать».
+Danach startet Sophie das Programm, aber es zeigt einen Fehler. Sophie ist nervös, weil um zwölf schon die erste Besprechung ist. Paul schaut sich den Fehler an und lacht: „Du hast nur das falsche Passwort eingegeben!“ Sophie lacht auch. Zum Glück funktioniert jetzt alles.`,
+    ru: `Софи — младший разработчик, и сегодня её первый рабочий день в IT-фирме в Берлине. Пауль из IT-поддержки выдаёт ей ноутбук. Но соединение с сервером очень медленное. Пауль говорит: «У сети сегодня проблема. Придётся немного подождать».
 
-Софи хочет установить программу, но не получается. На её ноутбуке ещё старая операционная система. Пауль объясняет ей, что сначала ей нужно обновить операционную систему. Обновление длится почти полчаса.
+Софи хочет установить программу, но не получается. На ноутбуке ещё старая операционная система. Пауль объясняет, что сначала нужно обновить операционную систему. Обновление длится почти полчаса.
 
-После этого Софи запускает программу, но она показывает ошибку. Софи нервничает, потому что занятие скоро закончится. Пауль смотрит на ошибку и смеётся: «Ты просто ввела неправильный пароль!» Софи тоже смеётся. К счастью, теперь всё работает.`,
-    gloss: {
-      sophie: 'Софи (имя)', paul: 'Пауль (имя)', sophies: 'Софи (чей?)', tu: 'TU — Технический университет', wien: 'Вена', semester: 'семестр', informatik: 'информатика',
-      computerraum: 'компьютерный класс', raum: 'помещение, класс', voll: 'полный, переполненный', tutor: 'тьютор (студент-ассистент)', bisschen: 'немного (ein bisschen)', warten: 'ждать', geht: 'получается (das geht nicht = не получается)', laptop: 'ноутбук', altes: 'старая (ср. р.)', dauert: 'длится', halbe: 'половина (eine halbe Stunde = полчаса)', startet: 'запускает',
-      nervös: 'нервный, нервничает', schaut: 'смотрит (sich … anschauen)', an: '(anschauen) приставка; на, у, к', lacht: 'смеётся', eingegeben: 'ввела (eingeben)', glück: 'удача (zum Glück = к счастью)', stunden: 'часа', ausgeschaltet: 'выключил', erreichbar: 'доступен',
-    },
+Потом Софи запускает программу, но та показывает ошибку. Софи нервничает, потому что уже в двенадцать первое совещание. Пауль смотрит на ошибку и смеётся: «Ты просто ввела неправильный пароль!» Софи тоже смеётся. К счастью, теперь всё работает.`,
+    gloss: { 'junior-entwicklerin': 'младший разработчик (женщина)', arbeitstag: 'рабочий день', 'it-firma': 'IT-фирма', kaputter: 'сломанный', sophie: 'Софи (имя)', berlin: 'Берлин', paul: 'Пауль (имя)', 'it-support': 'IT-поддержка', bisschen: 'немного (ein bisschen)', halbe: 'половину', lacht: 'смеётся', glück: 'счастье; (zum Glück) к счастью', geschäft: 'магазин',},
     questions: [
-      { q: 'Warum ist die Verbindung zum Server so langsam?', ru: 'Почему соединение с сервером такое медленное?', options: ['Weil das Netzwerk ein Problem hat.', 'Weil Sophies Laptop kaputt ist.', 'Weil Paul den Server ausgeschaltet hat.'], answer: 'Weil das Netzwerk ein Problem hat.' },
-      { q: 'Warum kann Sophie das Programm nicht installieren?', ru: 'Почему Софи не может установить программу?', options: ['Weil ihr Betriebssystem zu alt ist.', 'Weil sie kein Passwort hat.', 'Weil der Speicher voll ist.'], answer: 'Weil ihr Betriebssystem zu alt ist.' },
-      { q: 'Wie lange dauert das Update?', ru: 'Сколько длится обновление?', options: ['Fast eine halbe Stunde', 'Zehn Minuten', 'Zwei Stunden'], answer: 'Fast eine halbe Stunde' },
-      { q: 'Was war der Fehler?', ru: 'В чём была ошибка?', options: ['Sophie hat das falsche Passwort eingegeben.', 'Das Programm war kaputt.', 'Der Server war nicht erreichbar.'], answer: 'Sophie hat das falsche Passwort eingegeben.' },
-    ],
+        { q: 'Wo arbeitet Sophie?', ru: 'Где работает Софи?', options: ['Bei einer IT-Firma in Berlin', 'An einer Schule', 'In einem Geschäft'], answer: 'Bei einer IT-Firma in Berlin' },
+        { q: 'Was muss Sophie zuerst aktualisieren?', ru: 'Что Софи должна сначала обновить?', options: ['Das Betriebssystem', 'Das Passwort', 'Den Server'], answer: 'Das Betriebssystem' },
+        { q: 'Was war der Fehler?', ru: 'В чём была ошибка?', options: ['Das falsche Passwort', 'Ein Virus', 'Ein kaputter Laptop'], answer: 'Das falsche Passwort' },
+      ],
     translate: [
-      { de: 'Die Verbindung zum Server ist sehr langsam.', ru: 'Соединение с сервером очень медленное.', wrongRu: ['Соединение с сервером очень быстрое.', 'Соединение с сервером было очень медленным.', 'Сервер очень старый.'] },
-      { de: 'Sie muss zuerst das Betriebssystem aktualisieren.', ru: 'Сначала ей нужно обновить операционную систему.', wrongRu: ['Сначала ей нужно установить операционную систему.', 'Сначала ему нужно обновить операционную систему.', 'Потом ей нужно обновить операционную систему.'] },
-      { de: 'Das Programm zeigt einen Fehler.', ru: 'Программа показывает ошибку.', wrongRu: ['Программа не показывает ошибку.', 'Программа исправляет ошибку.'] },
-    ],
+        { de: 'Das Netzwerk hat heute ein Problem.', ru: 'У сети сегодня проблема.', wrongRu: ['Сеть сегодня работает отлично.', 'У сервера сегодня выходной.'] },
+        { de: 'Ich muss das Betriebssystem aktualisieren.', ru: 'Мне нужно обновить операционную систему.', wrongRu: ['Мне нужно удалить операционную систему.', 'Мне нужно купить новый ноутбук.'] },
+        { de: 'Das Programm zeigt einen Fehler.', ru: 'Программа показывает ошибку.', wrongRu: ['Программа работает без ошибок.', 'Программа не запускается.'] },
+      ],
   },
   {
-    lesson: 1, title: 'Eine App für freie Lernräume',
-    de: `Mehmet und Sophie programmieren zusammen eine kleine Anwendung für ihr Projekt. Die Anwendung soll den Studierenden helfen, weil sie freie Lernräume an der Uni zeigt. Mehmet kennt schon Java, aber für das Projekt nehmen sie Python. Sophie findet, dass Python eine gute Programmiersprache für Anfänger ist.
+    lesson: 1, title: 'Eine App für die Besprechungsräume',
+    de: `Mehmet und Sophie programmieren zusammen eine kleine Anwendung für die Firma. Die Anwendung zeigt den Kollegen, welche Besprechungsräume gerade frei sind. Mehmet kennt schon Java, aber für das Projekt nehmen sie Python. Sophie findet, dass Python eine gute Programmiersprache für Anfänger ist.
 
 Am Mittwoch testen sie die App mit zehn Benutzern. Plötzlich erscheint eine Fehlermeldung: „Nicht genug Speicher“. Die Festplatte von Mehmets Laptop ist fast voll, denn er hat dort viele Filme gespeichert.
 
-Sophie lacht und löscht zuerst ein paar alte Dateien. Dann speichern sie die Daten auf dem Server der Uni. Danach funktioniert die Anwendung ohne Probleme, und die Benutzer sind zufrieden. Mehmet sagt: „Nächste Woche räume ich meine Festplatte auf, versprochen!“`,
-    ru: `Мехмет и Софи вместе программируют небольшое приложение для своего проекта. Приложение должно помогать студентам, потому что оно показывает свободные учебные аудитории в университете. Мехмет уже знает Java, но для проекта они берут Python. Софи считает, что Python — хороший язык программирования для начинающих.
+Sophie lacht und löscht zuerst ein paar alte Dateien. Dann speichern sie die Daten auf dem Server der Firma. Danach funktioniert die Anwendung ohne Probleme, und die Kollegen sind zufrieden. Mehmet sagt: „Nächste Woche räume ich meine Festplatte auf, versprochen!“`,
+    ru: `Мехмет и Софи вместе программируют небольшое приложение для фирмы. Приложение показывает коллегам, какие переговорные сейчас свободны. Мехмет уже знает Java, но для проекта они берут Python. Софи считает, что Python — хороший язык программирования для начинающих.
 
-В среду они тестируют приложение с десятью пользователями. Вдруг появляется сообщение об ошибке: «Недостаточно памяти». Жёсткий диск ноутбука Мехмета почти заполнен, потому что он сохранил там много фильмов.
+В среду они тестируют приложение с десятью пользователями. Вдруг появляется сообщение об ошибке: «Недостаточно памяти». Жёсткий диск ноутбука Мехмета почти заполнен, потому что он хранит там много фильмов.
 
-Софи смеётся и сначала удаляет несколько старых файлов. Потом они сохраняют данные на сервере университета. После этого приложение работает без проблем, и пользователи довольны. Мехмет говорит: «На следующей неделе я разберу свой жёсткий диск, обещаю!»`,
-    gloss: {
-      mehmet: 'Мехмет (имя)', mehmets: 'Мехмета', sophie: 'Софи (имя)', sophies: 'Софи (чей?)', projekt: 'проект', studierenden: 'студентам (Studierende)', freie: 'свободные',
-      lernräume: 'учебные аудитории, места для учёбы', java: 'Java (язык программирования)', python: 'Python (язык программирования)', anfänger: 'начинающие',
-      mittwoch: 'среда', testen: 'тестируют', app: 'приложение', benutzern: 'пользователями (дат. мн.)', erscheint: 'появляется', genug: 'достаточно', laptop: 'ноутбук', voll: 'полный, заполненный',
-      filme: 'фильмы', lacht: 'смеётся', paar: 'пара (ein paar = несколько)', probleme: 'проблемы', zufrieden: 'довольны', räume: '(aufräumen) разберу, наведу порядок', versprochen: 'обещаю (букв. обещано)',
-      noten: 'оценки', plan: 'расписание, план', c: 'C (язык программирования)',
-    },
+Софи смеётся и сначала удаляет несколько старых файлов. Потом они сохраняют данные на сервере фирмы. После этого приложение работает без проблем, и коллеги довольны. Мехмет говорит: «На следующей неделе я разберу свой жёсткий диск, обещаю!»`,
+    gloss: { mehmet: 'Мехмет (имя)', besprechungsräume: 'переговорные комнаты', benutzern: 'пользователями', mehmets: 'Мехмета (чей?)', filme: 'фильмы', versprochen: 'обещаю', kantine: 'столовая (на работе)', sophie: 'Софи (имя)', java: 'Java (язык программирования)', python: 'Python (язык программирования)', anfänger: 'начинающие', mittwoch: 'среда', erscheint: 'появляется', genug: 'достаточно', lacht: 'смеётся', paar: 'пара (ein paar = несколько)', zufrieden: 'довольный, довольны', freie: 'свободные', c: 'C (в C++ — язык программирования)',},
     questions: [
-      { q: 'Was zeigt die Anwendung?', ru: 'Что показывает приложение?', options: ['Freie Lernräume an der Uni', 'Die Noten der Studierenden', 'Den Plan der Vorlesungen'], answer: 'Freie Lernräume an der Uni' },
-      { q: 'Welche Programmiersprache nehmen sie für das Projekt?', ru: 'Какой язык программирования они берут для проекта?', options: ['Python', 'Java', 'C'], answer: 'Python' },
-      { q: 'Warum ist die Festplatte fast voll?', ru: 'Почему жёсткий диск почти заполнен?', options: ['Weil Mehmet dort viele Filme gespeichert hat.', 'Weil die App zu groß ist.', 'Weil die Benutzer viele Daten schicken.'], answer: 'Weil Mehmet dort viele Filme gespeichert hat.' },
-      { q: 'Wo speichern sie am Ende die Daten?', ru: 'Где они в итоге сохраняют данные?', options: ['Auf dem Server der Uni', 'Auf Sophies Laptop', 'Auf Mehmets Festplatte'], answer: 'Auf dem Server der Uni' },
-    ],
+        { q: 'Was zeigt die App?', ru: 'Что показывает приложение?', options: ['Freie Besprechungsräume', 'Das Essen in der Kantine', 'Den Zeitplan der Busse'], answer: 'Freie Besprechungsräume' },
+        { q: 'Welche Programmiersprache nehmen sie?', ru: 'Какой язык программирования они берут?', options: ['Python', 'Java', 'C++'], answer: 'Python' },
+        { q: 'Warum ist Mehmets Festplatte voll?', ru: 'Почему диск Мехмета заполнен?', options: ['Er hat viele Filme gespeichert.', 'Er hat zu viele Programme.', 'Die Festplatte ist kaputt.'], answer: 'Er hat viele Filme gespeichert.' },
+      ],
     translate: [
-      { de: 'Python ist eine gute Programmiersprache für Anfänger.', ru: 'Python — хороший язык программирования для начинающих.', wrongRu: ['Python — хороший язык программирования для профессионалов.', 'Java — хороший язык программирования для начинающих.', 'Python — плохой язык программирования для начинающих.'] },
-      { de: 'Plötzlich erscheint eine Fehlermeldung.', ru: 'Вдруг появляется сообщение об ошибке.', wrongRu: ['Вдруг исчезает сообщение об ошибке.', 'Вдруг появляется обновление.'] },
-      { de: 'Die Festplatte ist fast voll.', ru: 'Жёсткий диск почти заполнен.', wrongRu: ['Жёсткий диск почти пустой.', 'Жёсткий диск полностью заполнен.', 'Память почти заполнена.'] },
-    ],
+        { de: 'Die Festplatte ist fast voll.', ru: 'Жёсткий диск почти заполнен.', wrongRu: ['Жёсткий диск совсем пустой.', 'Жёсткий диск сломан.'] },
+        { de: 'Wir speichern die Daten auf dem Server.', ru: 'Мы сохраняем данные на сервере.', wrongRu: ['Мы удаляем данные с сервера.', 'Мы скачиваем данные с сервера.'] },
+        { de: 'Python ist eine gute Programmiersprache.', ru: 'Python — хороший язык программирования.', wrongRu: ['Python — плохой язык программирования.', 'Python — это операционная система.'] },
+      ],
   },
 ];
 

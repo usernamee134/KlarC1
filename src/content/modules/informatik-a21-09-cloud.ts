@@ -27,66 +27,50 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Kein Platz mehr',
-      de: `Felix studiert im zweiten Semester an der TU Wien. Er macht viele Fotos und speichert alle Unterlagen für die Uni in der Cloud. Aber heute bekommt er eine Nachricht: „Ihr Speicherplatz ist fast voll.“
+      de: `Felix arbeitet in einem kleinen Architekturbüro in Köln. Er macht viele Fotos auf Baustellen und speichert alle Unterlagen in der Cloud. Aber heute bekommt er eine Nachricht: „Ihr Speicherplatz ist fast voll.“
 
-Felix will nichts bezahlen, aber bei seinem Dienst ist mehr Speicherplatz kostenpflichtig. Seine Freundin Clara erklärt ihm, dass die TU Wien für alle Studierenden eine eigene Cloud hat. Die Daten liegen in einem Rechenzentrum in Wien und nicht in Amerika.
+Mehr Speicherplatz ist bei seinem Dienst kostenpflichtig. Seine Kollegin Clara erklärt ihm, dass die Firma eine eigene Cloud hat. Die Daten liegen in einem Rechenzentrum in Frankfurt und nicht in Amerika. Das ist wichtig für den Datenschutz.
 
-Felix meldet sich mit seinem Konto der Uni an. Dann installiert er die App auf dem Laptop und auf dem Handy. Jetzt synchronisiert die App seine Dateien automatisch. Felix freut sich, weil er überall Zugriff auf seine Unterlagen hat.`,
-      ru: `Феликс учится на втором семестре в Венском техническом университете. Он делает много фотографий и хранит все материалы для университета в облаке. Но сегодня он получает сообщение: «Ваше хранилище почти заполнено».
+Felix meldet sich mit seinem Konto der Firma an. Dann installiert er die App auf dem Laptop und auf dem Handy. Jetzt synchronisiert die App seine Dateien automatisch. Felix freut sich, weil er überall Zugriff auf seine Unterlagen hat.`,
+      ru: `Феликс работает в небольшом архитектурном бюро в Кёльне. Он делает много фото на стройках и хранит все документы в облаке. Но сегодня он получает сообщение: «Ваше хранилище почти заполнено».
 
-Феликс не хочет ничего платить, но в его сервисе дополнительное место платное. Его подруга Клара объясняет ему, что у TU Wien есть собственное облако для всех студентов. Данные находятся в дата-центре в Вене, а не в Америке.
+Больше места в его сервисе — платно. Его коллега Клара объясняет, что у фирмы есть собственное облако. Данные хранятся в дата-центре во Франкфурте, а не в Америке. Это важно для защиты данных.
 
-Феликс входит со своим университетским аккаунтом. Потом он устанавливает приложение на ноутбук и на телефон. Теперь приложение автоматически синхронизирует его файлы. Феликс радуется, потому что у него везде есть доступ к своим материалам.`,
-      gloss: {
-        felix: 'Феликс (имя)', clara: 'Клара (имя)', zweiten: 'втором', semester: 'семестр', tu: 'TU — Технический университет', wien: 'Вена', fotos: 'фотографии',
-        speichert: 'хранит, сохраняет', unterlagen: 'материалы, документы', uni: 'университет', nachricht: 'сообщение', ihr: 'Ваш', fast: 'почти', voll: 'полный, заполнен',
-        nichts: 'ничего', bezahlen: 'платить', freundin: 'подруга', erklärt: 'объясняет', studierenden: 'студентов', eigene: 'собственное', daten: 'данные', liegen: 'лежат, находятся',
-        amerika: 'Америка', meldet: 'входит (sich anmelden)', an: '(sich anmelden) приставка; у, на', installiert: 'устанавливает', app: 'приложение', laptop: 'ноутбук', handy: 'мобильный телефон',
-        dateien: 'файлы', automatisch: 'автоматически', freut: 'радуется (sich freuen)', überall: 'везде', bekommt: 'получает',
-        gesperrt: 'заблокирован', update: 'обновление', braucht: 'нужно', kaufen: 'купить', erzählt: 'рассказывает', professor: 'профессор', löscht: 'удаляет', alte: 'старые', neue: 'новые', macht: 'делает',
-      },
+Феликс входит со своим рабочим аккаунтом. Потом устанавливает приложение на ноутбук и на телефон. Теперь приложение автоматически синхронизирует его файлы. Феликс рад, потому что у него везде есть доступ к документам.`,
+      gloss: { architekturbüro: 'архитектурное бюро', baustellen: 'стройки', frankfurt: 'Франкфурт', amerika: 'Америка', 'firmen-cloud': 'облако фирмы', felix: 'Феликс (имя)', kleinen: 'маленьких', köln: 'Кёльн', clara: 'Клара (имя)', überall: 'везде',},
       questions: [
-        { q: 'Warum bekommt Felix eine Nachricht?', ru: 'Почему Феликс получает сообщение?', options: ['Weil sein Speicherplatz fast voll ist.', 'Weil sein Konto gesperrt ist.', 'Weil die App ein Update braucht.'], answer: 'Weil sein Speicherplatz fast voll ist.' },
-        { q: 'Wo liegen die Daten der Cloud der TU Wien?', ru: 'Где находятся данные облака TU Wien?', options: ['In einem Rechenzentrum in Wien', 'In einem Rechenzentrum in Amerika', 'Auf dem Laptop von Felix'], answer: 'In einem Rechenzentrum in Wien' },
-        { q: 'Wer erzählt Felix von der Cloud der Uni?', ru: 'Кто рассказывает Феликсу об облаке университета?', options: ['Clara, seine Freundin', 'Sein Professor', 'Sein Dienst'], answer: 'Clara, seine Freundin' },
-        { q: 'Was macht die App jetzt automatisch?', ru: 'Что приложение теперь делает автоматически?', options: ['Sie synchronisiert seine Dateien.', 'Sie löscht alte Fotos.', 'Sie macht neue Fotos.'], answer: 'Sie synchronisiert seine Dateien.' },
+        { q: 'Was ist das Problem?', ru: 'В чём проблема?', options: ['Der Speicherplatz ist fast voll.', 'Das Handy ist kaputt.', 'Das Internet ist langsam.'], answer: 'Der Speicherplatz ist fast voll.' },
+        { q: 'Wo liegen die Daten der Firmen-Cloud?', ru: 'Где хранятся данные облака фирмы?', options: ['In Frankfurt', 'In Amerika', 'Auf Felix’ Handy'], answer: 'In Frankfurt' },
+        { q: 'Was macht die App jetzt automatisch?', ru: 'Что приложение теперь делает автоматически?', options: ['Sie synchronisiert die Dateien.', 'Sie löscht alte Fotos.', 'Sie schreibt E-Mails.'], answer: 'Sie synchronisiert die Dateien.' },
       ],
       translate: [
-        { de: 'Mehr Speicherplatz ist leider kostenpflichtig.', ru: 'Дополнительное место, к сожалению, платное.', wrongRu: ['Дополнительное место, к счастью, бесплатное.', 'Дополнительный аккаунт, к сожалению, платный.'] },
-        { de: 'Die Daten liegen in einem Rechenzentrum in Wien.', ru: 'Данные находятся в дата-центре в Вене.', wrongRu: ['Данные находятся на сервере в Америке.', 'Данные находились в дата-центре в Вене.', 'Данные не находятся в дата-центре в Вене.'] },
-        { de: 'Er hat überall Zugriff auf seine Dateien.', ru: 'У него везде есть доступ к своим файлам.', wrongRu: ['У него нигде нет доступа к своим файлам.', 'У неё везде есть доступ к своим файлам.', 'У него везде есть доступ к своим фотографиям.'] },
+        { de: 'Mein Speicherplatz ist fast voll.', ru: 'Моё хранилище почти заполнено.', wrongRu: ['Моё хранилище совсем пустое.', 'Мой телефон почти разряжен.'] },
+        { de: 'Mehr Speicherplatz ist kostenpflichtig.', ru: 'Больше места — платно.', wrongRu: ['Больше места — бесплатно.', 'Места больше нет.'] },
+        { de: 'Ich habe überall Zugriff auf meine Daten.', ru: 'У меня везде есть доступ к моим данным.', wrongRu: ['У меня нигде нет доступа к данным.', 'Мои данные удалены.'] },
       ],
     },
     {
       lesson: 1, title: 'Der Bericht ist weg',
-      de: `Für eine Übung schreiben Felix und Clara zusammen einen Bericht. Felix gibt den Ordner in der Cloud für Clara frei. Sie bekommt die Berechtigung, die Dateien zu bearbeiten. So können beide gleichzeitig am Bericht arbeiten.
+      de: `Für einen Kunden schreiben Felix und Clara zusammen einen Bericht. Felix gibt den Ordner in der Cloud für Clara frei. Sie bekommt die Berechtigung, die Dateien zu bearbeiten. So können beide gleichzeitig am Bericht arbeiten.
 
-Am Abend sitzt Clara im Zug nach Linz. Dort gibt es keine Internetverbindung, aber sie kann offline weiterschreiben. In Linz passiert ein Fehler: Clara löscht den Bericht aus Versehen.
+Am Abend sitzt Clara im Zug nach Leipzig. Dort gibt es keine Internetverbindung, aber sie kann offline weiterschreiben. In Leipzig passiert ein Fehler: Clara löscht den Bericht aus Versehen.
 
-Felix bleibt ruhig, weil die Cloud alte Versionen einen Monat lang speichert. Er kann die Datei schnell wiederherstellen, und nach einer Minute ist der Bericht wieder verfügbar. Trotzdem macht er jetzt jeden Sonntag eine Sicherungskopie. Und wegen des Datenschutzes ist er froh, dass die Server in Wien stehen.`,
-      ru: `Для практического занятия Феликс и Клара вместе пишут отчёт. Феликс открывает Кларе доступ к папке в облаке. Она получает право редактировать файлы. Так оба могут одновременно работать над отчётом.
+Felix bleibt ruhig, weil die Cloud alte Versionen einen Monat lang speichert. Er kann die Datei schnell wiederherstellen, und nach einer Minute ist der Bericht wieder verfügbar. Trotzdem macht er jetzt jeden Freitag eine Sicherungskopie.`,
+      ru: `Для клиента Феликс и Клара вместе пишут отчёт. Феликс открывает Кларе доступ к папке в облаке. Она получает право редактировать файлы. Так оба могут одновременно работать над отчётом.
 
-Вечером Клара сидит в поезде в Линц. Там нет подключения к интернету, но она может продолжать писать офлайн. В Линце случается ошибка: Клара по ошибке удаляет отчёт.
+Вечером Клара едет в поезде в Лейпциг. Там нет интернета, но она может продолжать писать офлайн. В Лейпциге происходит ошибка: Клара случайно удаляет отчёт.
 
-Феликс остаётся спокойным, потому что облако хранит старые версии в течение месяца. Он может быстро восстановить файл, и через минуту отчёт снова доступен. Тем не менее теперь он каждое воскресенье делает резервную копию. А из-за защиты данных он рад, что серверы стоят в Вене.`,
-      gloss: {
-        felix: 'Феликс (имя)', clara: 'Клара (имя)', übung: 'практическое занятие', schreiben: 'пишут', zusammen: 'вместе', bericht: 'отчёт', gibt: 'даёт; (es gibt) есть; (freigeben) открывает доступ',
-        frei: '(freigeben) приставка; свободный', ordner: 'папка', bekommt: 'получает', dateien: 'файлы', bearbeiten: 'редактировать', beide: 'оба', arbeiten: 'работать',
-        abend: 'вечер', sitzt: 'сидит', zug: 'поезд', linz: 'Линц (город в Австрии)', offline: 'офлайн, без подключения', weiterschreiben: 'писать дальше', passiert: 'случается', fehler: 'ошибка',
-        löscht: 'удаляет', versehen: 'оплошность (aus Versehen — по ошибке, нечаянно)', bleibt: 'остаётся', ruhig: 'спокойным', alte: 'старые', versionen: 'версии', monat: 'месяц', lang: 'долго (einen Monat lang — в течение месяца)',
-        speichert: 'хранит', datei: 'файл', schnell: 'быстро', minute: 'минута', trotzdem: 'тем не менее', sonntag: 'воскресенье', wegen: 'из-за', datenschutzes: 'защиты данных (род. п.)',
-        froh: 'рад', server: 'серверы', wien: 'Вена', stehen: 'стоят', akku: 'аккумулятор', leer: 'разряжен, пустой', woche: 'неделя', jahr: 'год', neuen: 'новый (вин. п.)', verloren: 'потеряла (verlieren)',
-      },
+Феликс сохраняет спокойствие, потому что облако хранит старые версии месяц. Он быстро восстанавливает файл, и через минуту отчёт снова доступен. Тем не менее теперь он каждую пятницу делает резервную копию.`,
+      gloss: { bearbeiten: 'редактировать', weiterschreiben: 'продолжать писать', felix: 'Феликс (имя)', clara: 'Клара (имя)', leipzig: 'Лейпциг', freitag: 'пятница', gebe: 'дам, даю',},
       questions: [
-        { q: 'Was macht Felix mit dem Ordner?', ru: 'Что Феликс делает с папкой?', options: ['Er gibt ihn für Clara frei.', 'Er löscht ihn aus Versehen.', 'Er speichert ihn im Zug.'], answer: 'Er gibt ihn für Clara frei.' },
-        { q: 'Warum schreibt Clara im Zug offline?', ru: 'Почему Клара пишет в поезде офлайн?', options: ['Weil es dort keine Internetverbindung gibt.', 'Weil ihr Akku leer ist.', 'Weil sie keine Berechtigung hat.'], answer: 'Weil es dort keine Internetverbindung gibt.' },
-        { q: 'Wie lange speichert die Cloud alte Versionen?', ru: 'Как долго облако хранит старые версии?', options: ['Einen Monat lang', 'Eine Woche lang', 'Ein Jahr lang'], answer: 'Einen Monat lang' },
-        { q: 'Was macht Felix jetzt jeden Sonntag?', ru: 'Что Феликс теперь делает каждое воскресенье?', options: ['Eine Sicherungskopie', 'Eine Übung', 'Einen neuen Bericht'], answer: 'Eine Sicherungskopie' },
+        { q: 'Für wen schreiben Felix und Clara den Bericht?', ru: 'Для кого Феликс и Клара пишут отчёт?', options: ['Für einen Kunden', 'Für die Uni', 'Für die Zeitung'], answer: 'Für einen Kunden' },
+        { q: 'Was passiert in Leipzig?', ru: 'Что происходит в Лейпциге?', options: ['Clara löscht den Bericht.', 'Clara verliert ihr Handy.', 'Der Zug ist kaputt.'], answer: 'Clara löscht den Bericht.' },
+        { q: 'Wie lange speichert die Cloud alte Versionen?', ru: 'Как долго облако хранит старые версии?', options: ['Einen Monat', 'Eine Woche', 'Ein Jahr'], answer: 'Einen Monat' },
       ],
       translate: [
-        { de: 'Beide können gleichzeitig am Bericht arbeiten.', ru: 'Оба могут одновременно работать над отчётом.', wrongRu: ['Оба могут по очереди работать над отчётом.', 'Оба должны одновременно работать над отчётом.', 'Никто не может работать над отчётом.'] },
-        { de: 'Clara hat keine Berechtigung für diese Datei.', ru: 'У Клары нет прав доступа к этому файлу.', wrongRu: ['У Клары есть права доступа к этому файлу.', 'У Клары нет копии этого файла.', 'У Феликса нет прав доступа к этому файлу.'] },
-        { de: 'Er kann die Datei schnell wiederherstellen.', ru: 'Он может быстро восстановить файл.', wrongRu: ['Он может быстро удалить файл.', 'Он не может быстро восстановить файл.', 'Она может быстро восстановить файл.'] },
+        { de: 'Ich gebe den Ordner für dich frei.', ru: 'Я открываю тебе доступ к папке.', wrongRu: ['Я удаляю папку.', 'Я закрываю тебе доступ к папке.'] },
+        { de: 'Clara löscht den Bericht aus Versehen.', ru: 'Клара случайно удаляет отчёт.', wrongRu: ['Клара специально удаляет отчёт.', 'Клара сохраняет отчёт.'] },
+        { de: 'Er kann die Datei wiederherstellen.', ru: 'Он может восстановить файл.', wrongRu: ['Он не может найти файл.', 'Он может удалить файл.'] },
       ],
     },
   ],

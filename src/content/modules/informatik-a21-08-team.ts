@@ -27,34 +27,26 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Die erste Besprechung',
-      de: `Elif studiert Informatik an der TU Wien. In diesem Semester arbeitet sie mit drei anderen Studierenden an einem Projekt: Sie entwickeln eine App für die Mensa. Am Montag haben sie ihre erste Besprechung in der Bibliothek.
+      de: `Elif arbeitet seit Oktober als Entwicklerin in einer Agentur in Frankfurt. Ihr Team entwickelt eine App für eine Bäckerei mit zehn Filialen. Am Montag haben sie die erste Besprechung zum Projekt.
 
-Niklas ist der Teamleiter. Er sagt: „Die Frist ist Ende Jänner. Wir brauchen einen Zeitplan, sonst schaffen wir das nicht.“ Dann verteilt er die Aufgaben. Elif ist für die Datenbank zuständig, weil sie das schon im Praktikum gemacht hat. Mara macht das Design, und Niklas schreibt den Code für den Server.
+Niklas ist der Teamleiter. Er sagt: „Die Frist ist Ende Januar. Wir brauchen einen Zeitplan, sonst schaffen wir das nicht.“ Dann verteilt er die Aufgaben. Elif ist für die Datenbank zuständig, weil sie das schon in ihrer alten Firma gemacht hat. Mara macht das Design, und Niklas schreibt den Code für den Server.
 
 Jedes Teammitglied schreibt jeden Freitag eine kurze Nachricht über seine Arbeit. Am Ende der Besprechung sind alle zufrieden, weil die Aufgaben jetzt klar sind.`,
-      ru: `Элиф изучает информатику в Венском техническом университете. В этом семестре она вместе с тремя другими студентами работает над проектом: они разрабатывают приложение для столовой. В понедельник у них первое совещание в библиотеке.
+      ru: `С октября Элиф работает разработчицей в агентстве во Франкфурте. Её команда разрабатывает приложение для пекарни с десятью филиалами. В понедельник у них первое совещание по проекту.
 
-Никлас — руководитель команды. Он говорит: «Срок — конец января. Нам нужен график, иначе мы не справимся». Потом он распределяет задачи. Элиф отвечает за базу данных, потому что она уже делала это на практике. Мара делает дизайн, а Никлас пишет код для сервера.
+Никлас — руководитель команды. Он говорит: «Срок — конец января. Нам нужен план, иначе мы не успеем». Потом он распределяет задачи. Элиф отвечает за базу данных, потому что уже делала это на прошлой работе. Мара делает дизайн, а Никлас пишет код для сервера.
 
-Каждый член команды по пятницам пишет короткое сообщение о своей работе. В конце совещания все довольны, потому что теперь задачи понятны.`,
-      gloss: {
-        elif: 'Элиф (имя)', niklas: 'Никлас (имя)', mara: 'Мара (имя)', informatik: 'информатика', tu: 'TU — Технический университет', wien: 'Вена',
-        semester: 'семестр', drei: 'три', anderen: 'другими', studierenden: 'студентами (Studierende)', entwickeln: 'разрабатывают', app: 'приложение', mensa: 'студенческая столовая', team: 'команда',
-        montag: 'понедельник', erste: 'первое', bibliothek: 'библиотека', ende: 'конец', jänner: 'январь (австр.; нем. Januar)',
-        brauchen: 'нужен, нуждаемся', sonst: 'иначе', schaffen: 'справимся (schaffen — успеть, справиться)', datenbank: 'база данных', praktikum: 'практика, стажировка',
-        gemacht: 'делала (machen)', design: 'дизайн', code: 'код', server: 'сервер', freitag: 'пятница', kurze: 'короткое', nachricht: 'сообщение', arbeit: 'работа',
-        zufrieden: 'довольны', aufgaben: 'задачи', aufgabe: 'задача', klar: 'ясные, понятные', woran: 'над чем', webseite: 'сайт', spiel: 'игра', studierende: 'студентов', teamleiterin: 'руководительница команды', gern: 'охотно, с удовольствием',
-      },
+Каждый участник команды по пятницам пишет короткое сообщение о своей работе. В конце совещания все довольны, потому что задачи теперь понятны.`,
+      gloss: { entwicklerin: 'разработчица', agentur: 'агентство', frankfurt: 'Франкфурт', niklas: 'Никлас (имя)', mara: 'Мара (имя)', design: 'дизайн', elif: 'Элиф (имя)', oktober: 'октябрь', filialen: 'филиалы', januar: 'январь', sonst: 'иначе', freitag: 'пятница', kurze: 'короткое', arbeit: 'работа', zufrieden: 'довольный, довольны', klar: 'ясно',},
       questions: [
-        { q: 'Woran arbeitet das Team?', ru: 'Над чем работает команда?', options: ['An einer App für die Mensa', 'An einer Webseite für die Bibliothek', 'An einem Spiel für Studierende'], answer: 'An einer App für die Mensa' },
-        { q: 'Wann ist die Frist?', ru: 'Когда срок?', options: ['Ende Jänner', 'Am Montag', 'Jeden Freitag'], answer: 'Ende Jänner' },
-        { q: 'Warum ist Elif für die Datenbank zuständig?', ru: 'Почему Элиф отвечает за базу данных?', options: ['Weil sie das schon im Praktikum gemacht hat.', 'Weil sie die Teamleiterin ist.', 'Weil sie gern Design macht.'], answer: 'Weil sie das schon im Praktikum gemacht hat.' },
-        { q: 'Was schreibt jedes Teammitglied am Freitag?', ru: 'Что пишет каждый член команды в пятницу?', options: ['Eine kurze Nachricht über seine Arbeit', 'Den Code für den Server', 'Einen neuen Zeitplan'], answer: 'Eine kurze Nachricht über seine Arbeit' },
+        { q: 'Für wen entwickelt das Team eine App?', ru: 'Для кого команда разрабатывает приложение?', options: ['Für eine Bäckerei', 'Für eine Schule', 'Für ein Krankenhaus'], answer: 'Für eine Bäckerei' },
+        { q: 'Wann ist die Frist?', ru: 'Когда срок?', options: ['Ende Januar', 'Ende Oktober', 'Am Freitag'], answer: 'Ende Januar' },
+        { q: 'Wofür ist Elif zuständig?', ru: 'За что отвечает Элиф?', options: ['Für die Datenbank', 'Für das Design', 'Für den Server'], answer: 'Für die Datenbank' },
       ],
       translate: [
-        { de: 'Wir brauchen einen Zeitplan für das Projekt.', ru: 'Нам нужен график для проекта.', wrongRu: ['Нам не нужен график для проекта.', 'Нам нужен бюджет для проекта.', 'У нас есть график для проекта.'] },
-        { de: 'Niklas verteilt die Aufgaben im Team.', ru: 'Никлас распределяет задачи в команде.', wrongRu: ['Никлас выполняет задачи в команде.', 'Никлас распределил задачи в команде.', 'Никлас получает задачи в команде.'] },
-        { de: 'Elif ist für die Datenbank zuständig.', ru: 'Элиф отвечает за базу данных.', wrongRu: ['Элиф отвечает за дизайн.', 'Элиф не отвечает за базу данных.', 'Мара отвечает за базу данных.'] },
+        { de: 'Wir brauchen einen Zeitplan.', ru: 'Нам нужен план по срокам.', wrongRu: ['Нам нужен новый офис.', 'Нам не нужен план.'] },
+        { de: 'Elif ist für die Datenbank zuständig.', ru: 'Элиф отвечает за базу данных.', wrongRu: ['Элиф отвечает за дизайн.', 'Элиф не любит базы данных.'] },
+        { de: 'Die Aufgaben sind jetzt klar.', ru: 'Задачи теперь понятны.', wrongRu: ['Задачи ещё непонятны.', 'Задач больше нет.'] },
       ],
     },
     {
@@ -63,31 +55,22 @@ Jedes Teammitglied schreibt jeden Freitag eine kurze Nachricht über seine Arbei
 
 Niklas ist nervös, denn er trägt die Verantwortung für das ganze Projekt. Elif sagt: „Kein Problem, ich helfe Mara. Wenn wir zusammenarbeiten, schaffen wir das bis Freitag.“
 
-Am Freitag schickt Mara das Design. Die Tutorin gibt dem Team Feedback: Die App ist schön, aber der Login ist zu langsam. Niklas repariert den Fehler am Wochenende. In der letzten Woche präsentieren sie ihr Ergebnis vor dem ganzen Kurs. Alle klatschen, und die Professorin ist sehr zufrieden.`,
-      ru: `Три недели спустя у команды видеоконференция, потому что Мара болеет. Никлас спрашивает о прогрессе, ведь скоро первый этап. Элиф уже выполнила свою задачу: база данных работает. Но Мара ещё не закончила дизайн.
+Am Freitag schickt Mara das Design. Die Kundin von der Bäckerei gibt dem Team Feedback: Die App ist schön, aber der Login ist zu langsam. Niklas repariert den Fehler am Wochenende. Ende Januar präsentiert das Team das Ergebnis. Die Chefin der Bäckerei ist sehr zufrieden und bestellt gleich ein zweites Projekt.`,
+      ru: `Через три недели у команды видеоконференция, потому что Мара заболела. Никлас спрашивает о прогрессе, ведь скоро первый этап. Элиф уже выполнила свою задачу: база данных работает. Но Мара ещё не закончила дизайн.
 
-Никлас нервничает, ведь он несёт ответственность за весь проект. Элиф говорит: «Не проблема, я помогу Маре. Если мы будем работать вместе, мы справимся к пятнице».
+Никлас нервничает, ведь он отвечает за весь проект. Элиф говорит: «Не проблема, я помогу Маре. Если будем работать вместе, успеем к пятнице».
 
-В пятницу Мара присылает дизайн. Тьютор даёт команде обратную связь: приложение красивое, но вход в систему слишком медленный. Никлас исправляет ошибку на выходных. На последней неделе они представляют свой результат перед всем курсом. Все аплодируют, и профессор очень довольна.`,
-      gloss: {
-        elif: 'Элиф (имя)', niklas: 'Никлас (имя)', mara: 'Мара (имя)', drei: 'три', wochen: 'недели', später: 'позже, спустя', team: 'команда', krank: 'больна',
-        fragt: 'спрашивает', nach: 'о (fragen nach — спрашивать о)', datenbank: 'база данных', funktioniert: 'работает', design: 'дизайн', fertig: 'готов, закончил',
-        nervös: 'нервничает', trägt: 'несёт (tragen)', ganze: 'весь, целый', ganzen: 'всем, целым', problem: 'проблема', helfe: 'помогу (helfen)', schaffen: 'справимся',
-        freitag: 'пятница', schickt: 'присылает', tutorin: 'тьютор (женщина)', gibt: 'даёт', aufgabe: 'задача, задание', app: 'приложение', schön: 'красивая', login: 'вход в систему, логин', langsam: 'медленный',
-        repariert: 'исправляет, чинит', fehler: 'ошибка', wochenende: 'выходные', letzten: 'последней', woche: 'неделя', vor: 'перед', kurs: 'курс (группа студентов)',
-        klatschen: 'аплодируют', professorin: 'профессор (женщина)', zufrieden: 'довольна', bibliothek: 'библиотека', geschlossen: 'закрыта', urlaub: 'отпуск',
-        über: 'о, про', muss: 'должен', ergebnis: 'результат', bald: 'скоро', denn: 'потому что, ведь'
-      },
+В пятницу Мара присылает дизайн. Заказчица из пекарни даёт команде обратную связь: приложение красивое, но вход слишком медленный. Никлас исправляет ошибку на выходных. В конце января команда презентует результат. Владелица пекарни очень довольна и сразу заказывает второй проект.`,
+      gloss: { mara: 'Мара (имя)', niklas: 'Никлас (имя)', design: 'дизайн', hässlich: 'некрасивый', elif: 'Элиф (имя)', freitag: 'пятница', kundin: 'клиентка', schön: 'красивый', login: 'вход в систему', januar: 'январь', chefin: 'начальница', zufrieden: 'довольный, довольны', zweites: 'второй', büro: 'офис',},
       questions: [
-        { q: 'Warum hat das Team eine Videokonferenz?', ru: 'Почему у команды видеоконференция?', options: ['Weil Mara krank ist.', 'Weil die Bibliothek geschlossen ist.', 'Weil Niklas im Urlaub ist.'], answer: 'Weil Mara krank ist.' },
-        { q: 'Wer hat die Aufgabe schon erledigt?', ru: 'Кто уже выполнил задачу?', options: ['Elif', 'Mara', 'Niklas'], answer: 'Elif' },
-        { q: 'Was sagt die Tutorin über die App?', ru: 'Что говорит тьютор о приложении?', options: ['Der Login ist zu langsam.', 'Das Design ist nicht schön.', 'Die Datenbank funktioniert nicht.'], answer: 'Der Login ist zu langsam.' },
-        { q: 'Warum ist Niklas nervös?', ru: 'Почему Никлас нервничает?', options: ['Weil er die Verantwortung für das Projekt trägt.', 'Weil er seine Aufgabe nicht erledigt hat.', 'Weil er krank ist.'], answer: 'Weil er die Verantwortung für das Projekt trägt.' },
+        { q: 'Warum hat das Team eine Videokonferenz?', ru: 'Почему у команды видеоконференция?', options: ['Mara ist krank.', 'Niklas ist im Urlaub.', 'Das Büro ist geschlossen.'], answer: 'Mara ist krank.' },
+        { q: 'Was ist das Problem mit der App?', ru: 'Какая проблема с приложением?', options: ['Der Login ist zu langsam.', 'Das Design ist hässlich.', 'Die Datenbank ist leer.'], answer: 'Der Login ist zu langsam.' },
+        { q: 'Was macht die Chefin der Bäckerei am Ende?', ru: 'Что делает владелица пекарни в конце?', options: ['Sie bestellt ein zweites Projekt.', 'Sie kündigt den Vertrag.', 'Sie schreibt eine Beschwerde.'], answer: 'Sie bestellt ein zweites Projekt.' },
       ],
       translate: [
-        { de: 'Elif hat ihre Aufgabe schon erledigt.', ru: 'Элиф уже выполнила своё задание.', wrongRu: ['Элиф ещё не выполнила своё задание.', 'Мара уже выполнила своё задание.', 'Элиф уже получила своё задание.'] },
-        { de: 'Die Tutorin gibt dem Team Feedback.', ru: 'Тьютор даёт команде обратную связь.', wrongRu: ['Команда даёт тьютору обратную связь.', 'Тьютор просит у команды обратную связь.', 'Тьютор даёт команде новое задание.'] },
-        { de: 'Wenn wir zusammenarbeiten, schaffen wir das.', ru: 'Если мы будем работать вместе, мы справимся.', wrongRu: ['Если мы будем работать вместе, мы не справимся.', 'Если мы будем работать по отдельности, мы справимся.', 'Когда мы работали вместе, мы справились.'] },
+        { de: 'Ich habe meine Aufgabe schon erledigt.', ru: 'Я уже выполнил свою задачу.', wrongRu: ['Я ещё не начал свою задачу.', 'Я забыл свою задачу.'] },
+        { de: 'Wenn wir zusammenarbeiten, schaffen wir das.', ru: 'Если будем работать вместе, мы справимся.', wrongRu: ['Если будем работать вместе, мы не успеем.', 'Мы справимся без команды.'] },
+        { de: 'Die Kundin gibt uns Feedback.', ru: 'Заказчица даёт нам обратную связь.', wrongRu: ['Заказчица платит нам деньги.', 'Заказчица не отвечает.'] },
       ],
     },
   ],

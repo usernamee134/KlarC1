@@ -28,72 +28,54 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Zu viele Tabs',
-      de: `Nora ist siebzehn und möchte nach der Matura Informatik an der TU Wien studieren. Am Abend sucht sie im Internet Informationen über das Studium. Sie gibt die Webadresse der Uni in die Adressleiste ein und ruft die Startseite auf.
+      de: `Nora ist fünfunddreißig und arbeitet in einem Büro in Bremen. Sie möchte eine Weiterbildung zur Webentwicklerin machen. Am Abend sucht sie im Internet Informationen. Sie gibt die Webadresse einer Schule in die Adressleiste ein und ruft die Startseite auf.
 
 Die Seite ist lang, Nora muss viel scrollen. Jede interessante Seite öffnet sie in einem neuen Tab. Nach zehn Minuten hat sie zwölf Tabs offen und findet nichts mehr.
 
 Ihr Bruder Max lacht: „Speicher die wichtigen Seiten als Lesezeichen, dann kannst du die Tabs schließen.“
 
-Am nächsten Tag weiß Nora nicht mehr, wo sie die Infos über die Zulassung gelesen hat. Zum Glück gibt es den Verlauf. Dort findet sie alle Seiten von gestern. Dann sucht sie noch einmal. Die ersten zwei Suchergebnisse sind nur Werbung, aber das dritte ist richtig.`,
-      ru: `Норе семнадцать лет, и после выпускных экзаменов она хочет изучать информатику в Венском техническом университете. Вечером она ищет в интернете информацию об учёбе. Она вводит адрес сайта университета в адресную строку и открывает главную страницу.
+Am nächsten Tag weiß Nora nicht mehr, wo sie die Infos über die Kosten gelesen hat. Zum Glück gibt es den Verlauf. Dort findet sie alle Seiten von gestern. Dann sucht sie noch einmal. Die ersten zwei Suchergebnisse sind nur Werbung, aber das dritte ist richtig.`,
+      ru: `Норе тридцать пять, она работает в офисе в Бремене. Она хочет пройти курс повышения квалификации и стать веб-разработчицей. Вечером она ищет информацию в интернете. Она вводит веб-адрес одной школы в адресную строку и открывает главную страницу.
 
-Страница длинная, Норе приходится много прокручивать. Каждую интересную страницу она открывает в новой вкладке. Через десять минут у неё открыто двенадцать вкладок, и она больше ничего не находит.
+Страница длинная, Норе приходится много прокручивать. Каждую интересную страницу она открывает в новой вкладке. Через десять минут у неё открыто двенадцать вкладок, и она больше ничего не может найти.
 
 Её брат Макс смеётся: «Сохрани важные страницы в закладки, тогда сможешь закрыть вкладки».
 
-На следующий день Нора уже не помнит, где читала информацию о зачислении. К счастью, есть история браузера. Там она находит все страницы со вчерашнего дня. Потом она ищет ещё раз. Первые два результата поиска — просто реклама, но третий правильный.`,
-      gloss: {
-        nora: 'Нора (имя)', siebzehn: 'семнадцать', matura: 'аттестат зрелости, выпускные экзамены (Австрия)', informatik: 'информатика', tu: 'TU — технический университет', wien: 'Вена',
-        informationen: 'информация, сведения', studium: 'учёба в вузе', gibt: 'вводит (eingeben)', ein: 'вводит (приставка eingeben); один', ruft: 'открывает (aufrufen)',
-        seite: 'страница', seiten: 'страницы', interessante: 'интересную', interessanten: 'интересной', öffnet: 'открывает', offen: 'открытые', mehr: 'больше', tabs: 'вкладки',
-        bruder: 'брат', max: 'Макс (имя)', lacht: 'смеётся', speicher: 'сохрани', wichtigen: 'важные', schließen: 'закрыть', kannst: '(ты) можешь',
-        infos: 'информация (разг.)', zulassung: 'зачисление, допуск (в вуз)', glück: 'счастье (zum Glück — к счастью)', einmal: 'раз (noch einmal — ещё раз)', richtig: 'правильный', dritte: 'третий', ersten: 'первые', tab: 'вкладка', lesezeichen: 'закладки, закладка',
-        rät: 'советует', seiner: 'своей', schwester: 'сестре', druckt: 'печатает', mathematik: 'математика', löschen: 'удалить, очистить',
-        browser: 'браузер', installieren: 'установить', speichere: 'сохрани', speichern: 'сохранить',
-      },
+На следующий день Нора уже не помнит, где читала информацию о стоимости. К счастью, есть история. Там она находит все вчерашние страницы. Потом она ищет ещё раз. Первые два результата поиска — просто реклама, а третий — правильный.`,
+      gloss: { bremen: 'Бремен', webentwicklerin: 'веб-разработчица', interessante: 'интересную', infos: 'информация (разг.)', nora: 'Нора (имя)', fünfunddreißig: 'тридцать пять', büro: 'офис', offen: 'открыт(ы)', max: 'Макс (имя)', lacht: 'смеётся', wichtigen: 'важной', glück: 'счастье; (zum Glück) к счастью', studium: 'учёба (в вузе)', wien: 'Вена',},
       questions: [
-        { q: 'Was macht Nora mit jeder interessanten Seite?', ru: 'Что Нора делает с каждой интересной страницей?', options: ['Sie öffnet sie in einem neuen Tab.', 'Sie druckt sie aus.', 'Sie schickt sie an Max.'], answer: 'Sie öffnet sie in einem neuen Tab.' },
-        { q: 'Was rät Max seiner Schwester?', ru: 'Что Макс советует своей сестре?', options: ['Wichtige Seiten als Lesezeichen speichern', 'Den Verlauf löschen', 'Einen neuen Browser installieren'], answer: 'Wichtige Seiten als Lesezeichen speichern' },
-        { q: 'Wo findet Nora die Seiten von gestern?', ru: 'Где Нора находит страницы со вчерашнего дня?', options: ['Im Verlauf', 'In den Lesezeichen', 'Auf der Startseite'], answer: 'Im Verlauf' },
-        { q: 'Was möchte Nora nach der Matura machen?', ru: 'Чем Нора хочет заниматься после выпускных экзаменов?', options: ['Informatik studieren', 'Mathematik studieren', 'Im Internet arbeiten'], answer: 'Informatik studieren' },
+        { q: 'Was möchte Nora machen?', ru: 'Что хочет сделать Нора?', options: ['Eine Weiterbildung zur Webentwicklerin', 'Ein Studium in Wien', 'Einen Deutschkurs'], answer: 'Eine Weiterbildung zur Webentwicklerin' },
+        { q: 'Was rät Max?', ru: 'Что советует Макс?', options: ['Lesezeichen speichern', 'Den Computer neu starten', 'Einen neuen Browser kaufen'], answer: 'Lesezeichen speichern' },
+        { q: 'Wo findet Nora die Seiten von gestern?', ru: 'Где Нора находит вчерашние страницы?', options: ['Im Verlauf', 'In der Werbung', 'In den Lesezeichen'], answer: 'Im Verlauf' },
       ],
       translate: [
-        { de: 'Sie ruft die Startseite der Uni auf.', ru: 'Она открывает главную страницу университета.', wrongRu: ['Она закрывает главную страницу университета.', 'Он открывает главную страницу университета.', 'Она открывает главную страницу школы.'] },
-        { de: 'Speichere die Seite als Lesezeichen!', ru: 'Сохрани страницу в закладки!', wrongRu: ['Удали страницу из закладок!', 'Сохрани страницу в историю!'] },
-        { de: 'Die ersten zwei Suchergebnisse sind nur Werbung.', ru: 'Первые два результата поиска — просто реклама.', wrongRu: ['Последние два результата поиска — просто реклама.', 'Первые два результата поиска — не реклама.'] },
+        { de: 'Ich habe zu viele Tabs offen.', ru: 'У меня открыто слишком много вкладок.', wrongRu: ['У меня закрыты все вкладки.', 'У меня слишком много закладок.'] },
+        { de: 'Speicher die Seite als Lesezeichen.', ru: 'Сохрани страницу в закладки.', wrongRu: ['Удали страницу из закладок.', 'Открой страницу в новой вкладке.'] },
+        { de: 'Die ersten Suchergebnisse sind Werbung.', ru: 'Первые результаты поиска — реклама.', wrongRu: ['Первые результаты поиска правильные.', 'Результатов поиска нет.'] },
       ],
     },
     {
-      lesson: 1, title: 'Die Anmeldung zum Sommerkurs',
-      de: `Die TU Wien bietet im Sommer einen Programmierkurs für Schülerinnen und Schüler an. Nora will mitmachen und muss online ein Formular ausfüllen. Sie schreibt ihren Namen, ihre Schule und ihre E-Mail-Adresse. Ein Feld vergisst sie, aber es ist ein Pflichtfeld. Die Seite zeigt eine rote Meldung, und Nora füllt das Feld noch aus.
+      lesson: 1, title: 'Die Anmeldung zur Weiterbildung',
+      de: `Die Schule bietet ab September einen Kurs für Webentwicklung an. Nora will mitmachen und muss online ein Formular ausfüllen. Sie schreibt ihren Namen, ihre Adresse und ihre E-Mail-Adresse. Ein Feld vergisst sie, aber es ist ein Pflichtfeld. Die Seite zeigt eine rote Meldung, und Nora füllt das Feld noch aus.
 
 Dann soll sie ihr Zeugnis hochladen. Leider ist die Dateigröße zu groß. Max hilft ihr, die Datei kleiner zu machen, und jetzt klappt es.
 
-Nach dem Kurs schreibt Nora einen Beitrag für den Blog ihrer Schule. Sie erzählt, dass der Inhalt des Kurses spannend war. Ihre Lehrerin liest den Text und veröffentlicht ihn am Freitag.`,
-      ru: `Венский технический университет летом проводит курс программирования для школьниц и школьников. Нора хочет поучаствовать, и ей нужно заполнить форму онлайн. Она пишет своё имя, свою школу и свой адрес электронной почты. Одно поле она забывает, но это обязательное поле. Сайт показывает красное сообщение, и Нора всё-таки заполняет поле.
+Nach dem ersten Monat schreibt Nora einen Beitrag für den Blog der Schule. Sie erzählt, dass der Inhalt des Kurses spannend ist. Die Kursleiterin liest den Text und veröffentlicht ihn am Freitag.`,
+      ru: `С сентября школа предлагает курс веб-разработки. Нора хочет участвовать, и ей нужно заполнить онлайн-форму. Она пишет имя, адрес и e-mail. Одно поле она забывает, но оно обязательное. Страница показывает красное сообщение, и Нора заполняет поле.
 
-Потом ей нужно загрузить свой табель успеваемости. К сожалению, размер файла слишком большой. Макс помогает ей уменьшить файл, и теперь всё получается.
+Потом нужно загрузить аттестат. К сожалению, файл слишком большой. Макс помогает ей уменьшить файл, и теперь всё получается.
 
-После курса Нора пишет пост для блога своей школы. Она рассказывает, что содержание курса было захватывающим. Её учительница читает текст и публикует его в пятницу.`,
-      gloss: {
-        nora: 'Нора (имя)', noras: 'Норы (чей?)', max: 'Макс (имя)', tu: 'TU — технический университет', wien: 'Вена', bietet: 'предлагает (anbieten)', an: '(приставка anbieten); на, у, к',
-        sommer: 'лето', programmierkurs: 'курс программирования', schülerinnen: 'школьницы', schüler: 'школьники', mitmachen: 'участвовать', online: 'онлайн',
-        namen: 'имя', schule: 'школу, школа', 'e-mail-adresse': 'адрес электронной почты', feld: 'поле', vergisst: 'забывает', es: 'оно, это',
-        seite: 'сайт, страница', rote: 'красное', meldung: 'сообщение', füllt: 'заполняет (ausfüllen)', zeugnis: 'табель успеваемости', datei: 'файл', kleiner: 'меньше',
-        machen: 'сделать', klappt: 'получается', kurs: 'курс', kurses: 'курса', blog: 'блог', erzählt: 'рассказывает', spannend: 'захватывающий, интересный',
-        lehrerin: 'учительница', liest: 'читает', text: 'текст', ihn: 'его', freitag: 'пятница', groß: 'большой',
-        formular: 'форма', vergessen: 'забыла', hochladen: 'загрузить',
-        lädt: 'загружает (hochladen)', hoch: '(приставка hochladen); высоко', beitrag: 'пост',
-      },
+После первого месяца Нора пишет пост для блога школы. Она рассказывает, что содержание курса интересное. Руководительница курса читает текст и публикует его в пятницу.`,
+      gloss: { webentwicklung: 'веб-разработка', meldung: 'сообщение', klappt: 'получается', blog: 'блог', kurses: 'курса', spannend: 'интересный, захватывающий', kursleiterin: 'руководительница курса', noras: 'Норы (чей?)', bietet: 'предлагает (anbieten)', september: 'сентябрь', nora: 'Нора (имя)', mitmachen: 'участвовать, присоединиться', 'e-mail-adresse': 'адрес электронной почты', rote: 'красные', max: 'Макс (имя)', kleiner: 'меньше', freitag: 'пятница',},
       questions: [
-        { q: 'Was hat Nora im Formular zuerst vergessen?', ru: 'Что Нора сначала забыла в форме?', options: ['Ein Pflichtfeld', 'Ihren Namen', 'Ihre Schule'], answer: 'Ein Pflichtfeld' },
-        { q: 'Warum kann Nora das Zeugnis zuerst nicht hochladen?', ru: 'Почему Нора сначала не может загрузить табель?', options: ['Die Dateigröße ist zu groß.', 'Das Formular ist kaputt.', 'Max hat die Datei gelöscht.'], answer: 'Die Dateigröße ist zu groß.' },
-        { q: 'Wer veröffentlicht Noras Beitrag?', ru: 'Кто публикует пост Норы?', options: ['Ihre Lehrerin', 'Ihr Bruder Max', 'Die TU Wien'], answer: 'Ihre Lehrerin' },
+        { q: 'Was muss Nora online ausfüllen?', ru: 'Что Нора должна заполнить онлайн?', options: ['Ein Formular', 'Einen Vertrag', 'Einen Test'], answer: 'Ein Formular' },
+        { q: 'Was ist das Problem mit dem Zeugnis?', ru: 'Какая проблема с аттестатом?', options: ['Die Datei ist zu groß.', 'Das Zeugnis ist alt.', 'Die Datei ist leer.'], answer: 'Die Datei ist zu groß.' },
+        { q: 'Wer veröffentlicht Noras Beitrag?', ru: 'Кто публикует пост Норы?', options: ['Die Kursleiterin', 'Max', 'Nora selbst'], answer: 'Die Kursleiterin' },
       ],
       translate: [
-        { de: 'Nora muss ein Formular ausfüllen.', ru: 'Норе нужно заполнить форму.', wrongRu: ['Норе нужно отправить форму.', 'Норе не нужно заполнять форму.'] },
-        { de: 'Sie lädt ihr Zeugnis hoch.', ru: 'Она загружает свой табель.', wrongRu: ['Она скачивает свой табель.', 'Он загружает свой табель.'] },
-        { de: 'Die Lehrerin veröffentlicht den Beitrag.', ru: 'Учительница публикует пост.', wrongRu: ['Учительница удаляет пост.', 'Учительница пишет пост.', 'Ученица публикует пост.'] },
+        { de: 'Das ist ein Pflichtfeld.', ru: 'Это обязательное поле.', wrongRu: ['Это необязательное поле.', 'Это пустое поле.'] },
+        { de: 'Die Datei ist zu groß.', ru: 'Файл слишком большой.', wrongRu: ['Файл слишком маленький.', 'Файл удалён.'] },
+        { de: 'Sie lädt ihr Zeugnis hoch.', ru: 'Она загружает свой аттестат.', wrongRu: ['Она скачивает свой аттестат.', 'Она удаляет свой аттестат.'] },
       ],
     },
   ],

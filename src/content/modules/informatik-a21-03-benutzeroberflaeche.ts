@@ -27,17 +27,17 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Omas neuer Laptop',
-      de: `Jakob studiert Informatik an der TU Wien. Am Sonntag besucht er seine Oma Hilde. Sie hat einen neuen Laptop, aber die Benutzeroberfläche ist für sie ganz fremd.
+      de: `Jakob arbeitet im IT-Support einer Firma in Stuttgart. Am Sonntag besucht er seine Oma Hilde. Sie hat einen neuen Laptop, aber die Benutzeroberfläche ist für sie ganz fremd.
 
 Zuerst zeigt Jakob ihr die Taskleiste unten auf dem Bildschirm. Dort sind kleine Symbole für die wichtigsten Programme. „Wenn du auf ein Symbol doppelklickst, öffnet sich ein Fenster“, erklärt er. Oma Hilde probiert es, aber der Mauszeiger springt immer zu weit.
 
 Dann öffnet Jakob das Menü und zeigt ihr die Schaltfläche zum Ausschalten. Oma ist zufrieden: „Jetzt kann ich E-Mails lesen und den Laptop wieder ausschalten. Mehr brauche ich nicht!“`,
-      ru: `Якоб изучает информатику в Венском техническом университете. В воскресенье он навещает свою бабушку Хильде. У неё новый ноутбук, но интерфейс для неё совсем чужой.
+      ru: `Якоб работает в IT-поддержке одной фирмы в Штутгарте. В воскресенье он навещает свою бабушку Хильде. У неё новый ноутбук, но интерфейс для неё совсем чужой.
 
 Сначала Якоб показывает ей панель задач внизу экрана. Там маленькие значки для самых важных программ. «Если дважды кликнешь по значку, откроется окно», — объясняет он. Бабушка Хильде пробует, но указатель мыши всё время прыгает слишком далеко.
 
 Потом Якоб открывает меню и показывает ей кнопку выключения. Бабушка довольна: «Теперь я могу читать письма и снова выключать ноутбук. Больше мне ничего не нужно!»`,
-      gloss: {
+      gloss: { stuttgart: 'Штутгарт', 'it-support': 'IT-поддержка',
         jakob: 'Якоб (имя)', informatik: 'информатика', tu: 'TU — Технический университет', wien: 'Вена', sonntag: 'воскресенье', besucht: 'навещает',
         oma: 'бабушка', omas: 'бабушкин', hilde: 'Хильде (имя)', neuer: 'новый', laptop: 'ноутбук', fremd: 'чужой, незнакомый', unten: 'внизу',
         wichtigsten: 'самых важных', doppelklickst: '(ты) дважды кликнешь', öffnet: 'открывает; (öffnet sich) открывается', probiert: 'пробует',
