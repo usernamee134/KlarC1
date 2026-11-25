@@ -25,24 +25,24 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Fotos vom Ausflug',
-      de: `Emma und ihre Klasse machen einen Ausflug in den Prater. Emma knipst viel: Bäume, Tiere und das Riesenrad. Am Ende machen alle zusammen ein Selfie.
+      de: `Emma und ihre Klasse machen einen Ausflug in den Zoo. Emma knipst viel: Bäume, Affen und die Giraffen. Am Ende machen alle zusammen ein Selfie.
 
 Am Abend sitzt Emma zu Hause. In der Galerie hat sie jetzt hundert Bilder! Manche Bilder sind zu dunkel. Emma nimmt einen Filter, und die Bilder sind wieder schön.
 
-Dann macht sie ein Album. Es heißt „Prater“. Emma teilt das Album mit der Klasse. Die Lehrerin schreibt: „Danke, Emma! Die Bilder sind super.“`,
-      ru: `Эмма и её класс едут на экскурсию в Пратер. Эмма много фотографирует: деревья, животных и колесо обозрения. В конце все вместе делают селфи.
+Dann macht sie ein Album. Es heißt „Zoo“. Emma teilt das Album mit der Klasse. Die Lehrerin schreibt: „Danke, Emma! Die Bilder sind super.“`,
+      ru: `Эмма и её класс едут на экскурсию в зоопарк. Эмма много фотографирует: деревья, обезьян и жирафов. В конце все вместе делают селфи.
 
 Вечером Эмма сидит дома. В галерее у неё теперь сто фотографий! Некоторые фото слишком тёмные. Эмма берёт фильтр, и фото снова красивые.
 
-Потом она делает альбом. Он называется «Пратер». Эмма делится альбомом с классом. Учительница пишет: «Спасибо, Эмма! Фото супер».`,
-      gloss: { emma: 'Эмма (имя)', ausflug: 'экскурсия, поездка', prater: 'Пратер (парк в Вене)', tiere: 'животные', riesenrad: 'колесо обозрения', schön: 'красивый', super: 'супер, отлично', kino: 'кино, кинотеатр', manchen: 'некоторыми', manche: 'некоторые', bildern: 'картинками, фото (дат. мн.)', danke: 'спасибо' },
+Потом она делает альбом. Он называется «Зоопарк». Эмма делится альбомом с классом. Учительница пишет: «Спасибо, Эмма! Фото супер».`,
+      gloss: { zoo: 'зоопарк', affen: 'обезьяны', giraffen: 'жирафы', emma: 'Эмма (имя)', ausflug: 'экскурсия, поездка', prater: 'Пратер (парк в Вене)', tiere: 'животные', riesenrad: 'колесо обозрения', schön: 'красивый', super: 'супер, отлично', kino: 'кино, кинотеатр', manchen: 'некоторыми', manche: 'некоторые', bildern: 'картинками, фото (дат. мн.)', danke: 'спасибо' },
       questions: [
-        { q: 'Wohin macht die Klasse einen Ausflug?', ru: 'Куда класс едет на экскурсию?', options: ['In den Prater', 'In die Schule', 'Ins Kino'], answer: 'In den Prater' },
+        { q: 'Wohin macht die Klasse einen Ausflug?', ru: 'Куда класс едет на экскурсию?', options: ['In den Zoo', 'In die Schule', 'Ins Kino'], answer: 'In den Zoo' },
         { q: 'Was ist das Problem mit manchen Bildern?', ru: 'Какая проблема с некоторыми фото?', options: ['Sie sind zu dunkel.', 'Sie sind zu klein.', 'Sie sind gelöscht.'], answer: 'Sie sind zu dunkel.' },
         { q: 'Mit wem teilt Emma das Album?', ru: 'С кем Эмма делится альбомом?', options: ['Mit der Klasse', 'Mit ihrer Mutter', 'Mit ihrem Bruder'], answer: 'Mit der Klasse' },
       ],
       translate: [
-        { de: 'Emma knipst das Riesenrad.', ru: 'Эмма фотографирует колесо обозрения.', wrongRu: ['Эмма рисует колесо обозрения.', 'Эмма фотографировала колесо обозрения.'] },
+        { de: 'Emma knipst die Giraffen.', ru: 'Эмма фотографирует жирафов.', wrongRu: ['Эмма рисует жирафов.', 'Эмма фотографировала жирафов.'] },
         { de: 'Manche Bilder sind zu dunkel.', ru: 'Некоторые фото слишком тёмные.', wrongRu: ['Все фото слишком тёмные.', 'Некоторые фото слишком светлые.'] },
         { de: 'Emma teilt das Album mit der Klasse.', ru: 'Эмма делится альбомом с классом.', wrongRu: ['Эмма удаляет альбом класса.', 'Класс делится альбомом с Эммой.'] },
       ],

@@ -45,7 +45,7 @@ Am Montag geht Felix zu Herrn Huber. Er ist Techniker in der Firma. Herr Huber f
       },
       questions: [
         { q: 'Was macht Felix am Computer?', ru: 'Что Феликс делает на компьютере?', options: ['Einen Bericht', 'Ein Spiel', 'Ein Video'], answer: 'Einen Bericht' },
-        { q: 'Was sagt seine Frau?', ru: 'Что говорит папа?', options: ['Starte den Computer neu.', 'Kauf einen neuen Computer.', 'Ruf den Techniker an.'], answer: 'Starte den Computer neu.' },
+        { q: 'Was sagt seine Frau?', ru: 'Что говорит жена?', options: ['Starte den Computer neu.', 'Kauf einen neuen Computer.', 'Ruf den Techniker an.'], answer: 'Starte den Computer neu.' },
         { q: 'Wer repariert den Computer?', ru: 'Кто чинит компьютер?', options: ['Herr Huber', 'Seine Frau', 'Felix'], answer: 'Herr Huber' },
       ],
       translate: [
