@@ -1,0 +1,2 @@
+import { CircleHelp, MessageCircleQuestion, Reply, Lightbulb, Presentation, Pointer, LifeBuoy, BookOpenCheck, Ear, HandHeart, Heart, HandHelping, Repeat, Target, CircleDashed, ThumbsUp } from 'lucide-react';
+export const icons = { CircleHelp, MessageCircleQuestion, Reply, Lightbulb, Presentation, Pointer, LifeBuoy, BookOpenCheck, Ear, HandHeart, Heart, HandHelping, Repeat, Target, CircleDashed, ThumbsUp };
