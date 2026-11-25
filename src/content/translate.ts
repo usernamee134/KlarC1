@@ -23,6 +23,7 @@ export type ContentOverlay = {
 /** Overlays are large: each loads only when its language is chosen. */
 const overlays: Partial<Record<Locale, () => Promise<ContentOverlay>>> = {
   en: () => import('./i18n/en.json').then(m => m.default as ContentOverlay),
+  uk: () => import('./i18n/uk.json').then(m => m.default as ContentOverlay),
 };
 export const hasOverlay = (locale: Locale) => locale in overlays;
 export const loadOverlay = (locale: Locale) => overlays[locale]?.() ?? Promise.resolve(null);

@@ -3,7 +3,7 @@ import { assignments } from './homework.ts';
 import { localeEnglishNames, type Locale } from '../i18n/locales.ts';
 
 /** Section headings of homework feedback, in the learner's interface language. */
-const feedbackSections: Record<Locale, string> = { ru: '«Что получилось», «Что исправить», «Попробуй ещё раз»', en: '“What worked”, “What to fix”, “Try again”' };
+const feedbackSections: Record<Locale, string> = { uk: '«Що вийшло», «Що виправити», «Спробуй ще раз»', ru: '«Что получилось», «Что исправить», «Попробуй ещё раз»', en: '“What worked”, “What to fix”, “Try again”' };
 export type Turn = {role:'user'|'assistant';content:string};
 export function readHistory(value: unknown): Turn[] {
  if (!Array.isArray(value)) return [];

@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { pickLocale } from '../i18n/locales.ts';
 import ru from '../i18n/dict/ru.ts';
 import en from '../i18n/dict/en.ts';
+import uk from '../i18n/dict/uk.ts';
 import { dict, serverText, setRuntimeLocale } from '../i18n/runtime.ts';
 import { getWord, modules, readingFor } from '../content/index.ts';
 import { setContentOverlay, trExample, trNote, trReading, trWord, type ContentOverlay } from '../content/translate.ts';
@@ -20,6 +21,7 @@ test('locale: cookie first, then Accept-Language by q-value; Russian readers get
   assert.equal(pickLocale('xx', 'ru-RU,ru;q=0.9'), 'ru');
   assert.equal(pickLocale(undefined, 'de-AT,de;q=0.9,en;q=0.8,ru;q=0.7'), 'en');
   assert.equal(pickLocale(undefined, 'en;q=0.5,ru;q=0.9'), 'ru');
+  assert.equal(pickLocale(undefined, 'uk-UA,uk;q=0.9,ru;q=0.8'), 'uk');
   assert.equal(pickLocale(undefined, 'be-BY'), 'ru');
   assert.equal(pickLocale(undefined, 'es-ES,es;q=0.9'), 'en');
   assert.equal(pickLocale(undefined, ''), 'en');
@@ -49,7 +51,7 @@ function serverMessages() {
   files.push(...['auth', 'auth-local', 'auth-http', 'email-verification', 'password-reset'].map(f => `src/lib/${f}.ts`));
   const found = new Set<string>();
   for (const file of files) for (const m of readFileSync(file, 'utf8').matchAll(/'([^'\n]*[А-Яа-яЁё][^'\n]*)'/g)) found.add(m[1]);
-  return [...found].filter(text => text !== 'УДАЛИТЬ');
+  return [...found].filter(text => text !== 'УДАЛИТЬ' && text !== 'ВИДАЛИТИ');
 }
 
 test('every Russian server message has an English translation', () => {
@@ -57,6 +59,7 @@ test('every Russian server message has an English translation', () => {
   assert.ok(messages.length > 30, 'messages found');
   const missing = messages.filter(m => !en.server[m]);
   assert.deepEqual(missing, []);
+  assert.deepEqual(messages.filter(m => !uk.server[m]), [], 'Ukrainian server messages');
   setRuntimeLocale('en');
   assert.equal(serverText('Неверный email или пароль.', 'x'), 'Wrong email or password.');
   assert.equal(serverText('unknown text', 'x'), 'unknown text');

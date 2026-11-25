@@ -6,7 +6,7 @@ import { authFailure, authInput, authResponse, clearSessionCookie } from '@/lib/
 import { d1Batch, d1Query } from '@/lib/d1';
 
 /** Typed to confirm deletion; one per interface language (src/i18n/dict/*: profile.confirmWord). */
-const DELETE_WORDS = ['УДАЛИТЬ', 'DELETE'];
+const DELETE_WORDS = ['УДАЛИТЬ', 'DELETE', 'ВИДАЛИТИ'];
 
 export const runtime = 'nodejs';
 

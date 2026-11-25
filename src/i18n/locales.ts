@@ -1,5 +1,5 @@
 /** Interface languages: UI text and the translations of the German course content. */
-export const locales = ['ru', 'en'] as const;
+export const locales = ['uk', 'ru', 'en'] as const;
 export type Locale = (typeof locales)[number];
 
 /** Locale for visitors whose browser asks for none of ours. */
@@ -7,11 +7,11 @@ export const defaultLocale: Locale = 'en';
 export const LOCALE_COOKIE = 'klar-locale';
 
 /** Each language under its own name, for the language picker. */
-export const localeNames: Record<Locale, string> = { ru: 'Русский', en: 'English' };
+export const localeNames: Record<Locale, string> = { uk: 'Українська', ru: 'Русский', en: 'English' };
 /** Name of the language in English, for AI prompts: "explain in Russian". */
-export const localeEnglishNames: Record<Locale, string> = { ru: 'Russian', en: 'English' };
+export const localeEnglishNames: Record<Locale, string> = { uk: 'Ukrainian', ru: 'Russian', en: 'English' };
 /** Formats for dates and numbers. */
-export const intlLocale: Record<Locale, string> = { ru: 'ru-RU', en: 'en-GB' };
+export const intlLocale: Record<Locale, string> = { uk: 'uk-UA', ru: 'ru-RU', en: 'en-GB' };
 /** Right-to-left scripts (Arabic later). */
 export const rtlLocales: readonly Locale[] = [];
 

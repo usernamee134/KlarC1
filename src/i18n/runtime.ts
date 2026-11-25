@@ -1,8 +1,9 @@
 import { defaultLocale, intlLocale, type Locale } from './locales.ts';
 import ru, { type Dict } from './dict/ru.ts';
 import en from './dict/en.ts';
+import uk from './dict/uk.ts';
 
-export const dicts: Record<Locale, Dict> = { ru, en };
+export const dicts: Record<Locale, Dict> = { uk, ru, en };
 
 /**
  * Locale of the running page, for code outside React (exercise builders, the cloud hook).
