@@ -1,0 +1,2 @@
+import { Telescope, Target, ClipboardList, CloudMoon, ScrollText, Award, BadgeCheck, GraduationCap, Briefcase, Rocket, Building, Lightbulb, Store, CreditCard, Trophy, CalendarClock } from 'lucide-react';
+export const icons = { Telescope, Target, ClipboardList, CloudMoon, ScrollText, Award, BadgeCheck, GraduationCap, Briefcase, Rocket, Building, Lightbulb, Store, CreditCard, Trophy, CalendarClock };
