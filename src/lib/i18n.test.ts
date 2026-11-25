@@ -12,7 +12,7 @@ import { setContentOverlay, trExample, trNote, trReading, trWord, type ContentOv
 import { glossFor } from './gloss.ts';
 import { buildLessonRun } from './lesson.ts';
 import { studyTracks } from './study-focus.ts';
-import { tutorRoles } from './cloud-state.ts';
+import { scenarios } from './scenarios.ts';
 import { assignments } from './homework.ts';
 import { tutorPrompt } from './tutor.ts';
 
@@ -36,9 +36,9 @@ function sameShape(a: unknown, b: unknown, path: string, open: Set<string>) {
 }
 
 test('English dictionary has every Russian key, and the open maps cover their data', () => {
-  sameShape(ru, en, 'dict', new Set(['dict.server', 'dict.tracks', 'dict.tutor.roles', 'dict.homework.tasks']));
+  sameShape(ru, en, 'dict', new Set(['dict.server', 'dict.tracks', 'dict.tutor.scenarios', 'dict.homework.tasks']));
   for (const track of studyTracks) assert.ok(en.tracks[track], `track ${track}`);
-  for (const role of tutorRoles) assert.ok(en.tutor.roles[role] && ru.tutor.roles[role], `role ${role}`);
+  for (const { id } of scenarios) assert.ok(en.tutor.scenarios[id] && ru.tutor.scenarios[id] && uk.tutor.scenarios[id], `scenario ${id}`);
   for (const a of assignments) assert.ok(en.homework.tasks[a.id] && ru.homework.tasks[a.id], `homework ${a.id}`);
   assert.equal(en.stages.length, ru.stages.length);
 });

@@ -10,14 +10,14 @@ test('story drafts are dropped with the stories; profile and vocabulary count as
 });
 test('cloud payload normalizes homework, chat and corrupt fields',()=>{
  const state=normalizeLearningState({chat:{role:'malformed',messages:[null,{author:'Вы',text:'Hallo'}]},homework:{'a1-introduction':{text:'Ich heiße Mila.',done:true,attempts:[{}, {text:'Ich heiße Mila.',feedback:'Richtig',date:'2026-11-18'}]}}});
- assert.equal(state.chats.length,1);assert.equal(state.chats[0].role,'Kommilitone');assert.equal(state.chats[0].messages.length,1);
+ assert.equal(state.chats.length,1);assert.equal(state.chats[0].role,'free');assert.equal(state.chats[0].messages.length,1);
  assert.equal(state.homework['a1-introduction'].attempts.length,1);
  assert.equal(state.homework['a1-introduction'].done,true);
  assert.deepEqual(normalizeLearningState(JSON.parse(JSON.stringify(state))),state);
 });
 test('chats keep valid entries and drop empty or broken ones',()=>{
- const state=normalizeLearningState({chats:[{id:'a',role:'Professor',created:Date.now(),messages:[{author:'Вы',text:'Hallo'}]},{id:'b',messages:[]},{id:'bad id!',messages:[{author:'Вы',text:'x'}]},null]});
- assert.deepEqual(state.chats,[{id:'a',role:'Professor',created:Date.now(),messages:[{author:'Вы',text:'Hallo'}]}]);
+ const state=normalizeLearningState({chats:[{id:'a',role:'doctor-round',created:Date.now(),messages:[{author:'Вы',text:'Hallo'}]},{id:'b',messages:[]},{id:'bad id!',messages:[{author:'Вы',text:'x'}]},null]});
+ assert.deepEqual(state.chats,[{id:'a',role:'doctor-round',created:Date.now(),messages:[{author:'Вы',text:'Hallo'}]}]);
  assert.equal(hasLearningWork(state),true);
 });
 test('chats older than two weeks are removed, legacy chat counts as new',()=>{
