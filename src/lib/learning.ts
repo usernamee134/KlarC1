@@ -103,6 +103,26 @@ export function applyReview(progress: Progress, run: Run, now = Date.now()): Pro
   return { ...progress, words, sessions: log(progress, run, now) };
 }
 
+/**
+ * Flashcards are self-assessed, so they move a word less than an exercise: "know" → Good and
+ * one stage up, but never to "learned" (stage 4 needs exercises); "don't know" → Again and
+ * one stage down. Unseen words get a card and enter the review schedule.
+ */
+export function applyFlashcards(progress: Progress, results: Record<string, boolean>, title: string, startedAt: number, now = Date.now()): Progress {
+  const words = { ...progress.words };
+  let answered = 0;
+  for (const [id, known] of Object.entries(results)) {
+    if (!getWord(id)) continue;
+    answered++;
+    const old = words[id];
+    const stage = known ? (old ? (old.stage >= 3 ? old.stage : clampStage(old.stage + 1)) : 2) : clampStage(old ? old.stage - 1 : 1);
+    words[id] = { card: rate(old?.card || newCard(now), known ? Rating.Good : Rating.Again, now), stage, right: (old?.right || 0) + (known ? 1 : 0), wrong: (old?.wrong || 0) + (known ? 0 : 1) };
+  }
+  if (!answered) return progress;
+  const session: SessionResult = { date: new Date(now).toISOString(), minutes: minutesSince(startedAt, now), title, kind: 'review' };
+  return { ...progress, words, sessions: [...progress.sessions, session].slice(-200) };
+}
+
 /** Test: score of first answers; passed at 80 %. Mistaken words return to review now. */
 export function applyTest(progress: Progress, run: Run, now = Date.now()): Progress {
   const module = run.moduleId ? getModule(run.moduleId) : undefined;

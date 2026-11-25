@@ -256,3 +256,13 @@ body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(saf
 .lead-thanks{display:flex;align-items:center;gap:12px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:28px;color:var(--green);font-size:17px}
 @media(max-width:900px){.guest-sphere-grid{grid-template-columns:1fr}.guest-survey{grid-template-columns:1fr;gap:28px}}
 @media(max-width:700px){.guest-spheres{padding:42px 0}.guest-survey{margin-top:42px;padding-top:42px}.lead-form{padding:20px}.lead-row{grid-template-columns:1fr}}
+.task-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;max-width:850px;margin:0 auto 24px}.task-list .role-card{margin:0}.task-list .role-card strong{display:flex;align-items:center;gap:6px}
+.task-words-block{margin:24px 0}.task-words-block h3{font-size:17px;margin-bottom:12px}.task-words{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.task-words .word-card{border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--c-fafcf6)}.task-words .word-example{display:none}
+.word-module h2{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.word-module-cards{margin-left:auto;font-family:'DM Sans',Arial,sans-serif;font-weight:400;letter-spacing:0}
+.review-reminder .button{min-height:42px;padding:8px 16px;gap:10px}
+.flashcards{max-width:800px;margin:auto}.flashcards-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.flashcards-top>span{margin-left:auto}
+.flashcard-reverse{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin-top:14px}.flashcard-reverse input{accent-color:var(--green)}
+.flashcard{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-top:12px}.flashcard.flipped{text-align:left;align-items:stretch;justify-content:flex-start}
+.flashcard-front{display:flex;flex-direction:column;align-items:center;gap:18px;width:100%;padding:40px 10px;border-radius:10px}.flashcard-front:hover{background:var(--c-fafcf6)}
+.flashcard-word{font-family:'Manrope',Arial,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-1px;overflow-wrap:anywhere}
+.flashcard-actions{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.flashcard-hint{text-align:center;margin-top:14px}

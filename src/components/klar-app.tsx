@@ -1,7 +1,7 @@
 'use client';
 import { useCallback, useEffect, useState, type SetStateAction } from 'react';
 import { ArrowRight, ArrowUpRight, BookOpen, ChartNoAxesCombined, CheckCircle2, Compass, GraduationCap, Languages, Leaf, Medal, Menu, MessageCircle, RotateCcw, Settings2, Target, UserRound, X } from 'lucide-react';
-import { applyLesson, applyReview, applyTest, contentLevelFor, dueWords, nextDue, nextStep, placement, placementLevel, setSphere, workExams, defaultWorkExam, updateProfile, type Profile, type Progress } from '@/lib/learning';
+import { applyFlashcards, applyLesson, applyReview, applyTest, contentLevelFor, dueWords, nextDue, nextStep, placement, placementLevel, setSphere, workExams, defaultWorkExam, updateProfile, type Profile, type Progress } from '@/lib/learning';
 import { buildLessonRun, buildReviewRun, buildTestRun, type Run } from '@/lib/lesson';
 import { displayWord, getModule, lessonWords, publicSpheres, type Module, type Sphere } from '@/content';
 import { defaultStudyTrack } from '@/lib/study-focus';
@@ -144,8 +144,8 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
         </>}
         {view === 'roadmap' && <Roadmap progress={data} level={level} allSpheres={cloud.fullAccess} onSphere={chooseSphere} onLesson={startLesson} onTest={startTest} />}
         {view === 'session' && <LessonScreen run={run} onChange={changeRun} onExit={() => { setRun(null); go('home'); }} onHome={() => go('home')} onTutor={text => { try { sessionStorage.setItem(TUTOR_DRAFT_KEY, text); } catch {} router.push('/tutor'); }} onRestart={r => { const m = r.moduleId && getModule(r.moduleId); if (m) startTest(m); }} />}
-        {view === 'review' && <Words progress={data} due={due.length} nextDue={nextDue(data)} onReview={startReview} onSphere={chooseSphere} />}
-        {view === 'homework' && <Homework key={cloud.owner + ':' + (data.profile?.level || 'A1')} allWork={cloud.snapshot.homework} onChange={(id, work) => cloud.update(s => ({ ...s, homework: { ...s.homework, [id]: work } }))} level={data.profile?.level || 'A1'} track={data.profile?.track || defaultStudyTrack} studyStage={data.profile?.studyStage || 'both'} />}
+        {view === 'review' && <Words progress={data} due={due.map(d => d.wordId)} nextDue={nextDue(data)} onReview={startReview} onSphere={chooseSphere} onFlashcards={(results, startedAt, title) => { const at = Date.now(); setData(d => applyFlashcards(d, results, title, startedAt, at)); setNow(at); }} />}
+        {view === 'homework' && <Homework key={cloud.owner + ':' + (data.profile?.level || 'A1')} allWork={cloud.snapshot.homework} onChange={(id, work) => cloud.update(s => ({ ...s, homework: { ...s.homework, [id]: work } }))} level={data.profile?.level || 'A1'} sphere={data.sphere} />}
         {view === 'progress' && <ProgressScreen progress={data} onSkill={(i, value) => setData(d => ({ ...d, skills: d.skills.map((v, j) => j === i ? value : v) }))} onStart={() => go('home')} />}
         {view === 'profile' && (cloud.user ? <ProfileScreen key={cloud.user.id} user={cloud.user} progress={data}
           onEditPlan={editPlan}

@@ -10,7 +10,7 @@ test('conversation context keeps only bounded user and assistant messages',()=>{
 });
 test('homework feedback is grounded in trusted assignment and learner level',()=>{
  const prompt=tutorPrompt({level:'A1',mode:'homework',assignmentId:'a1-introduction'});
- assert.match(prompt,/Познаком|как тебя зовут/);assert.match(prompt,/at most 3 actual mistakes/);assert.match(prompt,/not a certified exam assessment/);
+ assert.match(prompt,/your name, where you are from/);assert.doesNotMatch(prompt,/Mathematik|studieren|university/i);assert.match(prompt,/at most 3 actual mistakes/);assert.match(prompt,/not a certified exam assessment/);
  assert.doesNotMatch(tutorPrompt({role:'INJECT'}),/INJECT/);
 });
 test('role-play follows the chosen scenario and wraps up at the end turn',()=>{

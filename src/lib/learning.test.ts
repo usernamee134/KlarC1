@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { getModule, modules, modulesFor } from '../content/index.ts';
 import { advance, answerStep, buildLessonRun, buildReviewRun, buildTestRun, currentStep, type Run } from './lesson.ts';
-import { applyLesson, applyReview, applyTest, contentLevelFor, dueWords, initialProgress, nextStep, placement, placementLevel, restoreProgress, stageCounts, updateProfile, type Profile } from './learning.ts';
+import { applyFlashcards, applyLesson, applyReview, applyTest, contentLevelFor, dueWords, initialProgress, nextStep, placement, placementLevel, restoreProgress, stageCounts, updateProfile, type Profile } from './learning.ts';
 
 const profile: Profile = { name: 'Мила', level: 'A2', track: 'Informatik', exam: 'ÖSD C1', date: '2027-09-01', vwuEnrolled: false };
 const module = getModule('cyber-a2-angriffe')!;
@@ -104,4 +104,20 @@ test('restoration tolerates corrupt fields', () => {
   assert.deepEqual(restored.modules, { 'cyber-a2-angriffe': { lessons: [0], test: { best: 1, passed: true, date: '' } } });
   assert.deepEqual(restored.skills, [100, 0, 0, 0, 0, 0]);
   assert.equal(restoreProgress(null).profile, null);
+});
+
+test('flashcards: self-assessment moves stages by one, never to learned, and schedules unseen words', () => {
+  const now = Date.UTC(2026, 10, 25);
+  let p = applyFlashcards(initialProgress, { 'all-a11-01-heissen': true, 'all-a11-01-kommen': false, 'no-such-word': true }, 'Karteikarten', now - 120000, now);
+  assert.equal(p.words['all-a11-01-heissen'].stage, 2);
+  assert.equal(p.words['all-a11-01-kommen'].stage, 1);
+  assert.equal(p.words['all-a11-01-kommen'].wrong, 1);
+  assert.ok(!p.words['no-such-word']);
+  assert.ok(p.words['all-a11-01-kommen'].card.due < p.words['all-a11-01-heissen'].card.due, 'unknown word comes back sooner');
+  assert.equal(p.sessions.at(-1)?.kind, 'review');
+  assert.equal(p.sessions.at(-1)?.minutes, 2);
+  p = applyFlashcards(p, { 'all-a11-01-heissen': true }, 'K', now, now + 1000);
+  p = applyFlashcards(p, { 'all-a11-01-heissen': true }, 'K', now, now + 2000);
+  assert.equal(p.words['all-a11-01-heissen'].stage, 3, 'self-assessment stops below learned');
+  assert.equal(applyFlashcards(p, {}, 'K', now, now), p, 'nothing answered → unchanged');
 });
