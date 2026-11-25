@@ -30,7 +30,7 @@ Leyla liest: Die Kündigungsfrist ist ein Monat vor dem Vertragsende. Sie schrei
       ru: `В январе Лейла заключила договор с фитнес-клубом. Пробный месяц был бесплатным, потом это стоит тридцать евро в месяц. К сожалению, теперь Лейла почти не ходит туда. У неё нет времени.
 Она хочет расторгнуть договор. Но в договоре указан минимальный срок — двенадцать месяцев. Дмитрий говорит: «Читай условия внимательно! Часто договор продлевается автоматически, если не расторгнуть его вовремя».
 Лейла читает: срок уведомления о расторжении — месяц до окончания договора. Она сразу пишет заявление о расторжении — письменно, с датой и подписью. Отправляет заказным письмом. Теперь ей нужно платить до декабря, но потом — всё.`,
-      gloss: { whatsapp: 'WhatsApp (мессенджер)', januar: 'январь', leyla: 'Лейла (имя)', kaum: 'почти не', hin: '(legt … hin) кладёт, стелет', monaten: 'месяцев', dmytro: 'Дмитро (имя)', lies: 'читай!', dezember: 'декабрь', schluss: 'конец (zum Schluss — под конец)',},
+      gloss: { whatsapp: 'WhatsApp (мессенджер)', januar: 'январь', leyla: 'Лейла (имя)', kaum: 'почти не', hin: '(geht … hin) ходит туда', monaten: 'месяцев', dmytro: 'Дмитро (имя)', lies: 'читай!', dezember: 'декабрь', schluss: 'конец (zum Schluss — под конец)',},
       questions: [
         { q: 'Wie viel kostet das Fitnessstudio im Monat?', ru: 'Сколько стоит фитнес-клуб в месяц?', options: ['Dreißig Euro', 'Zehn Euro', 'Nichts'], answer: 'Dreißig Euro' },
         { q: 'Wie lange ist die Mindestlaufzeit?', ru: 'Какой минимальный срок договора?', options: ['Zwölf Monate', 'Ein Monat', 'Zwei Jahre'], answer: 'Zwölf Monate' },
