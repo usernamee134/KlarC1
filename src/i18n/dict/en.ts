@@ -16,7 +16,7 @@ const en: Dict = {
     noConnectionRetry: 'No connection to the server. Please try again.', wait: 'Just a moment…',
     backToLogin: 'Back to sign in', goToLogin: 'Go to sign in', min: 'min',
   },
-  spheres: { informatik: 'Computer science', cyber: 'Cybersecurity', mathe: 'Mathematics', pflege: 'Healthcare & nursing', alltag: 'Everyday life', gastro: 'Hospitality & catering' },
+  spheres: { informatik: 'IT & software', cyber: 'Cybersecurity', mathe: 'Mathematics', pflege: 'Healthcare & nursing', alltag: 'Everyday life', gastro: 'Hospitality & catering' },
   stages: ['New', 'Recognize', 'Recall', 'Use', 'Learned'],
   tracks: {
     'Математика + кибербезопасность': 'Mathematics + cybersecurity',

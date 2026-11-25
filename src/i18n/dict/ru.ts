@@ -21,7 +21,7 @@ const ru = {
     noConnectionRetry: 'Нет соединения с сервером. Попробуйте ещё раз.', wait: 'Подождём немного…',
     backToLogin: 'Вернуться ко входу', goToLogin: 'Перейти ко входу', min: 'мин',
   },
-  spheres: { informatik: 'Информатика', cyber: 'Кибербезопасность', mathe: 'Математика', pflege: 'Медицина и уход', alltag: 'Повседневная жизнь', gastro: 'Гастрономия и отель' },
+  spheres: { informatik: 'IT и программирование', cyber: 'Кибербезопасность', mathe: 'Математика', pflege: 'Медицина и уход', alltag: 'Повседневная жизнь', gastro: 'Гастрономия и отель' },
   /** Word stages, from new to learned. */
   stages: ['Новое', 'Узнаю', 'Вспоминаю', 'Использую', 'Выучено'],
   tracks: {

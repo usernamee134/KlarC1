@@ -74,7 +74,7 @@ export type Module = {
 };
 
 export const spheres: { id: Sphere; label: string; de: string }[] = [
-  { id: 'informatik', label: 'Информатика', de: 'Informatik' },
+  { id: 'informatik', label: 'IT', de: 'IT & Software' },
   { id: 'cyber', label: 'Кибербезопасность', de: 'Cybersecurity' },
   { id: 'mathe', label: 'Математика', de: 'Mathematik' },
   { id: 'pflege', label: 'Медицина и уход', de: 'Pflege & Medizin' },
