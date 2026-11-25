@@ -9,8 +9,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: t.meta.title,
     description: t.meta.description,
-    applicationName: 'Jargeo',
-    appleWebApp: { capable: true, title: 'Jargeo', statusBarStyle: 'default' },
+    applicationName: 'Lernazo',
+    appleWebApp: { capable: true, title: 'Lernazo', statusBarStyle: 'default' },
     formatDetection: { telephone: false },
   };
 }

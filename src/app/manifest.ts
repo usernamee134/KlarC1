@@ -3,9 +3,9 @@ import type { MetadataRoute } from 'next';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: '/',
-    name: 'Jargeo',
-    short_name: 'Jargeo',
-    description: 'Тренажёр немецкой лексики для учёбы в Вене: информатика, кибербезопасность, математика.',
+    name: 'Lernazo',
+    short_name: 'Lernazo',
+    description: 'Немецкий для работы и жизни: профессиональная лексика, реальные ситуации и AI-тьютор.',
     start_url: '/',
     scope: '/',
     display: 'standalone',
