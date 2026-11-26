@@ -1,0 +1,2 @@
+import { Headset, Building2, Wrench, GraduationCap, IdCard, Cog, Unplug, Hammer, CircleHelp, MessageCircleQuestion, MessageSquareReply, Ticket, CalendarClock, Lightbulb, Building, Clock } from 'lucide-react';
+export const icons = { Headset, Building2, Wrench, GraduationCap, IdCard, Cog, Unplug, Hammer, CircleHelp, MessageCircleQuestion, MessageSquareReply, Ticket, CalendarClock, Lightbulb, Building, Clock };
