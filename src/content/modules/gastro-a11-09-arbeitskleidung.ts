@@ -22,7 +22,7 @@ export const module: Module = {
     { id: 'gas-a11-09-tragen', icon: 'Shirt', de: 'tragen', pos: 'verb', ru: 'носить (одежду); нести', forms: 'er trägt · hat getragen', note: 'a → ä: du trägst, er trägt.', example: { de: 'Im Service tragen alle Schwarz.', ru: 'В зале все носят чёрное.', cloze: 'tragen' } },
     { id: 'gas-a11-09-anziehen', icon: 'Shirt', de: 'anziehen', pos: 'verb', ru: 'надевать; (sich ~) одеваться', forms: 'er zieht an · hat angezogen', note: 'Ich ziehe die Schürze an. Обратное: ausziehen — снимать.', example: { de: 'Ich ziehe die Kochjacke an.', ru: 'Я надеваю китель.', cloze: 'ziehe' } },
     { id: 'gas-a11-09-schwarz', icon: 'Circle', de: 'schwarz', pos: 'adj', ru: 'чёрный', example: { de: 'Die Schuhe sind schwarz.', ru: 'Обувь чёрная.', cloze: 'schwarz' } },
-    { id: 'gas-a11-09-weiss', icon: 'CircleDashed', de: 'weiß', pos: 'adj', ru: 'белый', note: 'Не путать с ich weiß — я знаю.', example: { de: 'Die Kochjacke muss immer weiß sein.', ru: 'Китель всегда должен быть белым.', cloze: 'weiß' } },
+    { id: 'gas-a11-09-weiss', icon: 'CircleDashed', de: 'weiß', pos: 'adj', ru: 'белый; (ich weiß) знаю', note: 'Не путать с ich weiß — я знаю.', example: { de: 'Die Kochjacke muss immer weiß sein.', ru: 'Китель всегда должен быть белым.', cloze: 'weiß' } },
   ],
   readings: [
     {
