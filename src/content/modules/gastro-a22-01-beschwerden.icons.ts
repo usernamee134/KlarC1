@@ -1,0 +1,2 @@
+import { Angry, Hourglass, MessageCircleQuestion, Ear, HeartHandshake, Lightbulb, HandPlatter, Ticket, BadgePercent, Frown, Volume2, Speech, ShieldCheck, RefreshCw, Timer, TriangleAlert } from 'lucide-react';
+export const icons = { Angry, Hourglass, MessageCircleQuestion, Ear, HeartHandshake, Lightbulb, HandPlatter, Ticket, BadgePercent, Frown, Volume2, Speech, ShieldCheck, RefreshCw, Timer, TriangleAlert };

@@ -1,0 +1,2 @@
+import { GraduationCap, School, UserPlus, UserCheck, Building2, CalendarRange, ClipboardCheck, MessagesSquare, Footprints, Star, ListChecks, Workflow, CircleHelp, Rocket, TrendingUp, Shield } from 'lucide-react';
+export const icons = { GraduationCap, School, UserPlus, UserCheck, Building2, CalendarRange, ClipboardCheck, MessagesSquare, Footprints, Star, ListChecks, Workflow, CircleHelp, Rocket, TrendingUp, Shield };

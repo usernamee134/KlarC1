@@ -1,0 +1,2 @@
+import { MoonStar, ConciergeBell, CalendarCheck, Gauge, ChartColumn, FileText, SearchCheck, Receipt, Diff, AlarmClock, PlaneLanding, VolumeX, ShieldCheck, Eye, NotebookPen, Printer } from 'lucide-react';
+export const icons = { MoonStar, ConciergeBell, CalendarCheck, Gauge, ChartColumn, FileText, SearchCheck, Receipt, Diff, AlarmClock, PlaneLanding, VolumeX, ShieldCheck, Eye, NotebookPen, Printer };

@@ -1,0 +1,2 @@
+import { Briefcase, UserRound, Mail, Send, FileUser, FileText, MessagesSquare, ChefHat, ScrollText, BriefcaseBusiness, Brain, BicepsFlexed, BatteryLow, Shuffle, CircleCheck, CircleX } from 'lucide-react';
+export const icons = { Briefcase, UserRound, Mail, Send, FileUser, FileText, MessagesSquare, ChefHat, ScrollText, BriefcaseBusiness, Brain, BicepsFlexed, BatteryLow, Shuffle, CircleCheck, CircleX };
