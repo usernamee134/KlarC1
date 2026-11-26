@@ -83,6 +83,8 @@ export const spheres: { id: Sphere; label: string; de: string }[] = [
 ];
 /** Spheres everyone sees; the rest are shown to admins only (see isAdmin). */
 export const publicSpheres: Sphere[] = ['alltag', 'pflege', 'informatik'];
+/** Spheres admins see, in this order (personal use: pflege and gastro are kept in the code but hidden). */
+export const adminSpheres: Sphere[] = ['cyber', 'mathe', 'informatik', 'alltag'];
 export const contentLevels: ContentLevel[] = ['A1.1', 'A1.2', 'A2.1', 'A2.2'];
 /** Words per lesson; a lesson is split into blocks of BLOCK_SIZE. */
 export const LESSON_SIZE = 8;
