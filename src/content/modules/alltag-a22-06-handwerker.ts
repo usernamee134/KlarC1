@@ -30,7 +30,7 @@ Am Dienstag kommt der Klempner. Er hat viel Werkzeug dabei. Er öffnet das Rohr 
       ru: `В воскресенье вечером на кухне засорилась раковина. Вода не уходит. К тому же кран капает всю ночь. Лейла боится затопления.
 В понедельник Амир звонит коменданту. Тот говорит: «Для трубы нужен сантехник. Я сообщу арендодателю. Ремонт оплачивает он».
 Во вторник приходит сантехник. У него с собой много инструментов. Он открывает трубу под мойкой и находит проблему: остатки еды и жир. «Пожалуйста, не лейте жир в раковину!» — говорит он. Потом он чинит и кран. Через час всё готово.`,
-      gloss: { haare: 'волосы', sonntagabend: 'воскресный вечер', spüle: 'мойка', essensreste: 'остатки еды', gießen: 'лить', spielzeug: 'игрушка, игрушки', waschbecken: 'раковина', außerdem: 'кроме того', nacht: 'ночь', leyla: 'Лейла (имя)', amir: 'Амир (имя)', dienstag: 'вторник',},
+      gloss: { hausmeister: "завхоз, управдом", haare: 'волосы', sonntagabend: 'воскресный вечер', spüle: 'мойка', essensreste: 'остатки еды', gießen: 'лить', spielzeug: 'игрушка, игрушки', waschbecken: 'раковина', außerdem: 'кроме того', nacht: 'ночь', leyla: 'Лейла (имя)', amir: 'Амир (имя)', dienstag: 'вторник',},
       questions: [
         { q: 'Was ist in der Küche kaputt?', ru: 'Что сломано на кухне?', options: ['Das Waschbecken ist verstopft', 'Die Steckdose', 'Das Fenster'], answer: 'Das Waschbecken ist verstopft' },
         { q: 'Wer bezahlt die Reparatur?', ru: 'Кто оплачивает ремонт?', options: ['Der Vermieter', 'Amir', 'Der Hausmeister'], answer: 'Der Vermieter' },

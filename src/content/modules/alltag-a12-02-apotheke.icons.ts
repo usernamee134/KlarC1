@@ -1,2 +1,2 @@
-import { Cross, PillBottle, Pill, BadgeCheck, Repeat, ScrollText, FlaskRound, Thermometer, Pipette, Droplet, SprayCan, Bandage, Flower2, TriangleAlert, Moon } from 'lucide-react';
-export const icons = { Cross, PillBottle, Pill, BadgeCheck, Repeat, ScrollText, FlaskRound, Thermometer, Pipette, Droplet, SprayCan, Bandage, Flower2, TriangleAlert, Moon };
+import { BadgeCheck, Bandage, Cross, Droplet, FlaskRound, Flower2, Moon, Pill, PillBottle, Pipette, Repeat, ScrollText, SprayCan, Thermometer, TriangleAlert } from 'lucide-react';
+export const icons = { BadgeCheck, Bandage, Cross, Droplet, FlaskRound, Flower2, Moon, Pill, PillBottle, Pipette, Repeat, ScrollText, SprayCan, Thermometer, TriangleAlert };

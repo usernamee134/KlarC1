@@ -19,58 +19,58 @@ export const module: Module = {
     { id: 'all-a12-08-hauptgericht', icon: 'UtensilsCrossed', de: 'Hauptgericht', pos: 'noun', article: 'das', plural: 'Hauptgerichte', ru: 'основное блюдо', parts: ['Haupt', 'gericht'], example: { de: 'Als Hauptgericht möchte ich den Fisch.', ru: 'На основное я хотел бы рыбу.', cloze: 'Hauptgericht' } },
     { id: 'all-a12-08-nachspeise', icon: 'IceCreamCone', de: 'Nachspeise', pos: 'noun', article: 'die', plural: 'Nachspeisen', ru: 'десерт', parts: ['Nach', 'speise'], note: 'Синоним — der Nachtisch.', example: { de: 'Als Nachspeise gibt es Eis.', ru: 'На десерт мороженое.', cloze: 'Nachspeise' } },
     { id: 'all-a12-08-getraenk', icon: 'CupSoda', de: 'Getränk', pos: 'noun', article: 'das', plural: 'Getränke', ru: 'напиток', example: { de: 'Was möchten Sie als Getränk?', ru: 'Что будете пить?', cloze: 'Getränk' } },
-    { id: 'all-a12-08-rechnung', icon: 'Receipt', de: 'Rechnung', pos: 'noun', article: 'die', plural: 'Rechnungen', ru: 'счёт', note: 'Die Rechnung, bitte! / Zahlen, bitte! — Счёт, пожалуйста!', example: { de: 'Die Rechnung, bitte!', ru: 'Счёт, пожалуйста!', cloze: 'Rechnung' } },
+    { id: 'all-a12-08-rechnung', icon: 'Receipt', de: 'Rechnung', pos: 'noun', article: 'die', plural: 'Rechnungen', ru: 'счёт', note: 'В Вене официанту чаще говорят: Zahlen, bitte! — Счёт, пожалуйста!', example: { de: 'Die Rechnung, bitte!', ru: 'Счёт, пожалуйста!', cloze: 'Rechnung' } },
     { id: 'all-a12-08-getrennt', icon: 'Split', de: 'getrennt', pos: 'adj', ru: 'раздельно', note: 'Zusammen oder getrennt? — Вместе или раздельно?', example: { de: 'Wir zahlen getrennt.', ru: 'Мы платим раздельно.', cloze: 'getrennt' } },
-    { id: 'all-a12-08-trinkgeld', icon: 'Coins', de: 'Trinkgeld', pos: 'noun', article: 'das', plural: 'Trinkgelder', ru: 'чаевые', parts: ['Trink', 'geld'], note: 'Обычно 5–10 %; называют сумму сразу: «Machen Sie 30».', example: { de: 'In Deutschland gibt man etwa zehn Prozent Trinkgeld.', ru: 'В Германии дают около десяти процентов чаевых.', cloze: 'Trinkgeld' } },
+    { id: 'all-a12-08-trinkgeld', icon: 'Coins', de: 'Trinkgeld', pos: 'noun', article: 'das', plural: 'Trinkgelder', ru: 'чаевые', parts: ['Trink', 'geld'], note: 'Обычно 5–10 %; называют сумму сразу: «Machen Sie 30».', example: { de: 'In Österreich gibt man etwa zehn Prozent Trinkgeld.', ru: 'В Австрии дают около десяти процентов чаевых.', cloze: 'Trinkgeld' } },
     { id: 'all-a12-08-stimmt-so', icon: 'ThumbsUp', de: 'Stimmt so!', pos: 'phrase', ru: 'Сдачи не надо!', example: { de: 'Achtundzwanzig Euro? Hier sind dreißig. Stimmt so!', ru: 'Двадцать восемь евро? Вот тридцать. Сдачи не надо!', cloze: 'Stimmt so' } },
   ],
   readings: [
     {
-      lesson: 0, title: 'Ein Abend im Restaurant',
-      de: `Amir und Leyla haben ihren Hochzeitstag. Amir hat einen Tisch für zwei Personen reserviert. Der Kellner bringt die Speisekarte. „Was möchten Sie trinken?“ – „Zwei Apfelschorlen, bitte.“
+      lesson: 0, title: 'Im Beisl',
+      de: `Am Freitag will Dmytro mit Lena und Anna essen gehen. Lena kennt ein altes Wiener Beisl in der Nähe. Am Nachmittag ruft Dmytro an: „Ich möchte für heute Abend einen Tisch für drei Personen reservieren.“
 
-Leyla fragt: „Haben Sie auch etwas Vegetarisches?“ – „Ja, die Gemüsepfanne.“ – „Ist sie scharf?“ – „Nein, gar nicht.“
+Im Restaurant ist es warm und laut. Der Kellner bringt die Speisekarte. Dmytro will natürlich ein Wiener Schnitzel. „Haben Sie auch etwas Vegetarisches?“, fragt Lena. – „Ja, gebackene Champignons oder Eiernockerl.“
 
-Dann bestellen sie. Als Vorspeise nehmen beide eine Suppe. Als Hauptgericht nimmt Leyla die Gemüsepfanne, Amir den Fisch.`,
-      ru: `У Амира и Лейлы годовщина свадьбы. Амир забронировал столик на двоих. Официант приносит меню. «Что будете пить?» — «Два яблочных сока с минералкой, пожалуйста».
+Anna fragt: „Ist das Gulasch scharf?“ – „Ein bisschen“, sagt der Kellner. „Möchten Sie schon bestellen?“`,
+      ru: `В пятницу Дмитро хочет сходить поесть с Леной и Анной. Лена знает поблизости старый венский бисль — простой ресторанчик. Днём Дмитро звонит: «Я хотел бы забронировать столик на троих на сегодняшний вечер».
 
-Лейла спрашивает: «У вас есть что-нибудь вегетарианское?» — «Да, овощная сковорода». — «Она острая?» — «Нет, совсем нет».
+В ресторане тепло и шумно. Официант приносит меню. Дмитро, конечно, хочет венский шницель. «У вас есть что-нибудь вегетарианское?» — спрашивает Лена. — «Да, шампиньоны во фритюре или яичные клёцки».
 
-Потом они заказывают. На закуску оба берут суп. На основное Лейла берёт овощную сковороду, Амир — рыбу.`,
-      gloss: { suppe: 'суп', karims: 'Карима (чей?)', apfelschorle: 'яблочный сок с минеральной водой', wein: 'вино', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', hochzeitstag: 'годовщина свадьбы', personen: 'человек, персоны', apfelschorlen: 'яблочный сок с минеральной водой', gemüsepfanne: 'овощная сковорода (блюдо)', beide: 'оба' },
+Анна спрашивает: «Гуляш острый?» — «Немного», — говорит официант. «Вы уже готовы заказать?»`,
+      gloss: { beisl: 'бисль — простой венский ресторанчик', freitag: 'пятница', will: 'хочет', dmytro: 'Дмитро (имя)', lena: 'Лена (имя)', anna: 'Анна (имя)', essen: '(essen gehen) пойти поесть', gehen: 'идти', kennt: 'знает', altes: 'старый', wiener: 'венский', nähe: '(in der Nähe) поблизости', nachmittag: 'вторая половина дня', ruft: '(ruft an) звонит', an: '(anrufen) звонить', möchte: 'хотел бы', heute: 'сегодня', abend: 'вечер', drei: 'три', personen: 'человека', warm: 'тепло', laut: 'шумно', bringt: 'приносит', natürlich: 'конечно', schnitzel: 'шницель', etwas: 'что-нибудь', vegetarisches: 'вегетарианское', fragt: 'спрашивает', gebackene: 'жаренные во фритюре', champignons: 'шампиньоны', oder: 'или', eiernockerl: 'яичные клёцки (австр. блюдо)', gulasch: 'гуляш', bisschen: '(ein bisschen) немного', sagt: 'говорит', möchten: 'хотели бы', schon: 'уже' },
       questions: [
-        { q: 'Warum gehen sie ins Restaurant?', ru: 'Почему они идут в ресторан?', options: ['Sie haben ihren Hochzeitstag.', 'Es ist Karims Geburtstag.', 'Sie haben Hunger.'], answer: 'Sie haben ihren Hochzeitstag.' },
-        { q: 'Was trinken sie?', ru: 'Что они пьют?', options: ['Apfelschorle', 'Wein', 'Tee'], answer: 'Apfelschorle' },
-        { q: 'Was isst Amir als Hauptgericht?', ru: 'Что Амир ест на основное?', options: ['Den Fisch', 'Die Gemüsepfanne', 'Eine Suppe'], answer: 'Den Fisch' },
+        { q: 'Für wie viele Personen reserviert Dmytro?', ru: 'На сколько человек Дмитро бронирует?', options: ['Für drei', 'Für zwei', 'Für vier'], answer: 'Für drei' },
+        { q: 'Was möchte Dmytro essen?', ru: 'Что Дмитро хочет съесть?', options: ['Ein Wiener Schnitzel', 'Eiernockerl', 'Gulasch'], answer: 'Ein Wiener Schnitzel' },
+        { q: 'Was ist ein bisschen scharf?', ru: 'Что немного острое?', options: ['Das Gulasch', 'Das Schnitzel', 'Die Champignons'], answer: 'Das Gulasch' },
       ],
       translate: [
-        { de: 'Die Speisekarte, bitte.', ru: 'Меню, пожалуйста.', wrongRu: ['Счёт, пожалуйста.', 'Воду, пожалуйста.'] },
-        { de: 'Ist das Essen scharf?', ru: 'Блюдо острое?', wrongRu: ['Блюдо горячее?', 'Блюдо вкусное?'] },
-        { de: 'Ich möchte einen Tisch reservieren.', ru: 'Я хочу забронировать столик.', wrongRu: ['Я хочу заказать еду.', 'Я хочу оплатить столик.'] },
+        { de: 'Ich möchte einen Tisch reservieren.', ru: 'Я хотел бы забронировать столик.', wrongRu: ['Я хотел бы отменить бронь.', 'Я хотел бы заплатить.'] },
+        { de: 'Haben Sie auch etwas Vegetarisches?', ru: 'У вас есть что-нибудь вегетарианское?', wrongRu: ['У вас есть что-нибудь острое?', 'У вас есть мясо?'] },
+        { de: 'Möchten Sie schon bestellen?', ru: 'Вы уже готовы заказать?', wrongRu: ['Вы уже заплатили?', 'Вы хотите посмотреть меню?'] },
       ],
     },
     {
       lesson: 1, title: 'Zahlen, bitte!',
-      de: `Das Essen ist sehr lecker. Als Nachspeise teilen sie ein Eis. Dann ruft Amir den Kellner: „Die Rechnung, bitte!“
+      de: `Als Vorspeise nehmen alle eine Frittatensuppe. Dann kommt das Hauptgericht: Dmytro isst sein Schnitzel mit Erdäpfelsalat. Als Getränk bestellt er ein Almdudler, die Mädchen nehmen einen Spritzer.
 
-„Zusammen oder getrennt?“, fragt der Kellner. „Zusammen“, sagt Amir. „Das macht achtundfünfzig Euro.“
+Zum Schluss teilen sie eine Nachspeise: einen großen Kaiserschmarrn. „Ich kann nicht mehr!“, lacht Anna.
 
-Amir gibt ihm sechzig Euro und sagt: „Stimmt so!“ Auf dem Heimweg fragt Leyla: „Wie viel Trinkgeld gibt man in Deutschland?“ – „Etwa zehn Prozent. Beim Bäcker gibt man meistens keins.“`,
-      ru: `Еда очень вкусная. На десерт они делят одно мороженое. Потом Амир зовёт официанта: «Счёт, пожалуйста!»
+Dann ruft Lena: „Zahlen, bitte!“ Der Kellner bringt die Rechnung. „Zusammen oder getrennt?“ – „Getrennt, bitte.“ Dmytro zahlt achtundzwanzig Euro. Er gibt dem Kellner dreißig und sagt: „Stimmt so!“ In Österreich gibt man etwa zehn Prozent Trinkgeld.`,
+      ru: `На закуску все берут суп с блинной лапшой. Потом приходит основное блюдо: Дмитро ест свой шницель с картофельным салатом. Из напитков он заказывает альмдудлер, девушки берут шпритцер.
 
-«Вместе или раздельно?» — спрашивает официант. «Вместе», — говорит Амир. «С вас пятьдесят восемь евро».
+Под конец они делят десерт: большой кайзершмаррн. «Я больше не могу!» — смеётся Анна.
 
-Амир даёт ему шестьдесят евро и говорит: «Сдачи не надо!» По дороге домой Лейла спрашивает: «Сколько чаевых дают в Германии?» — «Примерно десять процентов. В булочной обычно не дают».`,
-      gloss: { deutschland: 'Германия', meistens: 'чаще всего', kuchen: 'торт, пирог', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', teilen: 'делят', eis: 'мороженое', zusammen: 'вместе', achtundfünfzig: 'пятьдесят восемь', heimweg: 'дорога домой', etwa: 'примерно', prozent: 'процентов', bäcker: 'пекарь; (beim Bäcker) в булочной', keins: 'никаких, ни одного', man: '(gibt man) дают' },
+Потом Лена зовёт: «Счёт, пожалуйста!» Официант приносит счёт. «Вместе или раздельно?» — «Раздельно, пожалуйста». Дмитро платит двадцать восемь евро. Он даёт официанту тридцать и говорит: «Сдачи не надо!» В Австрии оставляют около десяти процентов чаевых.`,
+      gloss: { salat: "салат", suppe: "суп", hier: "вот, здесь", sind: "есть (вот)", zwanzig: "двадцать", stimmt: "(stimmt so) сдачи не надо", zahlen: 'платить (Zahlen, bitte! — счёт, пожалуйста!)', nehmen: 'берут', alle: 'все', frittatensuppe: 'суп с блинной лапшой (австр.)', dann: 'потом', kommt: 'приходит', dmytro: 'Дмитро (имя)', isst: 'ест', sein: 'свой', schnitzel: 'шницель', erdäpfelsalat: 'картофельный салат (австр.)', bestellt: 'заказывает', almdudler: 'альмдудлер (австрийский травяной лимонад)', mädchen: 'девушки', spritzer: 'шпритцер (вино с газированной водой)', schluss: '(zum Schluss) под конец', teilen: 'делят', großen: 'большой', kaiserschmarrn: 'кайзершмаррн (рваный сладкий омлет)', kann: 'могу', mehr: '(nicht mehr) больше не', lacht: 'смеётся', anna: 'Анна (имя)', ruft: 'зовёт', lena: 'Лена (имя)', bringt: 'приносит', zusammen: 'вместе', oder: 'или', zahlt: 'платит', achtundzwanzig: 'двадцать восемь', gibt: 'даёт', dem: 'тому, этому', dreißig: 'тридцать', sagt: 'говорит', österreich: 'Австрия', man: '(безличное) оставляют', etwa: 'примерно', zehn: 'десять', prozent: 'процентов' },
       questions: [
-        { q: 'Was essen sie als Nachspeise?', ru: 'Что они едят на десерт?', options: ['Ein Eis', 'Kuchen', 'Obst'], answer: 'Ein Eis' },
-        { q: 'Wie viel kostet das Essen?', ru: 'Сколько стоит ужин?', options: ['Achtundfünfzig Euro', 'Sechzig Euro', 'Achtzehn Euro'], answer: 'Achtundfünfzig Euro' },
-        { q: 'Wie viel Trinkgeld gibt man im Restaurant?', ru: 'Сколько чаевых дают в ресторане?', options: ['Etwa zehn Prozent', 'Gar nichts', 'Fünfzig Prozent'], answer: 'Etwa zehn Prozent' },
+        { q: 'Was nehmen alle als Vorspeise?', ru: 'Что все берут на закуску?', options: ['Eine Frittatensuppe', 'Einen Salat', 'Kaiserschmarrn'], answer: 'Eine Frittatensuppe' },
+        { q: 'Was trinkt Dmytro?', ru: 'Что пьёт Дмитро?', options: ['Ein Almdudler', 'Einen Spritzer', 'Einen Kaffee'], answer: 'Ein Almdudler' },
+        { q: 'Wie viel gibt Dmytro dem Kellner?', ru: 'Сколько Дмитро даёт официанту?', options: ['Dreißig Euro', 'Achtundzwanzig Euro', 'Zehn Euro'], answer: 'Dreißig Euro' },
       ],
       translate: [
-        { de: 'Die Rechnung, bitte!', ru: 'Счёт, пожалуйста!', wrongRu: ['Меню, пожалуйста!', 'Десерт, пожалуйста!'] },
-        { de: 'Wir zahlen getrennt.', ru: 'Мы платим раздельно.', wrongRu: ['Мы платим вместе.', 'Мы платим картой.'] },
-        { de: 'Das stimmt so, danke!', ru: 'Сдачи не надо, спасибо!', wrongRu: ['Дайте сдачу, пожалуйста!', 'Это неправильно, спасибо!'] },
+        { de: 'Als Vorspeise nehme ich eine Suppe.', ru: 'На закуску я возьму суп.', wrongRu: ['На десерт я возьму суп.', 'На основное я возьму суп.'] },
+        { de: 'Wir zahlen getrennt.', ru: 'Мы платим раздельно.', wrongRu: ['Мы платим вместе.', 'Мы уже заплатили.'] },
+        { de: 'Hier sind dreißig, stimmt so!', ru: 'Вот тридцать, сдачи не надо!', wrongRu: ['Вот тридцать, дайте сдачу!', 'Вот двадцать, этого хватит!'] },
       ],
     },
   ],

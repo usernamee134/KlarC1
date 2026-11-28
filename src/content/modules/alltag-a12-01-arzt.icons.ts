@@ -1,2 +1,2 @@
-import { Stethoscope, Clock, Armchair, Frown, CreditCard, FileText, FileHeart, Thermometer, Wind, Zap, Brain, ScanSearch, HeartPulse } from 'lucide-react';
-export const icons = { Stethoscope, Clock, Armchair, Frown, CreditCard, FileText, FileHeart, Thermometer, Wind, Zap, Brain, ScanSearch, HeartPulse };
+import { Armchair, Brain, Clock, CreditCard, FileHeart, FileText, Frown, HeartPulse, ScanSearch, Stethoscope, Thermometer, Wind, Zap } from 'lucide-react';
+export const icons = { Armchair, Brain, Clock, CreditCard, FileHeart, FileText, Frown, HeartPulse, ScanSearch, Stethoscope, Thermometer, Wind, Zap };

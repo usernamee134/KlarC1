@@ -1,2 +1,2 @@
-import { Mail, Stamp, Mailbox, Package, ArrowUpRight, ArrowDownLeft, Hand, Bell, Grid3x3, Barcode, FileCheck, Truck, Scale } from 'lucide-react';
-export const icons = { Mail, Stamp, Mailbox, Package, ArrowUpRight, ArrowDownLeft, Hand, Bell, Grid3x3, Barcode, FileCheck, Truck, Scale };
+import { ArrowDownLeft, ArrowUpRight, Barcode, Bell, Building, FileCheck, Grid3x3, Hand, Mail, Mailbox, Package, Scale, Stamp, Truck } from 'lucide-react';
+export const icons = { ArrowDownLeft, ArrowUpRight, Barcode, Bell, Building, FileCheck, Grid3x3, Hand, Mail, Mailbox, Package, Scale, Stamp, Truck };

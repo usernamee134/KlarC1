@@ -1,2 +1,2 @@
-import { Phone, FireExtinguisher, Ambulance, Flame, CarFront, Bandage, LifeBuoy, Siren, Hand, UserX, Megaphone, ShieldAlert, TriangleAlert, Hospital, Leaf } from 'lucide-react';
-export const icons = { Phone, FireExtinguisher, Ambulance, Flame, CarFront, Bandage, LifeBuoy, Siren, Hand, UserX, Megaphone, ShieldAlert, TriangleAlert, Hospital, Leaf };
+import { Ambulance, Bandage, CarFront, FireExtinguisher, Flame, Hand, Hospital, Leaf, LifeBuoy, Megaphone, Phone, ShieldAlert, Siren, TriangleAlert, UserX } from 'lucide-react';
+export const icons = { Ambulance, Bandage, CarFront, FireExtinguisher, Flame, Hand, Hospital, Leaf, LifeBuoy, Megaphone, Phone, ShieldAlert, Siren, TriangleAlert, UserX };

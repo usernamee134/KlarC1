@@ -26,51 +26,51 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Ein neuer Tarif',
-      de: `Leyla braucht eine neue SIM-Karte. Im Handyladen fragt der Verkäufer: „Möchten Sie einen Vertrag oder eine Prepaidkarte?“
+      lesson: 0, title: 'Eine österreichische Nummer',
+      de: `Dmytro hat noch seine ukrainische SIM-Karte. Aber Anrufe nach Österreich sind teuer. Er braucht eine österreichische Nummer für sein Handy.
 
-„Was ist besser?“ – „Der Vertrag läuft vierundzwanzig Monate. Er kostet zwanzig Euro im Monat, mit zwanzig Gigabyte Datenvolumen. Mit einer Prepaidkarte zahlen Sie nur, was Sie brauchen.“
+Im Handyshop fragt er: „Was ist billiger, ein Vertrag oder eine Prepaidkarte?“ Der Verkäufer erklärt: „Der Vertrag läuft zwei Jahre. Mit einer Prepaidkarte haben Sie keinen Vertrag. Sie laden das Guthaben einfach im Supermarkt auf.“
 
-Leyla nimmt eine Prepaidkarte. Sie lädt das Guthaben im Supermarkt auf. Zu Hause benutzt sie das WLAN.`,
-      ru: `Лейле нужна новая SIM-карта. В салоне связи продавец спрашивает: «Вы хотите договор или предоплаченную карту?»
+Dmytro nimmt eine Prepaidkarte mit einem günstigen Tarif: zwanzig Gigabyte Datenvolumen für zehn Euro im Monat. Für die SIM-Karte braucht er einen Ausweis. Zu Hause hat er WLAN, also reicht das Datenvolumen sicher.`,
+      ru: `У Дмитро ещё украинская SIM-карта. Но звонки по Австрии дорогие. Ему нужен австрийский номер для телефона.
 
-«А что лучше?» — «Договор действует двадцать четыре месяца. Он стоит двадцать евро в месяц, с двадцатью гигабайтами трафика. С предоплаченной картой вы платите только за то, что вам нужно».
+В салоне связи он спрашивает: «Что дешевле — контракт или предоплаченная карта?» Продавец объясняет: «Контракт действует два года. С предоплаченной картой у вас нет договора. Баланс вы просто пополняете в супермаркете».
 
-Лейла берёт предоплаченную карту. Баланс она пополняет в супермаркете. Дома она пользуется Wi-Fi.`,
-      gloss: { besser: 'лучше', günstigsten: '(am günstigsten) самый выгодный', leyla: 'Лейла (имя)', handyladen: 'салон связи', verkäufer: 'продавец', vierundzwanzig: 'двадцать четыре', gigabyte: 'гигабайт', zahlen: 'платите', nimmt: 'берёт', benutzt: 'пользуется' },
+Дмитро берёт предоплаченную карту с выгодным тарифом: двадцать гигабайт трафика за десять евро в месяц. Для SIM-карты ему нужен документ. Дома у него есть Wi-Fi, так что трафика точно хватит.`,
+      gloss: { ukrainischen: "украинской", karte: "карта", österreichische: 'австрийский', nummer: 'номер', dmytro: 'Дмитро (имя)', noch: 'ещё', seine: 'свою', ukrainische: 'украинскую', aber: 'но', anrufe: 'звонки', österreich: 'Австрия', teuer: 'дорогой', braucht: 'нужен', handyshop: 'салон связи', fragt: 'спрашивает', billiger: 'дешевле', verkäufer: 'продавец', erklärt: 'объясняет', läuft: 'действует', zwei: 'два', jahre: 'года', keinen: 'никакого', laden: '(laden auf) пополняете', einfach: 'просто', supermarkt: 'супермаркет', auf: '(aufladen) пополнять', nimmt: 'берёт', günstigen: 'выгодный', zwanzig: 'двадцать', gigabyte: 'гигабайт', zehn: 'десять', monat: 'месяц', ausweis: 'удостоверение личности, документ', hause: '(zu Hause) дома', also: 'так что', reicht: 'хватит', sicher: 'точно' },
       questions: [
-        { q: 'Wie lange läuft der Vertrag?', ru: 'Сколько действует договор?', options: ['Vierundzwanzig Monate', 'Ein Jahr', 'Einen Monat'], answer: 'Vierundzwanzig Monate' },
-        { q: 'Was nimmt Leyla?', ru: 'Что берёт Лейла?', options: ['Eine Prepaidkarte', 'Einen Vertrag', 'Ein neues Handy'], answer: 'Eine Prepaidkarte' },
-        { q: 'Wo lädt sie das Guthaben auf?', ru: 'Где она пополняет баланс?', options: ['Im Supermarkt', 'In der Bank', 'Zu Hause'], answer: 'Im Supermarkt' },
+        { q: 'Warum braucht Dmytro eine österreichische Nummer?', ru: 'Зачем Дмитро австрийский номер?', options: ['Anrufe mit der ukrainischen Karte sind teuer.', 'Sein Handy ist kaputt.', 'Er hat kein WLAN.'], answer: 'Anrufe mit der ukrainischen Karte sind teuer.' },
+        { q: 'Wie lange läuft ein Vertrag?', ru: 'Сколько действует контракт?', options: ['Zwei Jahre', 'Einen Monat', 'Zehn Jahre'], answer: 'Zwei Jahre' },
+        { q: 'Was braucht Dmytro für die SIM-Karte?', ru: 'Что Дмитро нужно для SIM-карты?', options: ['Einen Ausweis', 'Einen Vertrag', 'Ein neues Handy'], answer: 'Einen Ausweis' },
       ],
       translate: [
-        { de: 'Ich brauche eine neue SIM-Karte.', ru: 'Мне нужна новая SIM-карта.', wrongRu: ['Мне нужен новый телефон.', 'Мне нужен новый договор.'] },
-        { de: 'Gibt es hier WLAN?', ru: 'Здесь есть Wi-Fi?', wrongRu: ['Здесь есть связь?', 'Здесь есть розетка?'] },
-        { de: 'Welcher Tarif ist am günstigsten?', ru: 'Какой тариф самый выгодный?', wrongRu: ['Какой тариф самый дорогой?', 'Какой у вас тариф?'] },
+        { de: 'Was ist billiger, ein Vertrag oder eine Prepaidkarte?', ru: 'Что дешевле — контракт или предоплаченная карта?', wrongRu: ['Что лучше — контракт или предоплаченная карта?', 'Сколько стоит контракт?'] },
+        { de: 'Sie laden das Guthaben im Supermarkt auf.', ru: 'Баланс вы пополняете в супермаркете.', wrongRu: ['Телефон вы заряжаете в супермаркете.', 'Карту вы покупаете в супермаркете.'] },
+        { de: 'Zu Hause habe ich WLAN.', ru: 'Дома у меня есть Wi-Fi.', wrongRu: ['Дома у меня нет Wi-Fi.', 'На работе у меня есть Wi-Fi.'] },
       ],
     },
     {
-      lesson: 1, title: 'Der Akku ist leer',
-      de: `Amir ist in der Stadt. Er möchte Leyla eine Nachricht schicken, aber der Akku ist fast leer. Er fragt in einem Café: „Haben Sie ein Ladekabel für mich?“ Die Kellnerin hilft ihm.
+      lesson: 1, title: 'Kein Akku, kein Netz',
+      de: `Am Freitag will Dmytro Anna anrufen, aber sein Akku ist fast leer. Er hat sein Ladekabel zu Hause vergessen. Also schickt er schnell eine Nachricht: „Treffen um sieben vor der Oper?“
 
-Dann ruft er Leyla an. „Ich komme später, der Bus fällt aus.“
+Dann geht er in den Keller vom Studentenheim, dort ist eine Party. Aber im Keller hat er kein Netz. Anna kann ihm nicht antworten.
 
-Zu Hause sagt Amir: „Mein alter Vertrag ist zu teuer. Ich möchte ihn kündigen.“ Frau Schulz erklärt: „Sie müssen schriftlich kündigen, drei Monate vor dem Ende.“`,
-      ru: `Амир в городе. Он хочет отправить Лейле сообщение, но батарея почти села. Он спрашивает в кафе: «У вас есть для меня зарядный кабель?» Официантка ему помогает.
+Am nächsten Tag ist auch das Guthaben leer. Dmytro ist genervt. Seine alte ukrainische Nummer braucht er nicht mehr, also möchte er dort den Vertrag kündigen.`,
+      ru: `В пятницу Дмитро хочет позвонить Анне, но у него почти села батарея. Зарядку он забыл дома. Поэтому он быстро отправляет сообщение: «Встречаемся в семь у Оперы?»
 
-Потом он звонит Лейле. «Я приду позже, автобус отменили».
+Потом он идёт в подвал студенческого общежития, там вечеринка. Но в подвале у него нет связи. Анна не может ему ответить.
 
-Дома Амир говорит: «Мой старый договор слишком дорогой. Я хочу его расторгнуть». Госпожа Шульц объясняет: «Расторгать нужно письменно, за три месяца до окончания».`,
-      gloss: { telefon: 'телефон', stadt: 'город', amirs: 'Амира (чей?)', vorher: 'раньше', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', café: 'кафе', kellnerin: 'официантка', hilft: 'помогает', fällt: '(fällt aus) отменяется', alter: 'старый', schriftlich: 'письменно', ende: 'конец, окончание' },
+На следующий день заканчиваются и деньги на балансе. Дмитро раздражён. Свой старый украинский номер ему больше не нужен, поэтому он хочет расторгнуть там договор.`,
+      gloss: { wg: "WG — квартира, которую снимают вместе", kein: 'нет, никакой', freitag: 'пятница', will: 'хочет', dmytro: 'Дмитро (имя)', anna: 'Анна (имя)', aber: 'но', sein: 'его', fast: 'почти', leer: 'пустой (батарея села)', hause: '(zu Hause) дома', vergessen: 'забыл', also: 'поэтому', schickt: 'отправляет', schnell: 'быстро', treffen: 'встреча; встречаемся', sieben: 'семь', vor: 'перед, у', oper: 'Опера (Венская государственная опера)', dann: 'потом', geht: 'идёт', keller: 'подвал', studentenheim: 'студенческое общежитие', dort: 'там', party: 'вечеринка', kann: 'может', ihm: 'ему', antworten: 'ответить', nächsten: 'следующий', tag: 'день', auch: 'тоже', genervt: 'раздражён', seine: 'свой', alte: 'старый', ukrainische: 'украинский', nummer: 'номер', braucht: 'нужен', mehr: '(nicht mehr) больше не', möchte: 'хотел бы' },
       questions: [
-        { q: 'Was ist das Problem mit Amirs Handy?', ru: 'В чём проблема с телефоном Амира?', options: ['Der Akku ist fast leer.', 'Er hat kein Netz.', 'Es ist kaputt.'], answer: 'Der Akku ist fast leer.' },
-        { q: 'Warum kommt Amir später?', ru: 'Почему Амир придёт позже?', options: ['Der Bus fällt aus.', 'Er arbeitet.', 'Er ist im Café.'], answer: 'Der Bus fällt aus.' },
-        { q: 'Wie muss man den Vertrag kündigen?', ru: 'Как нужно расторгать договор?', options: ['Schriftlich, drei Monate vorher', 'Am Telefon', 'Gar nicht'], answer: 'Schriftlich, drei Monate vorher' },
+        { q: 'Warum ruft Dmytro Anna nicht an?', ru: 'Почему Дмитро не звонит Анне?', options: ['Sein Akku ist fast leer.', 'Er hat keine Nummer.', 'Anna schläft.'], answer: 'Sein Akku ist fast leer.' },
+        { q: 'Wo ist die Party?', ru: 'Где вечеринка?', options: ['Im Keller vom Studentenheim', 'Vor der Oper', 'In der WG'], answer: 'Im Keller vom Studentenheim' },
+        { q: 'Was möchte Dmytro kündigen?', ru: 'Что Дмитро хочет расторгнуть?', options: ['Den Vertrag für die ukrainische Nummer', 'Die Prepaidkarte', 'Das WLAN'], answer: 'Den Vertrag für die ukrainische Nummer' },
       ],
       translate: [
-        { de: 'Mein Akku ist fast leer.', ru: 'У меня почти села батарея.', wrongRu: ['У меня полная батарея.', 'У меня почти закончились деньги.'] },
-        { de: 'Ich rufe dich später an.', ru: 'Я позвоню тебе позже.', wrongRu: ['Я напишу тебе позже.', 'Позвони мне позже.'] },
-        { de: 'Ich möchte den Vertrag kündigen.', ru: 'Я хочу расторгнуть договор.', wrongRu: ['Я хочу заключить договор.', 'Я хочу продлить договор.'] },
+        { de: 'Mein Akku ist fast leer.', ru: 'У меня почти села батарея.', wrongRu: ['У меня полностью заряжена батарея.', 'У меня сломался телефон.'] },
+        { de: 'Im Keller habe ich kein Netz.', ru: 'В подвале у меня нет связи.', wrongRu: ['В подвале у меня нет Wi-Fi.', 'В подвале у меня хорошая связь.'] },
+        { de: 'Ich möchte den Vertrag kündigen.', ru: 'Я хочу расторгнуть договор.', wrongRu: ['Я хочу подписать договор.', 'Я хочу продлить договор.'] },
       ],
     },
   ],

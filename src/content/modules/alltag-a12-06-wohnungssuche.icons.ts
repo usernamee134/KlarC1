@@ -1,2 +1,2 @@
-import { Newspaper, Eye, UserCheck, Lock, Receipt, Snowflake, Flame, Ruler, Key, LogIn, LogOut, Truck, Sofa, Wrench, Heater, Zap } from 'lucide-react';
-export const icons = { Newspaper, Eye, UserCheck, Lock, Receipt, Snowflake, Flame, Ruler, Key, LogIn, LogOut, Truck, Sofa, Wrench, Heater, Zap };
+import { Building2, Calculator, Eye, HandCoins, Heater, Key, Lock, LogIn, LogOut, Newspaper, Receipt, Ruler, Sofa, Truck, UserCheck, Zap } from 'lucide-react';
+export const icons = { Building2, Calculator, Eye, HandCoins, Heater, Key, Lock, LogIn, LogOut, Newspaper, Receipt, Ruler, Sofa, Truck, UserCheck, Zap };

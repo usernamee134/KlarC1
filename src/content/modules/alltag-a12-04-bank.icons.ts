@@ -1,2 +1,2 @@
-import { Landmark, Wallet, FolderOpen, Banknote, ArrowDownToLine, CreditCard, KeyRound, ArrowRightLeft, Send, Hash, ScrollText, Coins, Repeat, Smartphone, PiggyBank } from 'lucide-react';
-export const icons = { Landmark, Wallet, FolderOpen, Banknote, ArrowDownToLine, CreditCard, KeyRound, ArrowRightLeft, Send, Hash, ScrollText, Coins, Repeat, Smartphone, PiggyBank };
+import { ArrowDownToLine, ArrowRightLeft, Banknote, Coins, CreditCard, FolderOpen, Hash, KeyRound, Landmark, PiggyBank, Repeat, ScrollText, Send, Smartphone, Wallet } from 'lucide-react';
+export const icons = { ArrowDownToLine, ArrowRightLeft, Banknote, Coins, CreditCard, FolderOpen, Hash, KeyRound, Landmark, PiggyBank, Repeat, ScrollText, Send, Smartphone, Wallet };

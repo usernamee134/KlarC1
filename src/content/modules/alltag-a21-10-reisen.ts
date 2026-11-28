@@ -37,7 +37,7 @@ Mit dem Deutschlandticket fahren sie sechs Stunden mit Regionalzügen. Das dauer
 Накануне вечером Амир собирает чемоданы. «Чемодан слишком тяжёлый!» — говорит он. Нур упаковала пять книг.
 
 С Deutschlandticket они шесть часов едут на региональных поездах. Это долго, но дёшево. Квартира всего в десяти минутах от пляжа. Море ещё холодное, но дети сразу прыгают в воду.`,
-      gloss: { berge: 'горы', deutschland: 'Германия', berlin: 'Берлин', haddad: 'Хаддад (фамилия)', leyla: 'Лейла (имя)', amir: 'Амир (имя)', nour: 'Нур (имя)', endlich: 'наконец', sommerferien: 'летние каникулы', ostsee: 'Балтийское море', personen: 'человек', vorher: 'накануне', bücher: 'книги', eingepackt: 'упаковала', regionalzügen: 'региональных поездах', springen: 'прыгают' },
+      gloss: { deutschlandticket: "Deutschlandticket (проездной по Германии)", berge: 'горы', deutschland: 'Германия', berlin: 'Берлин', haddad: 'Хаддад (фамилия)', leyla: 'Лейла (имя)', amir: 'Амир (имя)', nour: 'Нур (имя)', endlich: 'наконец', sommerferien: 'летние каникулы', ostsee: 'Балтийское море', personen: 'человек', vorher: 'накануне', bücher: 'книги', eingepackt: 'упаковала', regionalzügen: 'региональных поездах', springen: 'прыгают' },
       questions: [
         { q: 'Wohin fährt die Familie?', ru: 'Куда едет семья?', options: ['An die Ostsee', 'In die Berge', 'Nach Berlin'], answer: 'An die Ostsee' },
         { q: 'Warum bucht Leyla kein Hotel?', ru: 'Почему Лейла не бронирует отель?', options: ['Es ist zu teuer.', 'Es ist zu weit.', 'Es ist voll.'], answer: 'Es ist zu teuer.' },

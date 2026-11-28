@@ -1,2 +1,2 @@
-import { PartyPopper, Mail, MailOpen, Users, Gift, ShoppingBag, Award, Sparkles, Heart, TreePine, Egg, Sparkle, Moon, CalendarHeart } from 'lucide-react';
-export const icons = { PartyPopper, Mail, MailOpen, Users, Gift, ShoppingBag, Award, Sparkles, Heart, TreePine, Egg, Sparkle, Moon, CalendarHeart };
+import { Award, CalendarHeart, Egg, Gift, Heart, Mail, MailOpen, PartyPopper, ShoppingBag, Sparkle, Sparkles, TreePine, Users } from 'lucide-react';
+export const icons = { Award, CalendarHeart, Egg, Gift, Heart, Mail, MailOpen, PartyPopper, ShoppingBag, Sparkle, Sparkles, TreePine, Users };

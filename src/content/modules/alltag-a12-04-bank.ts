@@ -10,9 +10,9 @@ export const module: Module = {
     { id: 'all-a12-04-konto', icon: 'Wallet', de: 'Konto', pos: 'noun', article: 'das', plural: 'Konten', ru: 'счёт (в банке)', note: 'das Girokonto — текущий счёт.', example: { de: 'Ich möchte ein Konto eröffnen.', ru: 'Я хочу открыть счёт.', cloze: 'Konto' } },
     { id: 'all-a12-04-eroeffnen', icon: 'FolderOpen', de: 'eröffnen', pos: 'verb', ru: 'открывать (счёт, магазин)', forms: 'er eröffnet · hat eröffnet', example: { de: 'Für ein Konto eröffnen brauchen Sie Ihren Pass.', ru: 'Чтобы открыть счёт, вам нужен паспорт.', cloze: 'eröffnen' } },
     { id: 'all-a12-04-geld', icon: 'Banknote', de: 'Geld', pos: 'noun', article: 'das', ru: 'деньги', note: 'Без мн. ч.', example: { de: 'Ich habe kein Geld dabei.', ru: 'У меня нет с собой денег.', cloze: 'Geld' } },
-    { id: 'all-a12-04-geldautomat', icon: 'Landmark', imageQuery: 'atm cash machine', de: 'Geldautomat', pos: 'noun', article: 'der', plural: 'Geldautomaten', ru: 'банкомат', parts: ['Geld', 'automat'], note: 'Особое склонение: am Geldautomaten.', example: { de: 'Wo ist der nächste Geldautomat?', ru: 'Где ближайший банкомат?', cloze: 'Geldautomat' } },
+    { id: 'all-a12-04-bankomat', icon: 'Landmark', de: 'Bankomat', pos: 'noun', article: 'der', plural: 'Bankomaten', ru: 'банкомат (австр.)', note: 'В Германии — der Geldautomat.', example: { de: 'Wo ist der nächste Bankomat?', ru: 'Где ближайший банкомат?', cloze: 'Bankomat' } },
     { id: 'all-a12-04-abheben', icon: 'ArrowDownToLine', de: 'abheben', pos: 'verb', ru: 'снимать (деньги)', forms: 'er hebt ab · hat abgehoben', example: { de: 'Ich hebe hundert Euro ab.', ru: 'Я снимаю сто евро.', cloze: 'hebe' } },
-    { id: 'all-a12-04-bankkarte', icon: 'CreditCard', de: 'Bankkarte', pos: 'noun', article: 'die', plural: 'Bankkarten', ru: 'банковская карта', parts: ['Bank', 'karte'], note: 'Также: die Girocard, die EC-Karte.', example: { de: 'Die Bankkarte kommt per Post.', ru: 'Банковская карта придёт по почте.', cloze: 'Bankkarte' } },
+    { id: 'all-a12-04-bankomatkarte', icon: 'CreditCard', de: 'Bankomatkarte', pos: 'noun', article: 'die', plural: 'Bankomatkarten', ru: 'банковская (дебетовая) карта (австр.)', parts: ['Bankomat', 'karte'], note: 'В Германии — die Bankkarte / EC-Karte.', example: { de: 'Die Bankomatkarte kommt per Post.', ru: 'Банковская карта придёт по почте.', cloze: 'Bankomatkarte' } },
     { id: 'all-a12-04-pin', icon: 'KeyRound', de: 'PIN', pos: 'noun', article: 'die', plural: 'PINs', ru: 'ПИН-код', example: { de: 'Geben Sie bitte Ihre PIN ein.', ru: 'Введите, пожалуйста, ваш ПИН-код.', cloze: 'PIN' } },
 
     { id: 'all-a12-04-ueberweisung', icon: 'ArrowRightLeft', de: 'Überweisung', pos: 'noun', article: 'die', plural: 'Überweisungen', ru: 'банковский перевод', example: { de: 'Die Miete bezahle ich per Überweisung.', ru: 'Аренду я оплачиваю переводом.', cloze: 'Überweisung' } },
@@ -22,55 +22,55 @@ export const module: Module = {
     { id: 'all-a12-04-gebuehr', icon: 'Coins', de: 'Gebühr', pos: 'noun', article: 'die', plural: 'Gebühren', ru: 'плата, комиссия', example: { de: 'Das Konto kostet keine Gebühr.', ru: 'За счёт нет никакой платы.', cloze: 'Gebühr' } },
     { id: 'all-a12-04-lastschrift', icon: 'Repeat', de: 'Lastschrift', pos: 'noun', article: 'die', plural: 'Lastschriften', ru: 'автоматическое списание', parts: ['Last', 'schrift'], note: 'Так часто оплачивают страховку, связь, электричество.', example: { de: 'Den Strom bezahle ich per Lastschrift.', ru: 'Электричество у меня списывается автоматически.', cloze: 'Lastschrift' } },
     { id: 'all-a12-04-online-banking', icon: 'Smartphone', de: 'Online-Banking', pos: 'noun', article: 'das', ru: 'онлайн-банк', example: { de: 'Mit Online-Banking geht alles schneller.', ru: 'С онлайн-банком всё быстрее.', cloze: 'Online-Banking' } },
-    { id: 'all-a12-04-sparen', icon: 'PiggyBank', de: 'sparen', pos: 'verb', ru: 'копить, экономить', forms: 'er spart · hat gespart', example: { de: 'Wir sparen für ein Auto.', ru: 'Мы копим на машину.', cloze: 'sparen' } },
+    { id: 'all-a12-04-sparen', icon: 'PiggyBank', de: 'sparen', pos: 'verb', ru: 'копить, экономить', forms: 'er spart · hat gespart', example: { de: 'Ich spare für eine Reise nach Kiew.', ru: 'Я коплю на поездку в Киев.', cloze: 'spare' } },
   ],
   readings: [
     {
-      lesson: 0, title: 'Ein Konto eröffnen',
-      de: `Amir hat bald eine Arbeit. Er braucht ein Konto. Er geht mit seinem Pass und seiner Anmeldung zur Bank. „Guten Tag, ich möchte ein Konto eröffnen.“
+      lesson: 0, title: 'Ein Konto für Studenten',
+      de: `Dmytro braucht ein österreichisches Konto. Mit seiner ukrainischen Karte zahlt er bei jedem Bankomat eine Gebühr. Also geht er zur Bank in der Favoritenstraße.
 
-Die Bankberaterin erklärt: „Das Girokonto kostet keine Gebühr. Die Bankkarte und die PIN kommen in einer Woche per Post.“
+„Ich möchte ein Konto eröffnen“, sagt er. Die Beraterin erklärt: „Für Studenten haben wir ein Konto ohne Gebühren. Ich brauche Ihren Pass und den Meldezettel.“
 
-Eine Woche später hebt Amir zum ersten Mal Geld ab. Er geht zum Geldautomaten, steckt die Karte ein und gibt die PIN ein. Er hebt fünfzig Euro ab.`,
-      ru: `У Амира скоро будет работа. Ему нужен счёт. Он идёт в банк с паспортом и справкой о регистрации. «Добрый день, я хотел бы открыть счёт».
+Nach zwanzig Minuten ist alles fertig. „Die Bankomatkarte kommt in einer Woche per Post. Die PIN schicken wir extra.“ Bis dahin hebt Dmytro noch Geld mit der alten Karte ab.`,
+      ru: `Дмитро нужен австрийский счёт. С украинской картой он платит комиссию в каждом банкомате. Поэтому он идёт в банк на Фаворитенштрассе.
 
-Консультант банка объясняет: «За текущий счёт плата не взимается. Банковская карта и ПИН-код придут по почте через неделю».
+«Я хочу открыть счёт», — говорит он. Консультант объясняет: «Для студентов у нас есть счёт без комиссий. Мне нужны ваш паспорт и Meldezettel (справка о регистрации)».
 
-Через неделю Амир впервые снимает деньги. Он идёт к банкомату, вставляет карту и вводит ПИН-код. Он снимает пятьдесят евро.`,
-      gloss: { karte: 'карта', amir: 'Амир (имя)', arbeit: 'работа', pass: 'паспорт', anmeldung: 'регистрация (по месту жительства)', bankberaterin: 'консультант банка (женщина)', girokonto: 'текущий счёт', steckt: '(steckt … ein) вставляет', gibt: '(gibt … ein) вводит' },
+Через двадцать минут всё готово. «Банковская карта придёт через неделю по почте. ПИН-код мы пришлём отдельно». До тех пор Дмитро ещё снимает деньги старой картой.`,
+      gloss: { lena: "Лена (имя)", studenten: 'студенты', dmytro: 'Дмитро (имя)', braucht: 'нужен', österreichisches: 'австрийский', seiner: 'своей', ukrainischen: 'украинской', karte: 'карта', zahlt: 'платит', jedem: 'каждом', gebühr: 'комиссия, сбор', also: 'поэтому', geht: 'идёт', favoritenstraße: 'Фаворитенштрассе (улица в Вене)', möchte: 'хотел бы', sagt: 'говорит', beraterin: 'консультант (женщина)', erklärt: 'объясняет', ohne: 'без', gebühren: 'комиссии', pass: 'паспорт', meldezettel: 'Meldezettel — подтверждение регистрации по месту жительства (Австрия)', zwanzig: 'двадцать', minuten: 'минут', alles: 'всё', fertig: 'готово', woche: 'неделя', post: 'почта', schicken: 'пришлём', extra: 'отдельно', bis: '(bis dahin) до тех пор', dahin: '(bis dahin) до тех пор', hebt: '(hebt ab) снимает', noch: 'ещё', alten: 'старой', ab: '(abheben) снимать' },
       questions: [
-        { q: 'Was bringt Amir zur Bank mit?', ru: 'Что Амир берёт с собой в банк?', options: ['Pass und Anmeldung', 'Geld', 'Seine Frau'], answer: 'Pass und Anmeldung' },
-        { q: 'Was kostet das Girokonto?', ru: 'Сколько стоит текущий счёт?', options: ['Keine Gebühr', 'Zehn Euro', 'Fünfzig Euro'], answer: 'Keine Gebühr' },
-        { q: 'Wie viel Geld hebt Amir ab?', ru: 'Сколько денег снимает Амир?', options: ['Fünfzig Euro', 'Hundert Euro', 'Zehn Euro'], answer: 'Fünfzig Euro' },
+        { q: 'Warum braucht Dmytro ein österreichisches Konto?', ru: 'Зачем Дмитро австрийский счёт?', options: ['Er zahlt mit seiner Karte immer eine Gebühr.', 'Er hat kein Geld.', 'Lena möchte es.'], answer: 'Er zahlt mit seiner Karte immer eine Gebühr.' },
+        { q: 'Was braucht die Beraterin?', ru: 'Что нужно консультанту?', options: ['Den Pass und den Meldezettel', 'Nur die PIN', 'Eine Bankomatkarte'], answer: 'Den Pass und den Meldezettel' },
+        { q: 'Wann kommt die Bankomatkarte?', ru: 'Когда придёт банковская карта?', options: ['In einer Woche', 'Sofort', 'In einem Monat'], answer: 'In einer Woche' },
       ],
       translate: [
-        { de: 'Ich möchte ein Konto eröffnen.', ru: 'Я хотел бы открыть счёт.', wrongRu: ['Я хотел бы закрыть счёт.', 'Я хотел бы снять деньги.'] },
-        { de: 'Geben Sie bitte Ihre PIN ein.', ru: 'Введите, пожалуйста, ваш ПИН-код.', wrongRu: ['Вставьте, пожалуйста, карту.', 'Назовите, пожалуйста, своё имя.'] },
-        { de: 'Wo ist der nächste Geldautomat?', ru: 'Где ближайший банкомат?', wrongRu: ['Где ближайший банк?', 'Где ближайшая аптека?'] },
+        { de: 'Ich möchte ein Konto eröffnen.', ru: 'Я хочу открыть счёт.', wrongRu: ['Я хочу закрыть счёт.', 'Я хочу снять деньги.'] },
+        { de: 'Die Bankomatkarte kommt per Post.', ru: 'Банковская карта придёт по почте.', wrongRu: ['ПИН-код придёт по почте.', 'Банковскую карту выдают сразу.'] },
+        { de: 'Er hebt Geld ab.', ru: 'Он снимает деньги.', wrongRu: ['Он кладёт деньги на счёт.', 'Он копит деньги.'] },
       ],
     },
     {
       lesson: 1, title: 'Die Miete überweisen',
-      de: `Jeden Monat muss Amir die Miete überweisen. Er macht das mit Online-Banking. Er braucht die IBAN vom Vermieter und schreibt „Miete Mai“ dazu.
+      de: `Jeden Monat überweist Dmytro die Miete an die Vermieterin. Er macht die Überweisung mit dem Online-Banking am Handy. Er braucht nur ihre IBAN und den Betrag.
 
-Den Strom und das Handy bezahlt er per Lastschrift. Das Geld geht dann automatisch vom Konto.
+Den Strom bezahlt die WG per Lastschrift. Das Geld geht automatisch vom Konto weg. Am Ende des Monats schaut Dmytro auf den Kontoauszug. „Schon wieder eine Gebühr!“ Er hat aus Versehen mit der alten Karte bezahlt.
 
-Am Ende vom Monat schaut Leyla auf den Kontoauszug. „Wir haben noch dreihundert Euro“, sagt sie. „Das sparen wir. Wir möchten im Sommer nach Berlin fahren.“`,
-      ru: `Каждый месяц Амир должен переводить аренду. Он делает это через онлайн-банк. Ему нужен IBAN арендодателя, и он пишет в назначении «Аренда май».
+Jetzt möchte Dmytro jeden Monat fünfzig Euro sparen. Im Sommer will er nach Kiew fahren.`,
+      ru: `Каждый месяц Дмитро переводит аренду хозяйке квартиры. Он делает перевод через онлайн-банкинг в телефоне. Ему нужны только её IBAN и сумма.
 
-Электричество и телефон он оплачивает автосписанием. Деньги тогда уходят со счёта автоматически.
+За электричество квартира платит автоматическим списанием. Деньги уходят со счёта сами. В конце месяца Дмитро смотрит выписку по счёту. «Опять комиссия!» Он по ошибке заплатил старой картой.
 
-В конце месяца Лейла смотрит выписку. «У нас осталось ещё триста евро, — говорит она. — Их мы отложим. Летом мы хотим съездить в Берлин».`,
-      gloss: { mai: 'май', berlin: 'Берлин', bar: 'наличными', auto: 'машина', amir: 'Амир (имя)', leyla: 'Лейла (имя)', vermieter: 'арендодатель', dazu: 'к этому, дополнительно', strom: 'электричество', handy: 'мобильный телефон', automatisch: 'автоматически', dreihundert: 'триста', sommer: 'лето' },
+Теперь Дмитро хочет каждый месяц откладывать пятьдесят евро. Летом он хочет поехать в Киев.`,
+      gloss: { monats: "месяца", bar: "наличными", miete: 'аренда', jeden: 'каждый', monat: 'месяц', dmytro: 'Дмитро (имя)', vermieterin: 'хозяйка квартиры, арендодательница', macht: 'делает', handy: 'мобильный телефон', braucht: 'нужен', nur: 'только', ihre: 'её', betrag: 'сумма', strom: 'электричество', bezahlt: 'платит', wg: 'WG — квартира, которую снимают вместе', geht: '(geht weg) уходит', automatisch: 'автоматически', konto: 'счёт', weg: 'прочь', ende: 'конец', schaut: 'смотрит', schon: 'уже', wieder: 'снова', aus: '(aus Versehen) по ошибке', versehen: '(aus Versehen) по ошибке', alten: 'старой', karte: 'карта', jetzt: 'теперь', möchte: 'хотел бы', fünfzig: 'пятьдесят', sommer: 'лето', will: 'хочет', kiew: 'Киев', fahren: 'ехать' },
       questions: [
-        { q: 'Wie überweist Amir die Miete?', ru: 'Как Амир переводит аренду?', options: ['Mit Online-Banking', 'Am Geldautomaten', 'Bar'], answer: 'Mit Online-Banking' },
-        { q: 'Wie bezahlt er den Strom?', ru: 'Как он оплачивает электричество?', options: ['Per Lastschrift', 'Bar', 'Per Post'], answer: 'Per Lastschrift' },
-        { q: 'Wofür sparen sie?', ru: 'На что они копят?', options: ['Für eine Reise nach Berlin', 'Für ein Auto', 'Für Möbel'], answer: 'Für eine Reise nach Berlin' },
+        { q: 'Wie überweist Dmytro die Miete?', ru: 'Как Дмитро переводит аренду?', options: ['Mit dem Online-Banking am Handy', 'Bar bei der Vermieterin', 'Am Bankomat'], answer: 'Mit dem Online-Banking am Handy' },
+        { q: 'Wie bezahlt die WG den Strom?', ru: 'Как квартира платит за электричество?', options: ['Per Lastschrift', 'Bar', 'Mit der alten Karte'], answer: 'Per Lastschrift' },
+        { q: 'Wofür spart Dmytro?', ru: 'На что копит Дмитро?', options: ['Für eine Reise nach Kiew', 'Für ein Handy', 'Für die Miete'], answer: 'Für eine Reise nach Kiew' },
       ],
       translate: [
-        { de: 'Ich überweise das Geld heute.', ru: 'Я переведу деньги сегодня.', wrongRu: ['Я сниму деньги сегодня.', 'Я переведу деньги завтра.'] },
-        { de: 'Wie ist Ihre IBAN?', ru: 'Какой у вас IBAN?', wrongRu: ['Какой у вас ПИН-код?', 'Какой у вас адрес?'] },
-        { de: 'Wir sparen für eine Reise.', ru: 'Мы копим на поездку.', wrongRu: ['Мы тратим деньги на поездку.', 'Мы копим на квартиру.'] },
+        { de: 'Er überweist die Miete.', ru: 'Он переводит аренду.', wrongRu: ['Он получает аренду.', 'Он платит аренду наличными.'] },
+        { de: 'Wie ist Ihre IBAN?', ru: 'Какой у вас IBAN?', wrongRu: ['Какой у вас ПИН-код?', 'Где ваш банк?'] },
+        { de: 'Er möchte jeden Monat Geld sparen.', ru: 'Он хочет каждый месяц откладывать деньги.', wrongRu: ['Он хочет каждый месяц тратить деньги.', 'Он хочет один раз отложить деньги.'] },
       ],
     },
   ],

@@ -1,2 +1,2 @@
-import { TrainFront, Rows3, Signpost, LogOut, LogIn, Timer, Megaphone, CircleOff, ArrowLeftRight, Link, CalendarClock, ArrowRight, Ticket, Armchair, Target } from 'lucide-react';
-export const icons = { TrainFront, Rows3, Signpost, LogOut, LogIn, Timer, Megaphone, CircleOff, ArrowLeftRight, Link, CalendarClock, ArrowRight, Ticket, Armchair, Target };
+import { Armchair, ArrowLeftRight, ArrowRight, CalendarClock, CircleOff, Link, LogIn, LogOut, Megaphone, Rows3, Signpost, Target, Ticket, Timer, TrainFront } from 'lucide-react';
+export const icons = { Armchair, ArrowLeftRight, ArrowRight, CalendarClock, CircleOff, Link, LogIn, LogOut, Megaphone, Rows3, Signpost, Target, Ticket, Timer, TrainFront };

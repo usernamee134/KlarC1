@@ -1,2 +1,2 @@
-import { Smartphone, FileSignature, CreditCard, Cpu, ListChecks, Database, Wifi, BatteryCharging, PhoneCall, MessageSquare, Send, BatteryLow, Cable, CircleOff, Signal, Wallet } from 'lucide-react';
-export const icons = { Smartphone, FileSignature, CreditCard, Cpu, ListChecks, Database, Wifi, BatteryCharging, PhoneCall, MessageSquare, Send, BatteryLow, Cable, CircleOff, Signal, Wallet };
+import { BatteryCharging, BatteryLow, Cable, CircleOff, Cpu, CreditCard, Database, FileSignature, ListChecks, MessageSquare, PhoneCall, Send, Signal, Smartphone, Wallet, Wifi } from 'lucide-react';
+export const icons = { BatteryCharging, BatteryLow, Cable, CircleOff, Cpu, CreditCard, Database, FileSignature, ListChecks, MessageSquare, PhoneCall, Send, Signal, Smartphone, Wallet, Wifi };
