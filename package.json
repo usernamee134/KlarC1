@@ -1,11 +1,10 @@
 {
-  "name": "lernazo",
+  "name": "klar-c1",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node --experimental-strip-types scripts/server.mjs --dev",
+    "dev": "next dev",
     "build": "next build",
-    "start": "node --experimental-strip-types scripts/server.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test src/lib/*.test.ts"
   },

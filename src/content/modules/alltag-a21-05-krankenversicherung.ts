@@ -37,7 +37,7 @@ export const module: Module = {
 «Сколько это стоит?» — спрашивает Амир. «Взнос зависит от зарплаты. Ты и начальник платите по половине. Деньги снимаются прямо с зарплаты».
 
 «А моя семья?» — «Жена и дети застрахованы вместе с тобой. Это ничего не стоит дополнительно». У врача Амир потом просто показывает карту медстрахования. За лекарства иногда бывает небольшая доплата.`,
-      gloss: { deutschland: 'Германия', menschen: 'люди', extra: 'отдельно', gar: 'вовсе (gar nicht — вообще нет)', versicherung: 'страховая компания', leyla: 'Лейла (имя)', amir: 'Амир (имя)', petra: 'Петра (имя)', arbeit: 'работа', wählen: 'выбрать', meisten: 'большинство', wenige: 'немногие', hängt: '(hängt … ab) зависит', ab: '(hängt … ab) зависит', chef: 'начальник', je: 'по, каждый', hälfte: 'половина', direkt: 'прямо', mitversichert: 'застрахованы вместе (с кем-то)', funktioniert: 'работает, функционирует' },
+      gloss: { arzt: 'врач', deutschland: 'Германия', menschen: 'люди', extra: 'отдельно', gar: 'вовсе (gar nicht — вообще нет)', versicherung: 'страховая компания', leyla: 'Лейла (имя)', amir: 'Амир (имя)', petra: 'Петра (имя)', arbeit: 'работа', wählen: 'выбрать', meisten: 'большинство', wenige: 'немногие', hängt: '(hängt … ab) зависит', ab: '(hängt … ab) зависит', chef: 'начальник', je: 'по, каждый', hälfte: 'половина', direkt: 'прямо', mitversichert: 'застрахованы вместе (с кем-то)', funktioniert: 'работает, функционирует' },
       questions: [
         { q: 'Wie sind die meisten Menschen in Deutschland versichert?', ru: 'Как застраховано большинство людей в Германии?', options: ['Gesetzlich', 'Privat', 'Gar nicht'], answer: 'Gesetzlich' },
         { q: 'Wer zahlt den Beitrag?', ru: 'Кто платит взнос?', options: ['Amir und der Chef je die Hälfte', 'Nur Amir', 'Nur der Chef'], answer: 'Amir und der Chef je die Hälfte' },
@@ -61,7 +61,7 @@ Amir geht zum Zahnarzt. Der Zahnarzt stempelt sein Bonusheft. „Kommen Sie zwei
 У Лейлы уже несколько недель болит спина. Семейный врач направляет её к специалисту. Но там записи часто ждут два месяца!
 
 Амир идёт к стоматологу. Стоматолог ставит печать в его бонусную книжку. «Приходите два раза в год, — говорит он. — Тогда касса потом заплатит больше, если вам понадобятся новые зубы».`,
-      gloss: { regelmäßige: 'регулярные', deutschland: 'Германия', syrien: 'Сирия', zweimal: 'два раза', leyla: 'Лейла (имя)', karim: 'Карим (имя)', amir: 'Амир (имя)', vorsorgeuntersuchungen: 'профилактические осмотры', masern: 'корь', impfpass: 'прививочный сертификат', fehlt: 'не хватает', rückenschmerzen: 'боль в спине', schickt: 'направляет, посылает', stempelt: 'ставит печать', zähne: 'зубы' },
+      gloss: { arzt: 'врач', regelmäßige: 'регулярные', deutschland: 'Германия', syrien: 'Сирия', zweimal: 'два раза', leyla: 'Лейла (имя)', karim: 'Карим (имя)', amir: 'Амир (имя)', vorsorgeuntersuchungen: 'профилактические осмотры', masern: 'корь', impfpass: 'прививочный сертификат', fehlt: 'не хватает', rückenschmerzen: 'боль в спине', schickt: 'направляет, посылает', stempelt: 'ставит печать', zähne: 'зубы' },
       questions: [
         { q: 'Wer bezahlt die Vorsorgeuntersuchungen?', ru: 'Кто оплачивает профилактические осмотры?', options: ['Die Krankenkasse', 'Die Eltern', 'Die Schule'], answer: 'Die Krankenkasse' },
         { q: 'Wie lange wartet man beim Facharzt oft auf einen Termin?', ru: 'Сколько часто ждут записи к специалисту?', options: ['Zwei Monate', 'Zwei Tage', 'Ein Jahr'], answer: 'Zwei Monate' },

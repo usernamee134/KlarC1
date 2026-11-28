@@ -28,7 +28,7 @@ export const module: Module = {
 Unten ist ein Button. Er ist rot. Lena sagt: „Rot ist für Fehler. Mach den Button bitte grün oder blau.“ Andrij ändert die Farbe. Jetzt ist der Button blau. „Super!“`,
       ru: `Андрей работает над сайтом. Фон белый, текст серый. Вверху слева логотип. Посередине картинка.
 Внизу кнопка. Она красная. Лена говорит: «Красный — для ошибок. Сделай, пожалуйста, кнопку зелёной или синей». Андрей меняет цвет. Теперь кнопка синяя. «Супер!»`,
-      gloss: { andrij: 'Андрей (имя)', button: 'кнопка', lena: 'Лена (имя)', super: 'супер, отличный',},
+      gloss: { andrij: 'Андрей (имя)', hintergrund: 'фон', button: 'кнопка', lena: 'Лена (имя)', super: 'супер, отличный',},
       questions: [
         { q: 'Welche Farbe hat der Hintergrund?', ru: 'Какого цвета фон?', options: ['Weiß', 'Grau', 'Rot'], answer: 'Weiß' },
         { q: 'Wo ist das Logo?', ru: 'Где логотип?', options: ['Oben links', 'Unten rechts', 'In der Mitte'], answer: 'Oben links' },

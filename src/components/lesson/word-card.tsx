@@ -2,6 +2,7 @@
 import { displayWord, wordIcons, type Word } from '@/content';
 import photoCredits from '../../../public/words/credits.json';
 import GlossText from './gloss-text';
+import { asset } from '@/lib/base-path';
 import { SpeakButton } from './speak';
 import { trCollocation, trExample, trNote, trWord } from '@/content/translate';
 import { useI18n } from '@/i18n/client';
@@ -19,7 +20,7 @@ export default function WordCard({ word, compact = false }: { word: Word; compac
   const photo = photos[word.id];
   return <div className={`word-card ${compact ? 'compact' : ''}`}>
     {photo
-      ? <div className={`word-picture word-photo tone-${tone}`}><img src={`/words/${word.id}.webp`} alt={meaning} width={640} height={480} loading="lazy" decoding="async" /></div>
+      ? <div className={`word-picture word-photo tone-${tone}`}><img src={asset(`/words/${word.id}.webp`)} alt={meaning} width={640} height={480} loading="lazy" decoding="async" /></div>
       : Icon && <div className={`word-picture tone-${tone}`} aria-hidden="true"><Icon size={compact ? 28 : 56} strokeWidth={1.6} /></div>}
     {photo && !compact && <p className="photo-credit">{c.photo} <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license}</p>}
     <div className="word-card-head">

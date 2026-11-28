@@ -61,7 +61,7 @@ Leyla fragt: „Ich muss morgen arbeiten. Brauche ich eine Krankmeldung?“ – 
 «Это простуда, — говорит врач. — Нур нужно много чая и покой. Я дам вам рецепт на сироп от кашля. Завтра она остаётся дома».
 
 Лейла спрашивает: «Мне завтра на работу. Нужен ли мне больничный?» — «Да, по уходу за больным ребёнком вы получите справку». В конце врач говорит: «Выздоравливай, Нур!»`,
-      gloss: { gebe: 'дам, даю', ärztin: 'врач (женщина)', nour: 'Нур (имя)', leyla: 'Лейла (имя)', fehlt: '(was fehlt Ihnen?) что с вами?', erkältung: 'простуда', hustensaft: 'сироп от кашля', bescheinigung: 'справка', kranke: 'больного' },
+      gloss: { hals: 'горло, шея', ruhe: 'покой, тишина', bauch: 'живот', bein: 'нога', grippe: 'грипп', gebe: 'дам, даю', ärztin: 'врач (женщина)', nour: 'Нур (имя)', leyla: 'Лейла (имя)', fehlt: '(was fehlt Ihnen?) что с вами?', erkältung: 'простуда', hustensaft: 'сироп от кашля', bescheinigung: 'справка', kranke: 'больного' },
       questions: [
         { q: 'Was tut Nour weh?', ru: 'Что болит у Нур?', options: ['Der Hals', 'Der Bauch', 'Das Bein'], answer: 'Der Hals' },
         { q: 'Was hat Nour?', ru: 'Что у Нур?', options: ['Eine Erkältung', 'Eine Grippe', 'Eine Allergie'], answer: 'Eine Erkältung' },

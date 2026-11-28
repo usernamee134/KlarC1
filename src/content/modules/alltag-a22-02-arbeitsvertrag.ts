@@ -61,7 +61,7 @@ Marco ist auch Mitglied in der Gewerkschaft. Mit ihrer Hilfe bekommt er sein Gel
 У коллеги, Марко, проблема: он уже несколько месяцев много работает посменно, а сверхурочные не оплачивают. Амир советует ему: «Иди в совет работников. Он помогает с такими проблемами».
 
 Марко ещё и член профсоюза. С его помощью он получает свои деньги. «Увольнение всегда должно быть письменным, — объясняет член совета. — А охрана труда обязательна. Никто не обязан выходить на стройку без каски»`,
-      gloss: { problemen: 'проблемах', marcos: 'Марко (чей?)', winter: 'зима', monaten: 'месяцев', geh: 'иди, ходи', amir: 'Амир (имя)', marco: 'Марко (имя)', hohes: 'высокую', sechs: 'шесть', morgens: 'утра', dritten: 'третьего', trotzdem: 'всё равно', weiter: 'дальше, продолжает', rät: 'советует', solchen: 'таким', mitglied: 'член (организации)', hilfe: 'помощь', helm: 'каска', baustelle: 'стройка' },
+      gloss: { arzt: 'врач', telefon: 'телефон', problemen: 'проблемах', marcos: 'Марко (чей?)', winter: 'зима', monaten: 'месяцев', geh: 'иди, ходи', amir: 'Амир (имя)', marco: 'Марко (имя)', hohes: 'высокую', sechs: 'шесть', morgens: 'утра', dritten: 'третьего', trotzdem: 'всё равно', weiter: 'дальше, продолжает', rät: 'советует', solchen: 'таким', mitglied: 'член (организации)', hilfe: 'помощь', helm: 'каска', baustelle: 'стройка' },
       questions: [
         { q: 'Ab wann braucht Amir eine Krankmeldung?', ru: 'С какого дня Амиру нужен больничный?', options: ['Ab dem dritten Tag', 'Ab dem ersten Tag', 'Nach einer Woche'], answer: 'Ab dem dritten Tag' },
         { q: 'Was ist Marcos Problem?', ru: 'В чём проблема Марко?', options: ['Die Überstunden werden nicht bezahlt.', 'Er ist krank.', 'Er hat keinen Vertrag.'], answer: 'Die Überstunden werden nicht bezahlt.' },

@@ -46,7 +46,7 @@ Er geht schnell in den Raum. Um halb zehn beginnt das Meeting. Alle sagen kurz: 
 In der Kantine isst Andrij Suppe und Brot. Sophie isst Salat und trinkt Wasser. Dann trinken sie noch einen Kaffee. Um eins gehen sie zurück ins Büro. Am Abend ist Andrij müde, aber zufrieden.`,
       ru: `В двенадцать часов — полдень. Андрей голоден. Софи спрашивает: «Пойдём в столовую?» Обеденный перерыв длится час.
 В столовой Андрей ест суп и хлеб. Софи ест салат и пьёт воду. Потом они ещё пьют кофе. В час они возвращаются в офис. Вечером Андрей устал, но доволен.`,
-      gloss: { salat: 'салат', andrij: 'Андрей (имя)', sophie: 'Софи (имя)', zufrieden: 'довольный, довольны', pizza: 'пицца',},
+      gloss: { salat: 'салат', suppe: 'суп', andrij: 'Андрей (имя)', sophie: 'Софи (имя)', zufrieden: 'довольный, довольны', pizza: 'пицца',},
       questions: [
         { q: 'Wie lange dauert die Mittagspause?', ru: 'Сколько длится обеденный перерыв?', options: ['Eine Stunde', 'Zehn Minuten', 'Drei Stunden'], answer: 'Eine Stunde' },
         { q: 'Was isst Andrij?', ru: 'Что ест Андрей?', options: ['Suppe und Brot', 'Salat', 'Pizza'], answer: 'Suppe und Brot' },

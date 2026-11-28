@@ -41,7 +41,7 @@ Tobias war zuerst unsicher, weil er die Begriffe nicht kannte. Nach einer Woche 
 Чтобы создать новый объект, нужен конструктор. Айлин дала конструктору два параметра: цвет и номер велосипеда. Потом она создала три велосипеда и для каждого вызвала метод «тормозить».
 
 Тобиас сначала был неуверен, потому что не знал этих терминов. Но через неделю он уже мог всё объяснить.`,
-      gloss: { fahrradverleih: 'прокат велосипедов', münster: 'Мюнстер', bauplan: 'чертёж, план постройки', konkretes: 'конкретный', bremsen: 'тормозить', rads: 'велосипеда (das Rad)', begriffe: 'понятия, термины', aylin: 'Айлин (имя)', tobias: 'Тобиас (имя)', software: 'программа, ПО', java: 'Java (язык программирования)', sollten: 'должны были', beiden: 'оба', plan: 'план', farbe: 'цвет', außerdem: 'кроме того', kannte: 'знал',},
+      gloss: { angefangen: 'начал(и)', fahrradverleih: 'прокат велосипедов', münster: 'Мюнстер', bauplan: 'чертёж, план постройки', konkretes: 'конкретный', bremsen: 'тормозить', rads: 'велосипеда (das Rad)', begriffe: 'понятия, термины', aylin: 'Айлин (имя)', tobias: 'Тобиас (имя)', software: 'программа, ПО', java: 'Java (язык программирования)', sollten: 'должны были', beiden: 'оба', plan: 'план', farbe: 'цвет', außerdem: 'кроме того', kannte: 'знал',},
       questions: [
         { q: 'Wo arbeiten Aylin und Tobias?', ru: 'Где работают Айлин и Тобиас?', options: ['Bei einem Fahrradverleih', 'In einer Bank', 'An einer Schule'], answer: 'Bei einem Fahrradverleih' },
         { q: 'Womit vergleicht man eine Klasse?', ru: 'С чем сравнивают класс?', options: ['Mit einem Bauplan', 'Mit einem Fahrrad', 'Mit einer Farbe'], answer: 'Mit einem Bauplan' },

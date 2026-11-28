@@ -61,7 +61,7 @@ In der Notdienst-Apotheke kauft Amir Tropfen für die Augen und ein Nasenspray. 
 Госпожа Шульц помогает: «Одна аптека всегда дежурит. Посмотрите на двери — там написан адрес».
 
 В дежурной аптеке Амир покупает капли для глаз и спрей для носа. Он спрашивает: «Есть побочные действия?» — «Возможно, вы будете немного сонным». Карим тоже с ним. Он упал, и ему дают пластырь.`,
-      gloss: { sonntag: 'воскресенье', starke: 'сильное', rot: 'красный', bisschen: 'немного (ein bisschen)', amir: 'Амир (имя)', schulz: 'Шульц (фамилия)', karim: 'Карим (имя)', nase: 'нос', läuft: 'бежит; (die Nase läuft) течёт из носа', geschäfte: 'магазины', zu: 'закрыты', tun: 'делать', 'notdienst-apotheke': 'дежурная аптека', nasenspray: 'спрей для носа', hingefallen: 'упал', dabei: 'рядом, с ним' },
+      gloss: { augen: 'глаза', bauchschmerzen: 'боль в животе', arzt: 'врач', sonntag: 'воскресенье', starke: 'сильное', rot: 'красный', bisschen: 'немного (ein bisschen)', amir: 'Амир (имя)', schulz: 'Шульц (фамилия)', karim: 'Карим (имя)', nase: 'нос', läuft: 'бежит; (die Nase läuft) течёт из носа', geschäfte: 'магазины', zu: 'закрыты', tun: 'делать', 'notdienst-apotheke': 'дежурная аптека', nasenspray: 'спрей для носа', hingefallen: 'упал', dabei: 'рядом, с ним' },
       questions: [
         { q: 'Was hat Amir am Sonntag?', ru: 'Что у Амира в воскресенье?', options: ['Eine Allergie', 'Fieber', 'Bauchschmerzen'], answer: 'Eine Allergie' },
         { q: 'Wo steht die Adresse der Notdienst-Apotheke?', ru: 'Где написан адрес дежурной аптеки?', options: ['An der Tür einer Apotheke', 'Im Supermarkt', 'Beim Arzt'], answer: 'An der Tür einer Apotheke' },

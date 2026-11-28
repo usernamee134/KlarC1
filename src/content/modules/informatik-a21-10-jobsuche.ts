@@ -50,7 +50,7 @@ Drei Tage später bekommt er eine Zusage! Die Probezeit dauert sechs Monate. And
       ru: `Через неделю приходит e-mail: фирма приглашает Андрея на собеседование. Разговор проходит по видео. Андрей нервничает.
 Тимлида зовут Лена. Она говорит: «Пожалуйста, коротко расскажите о себе». Андрей рассказывает о своих проектах в Харькове. Потом Лена спрашивает: «У вас есть разрешение на работу?» — «Да, у меня есть вид на жительство, и я могу работать». В конце она спрашивает о зарплате. Андрей заранее поискал информацию в интернете и называет реалистичную сумму.
 Через три дня он получает положительный ответ! Испытательный срок длится шесть месяцев. Андрей сразу звонит маме в Харьков.`,
-      gloss: { andrij: 'Андрей (имя)', charkiw: 'Харьков', recherchiert: 'искал информацию', realistische: 'реалистичная', andrijs: 'Андрея (чей?)', teamleiterin: 'руководительница команды', lena: 'Лена (имя)', projekten: 'проектах', vorher: 'раньше', nennt: 'называет', kundin: 'клиентка',},
+      gloss: { gespräch: 'разговор, собеседование', telefon: 'телефон', andrij: 'Андрей (имя)', charkiw: 'Харьков', recherchiert: 'искал информацию', realistische: 'реалистичная', andrijs: 'Андрея (чей?)', teamleiterin: 'руководительница команды', lena: 'Лена (имя)', projekten: 'проектах', vorher: 'раньше', nennt: 'называет', kundin: 'клиентка',},
       questions: [
         { q: 'Wie ist das Vorstellungsgespräch?', ru: 'Как проходит собеседование?', options: ['Per Video', 'In der Firma', 'Am Telefon'], answer: 'Per Video' },
         { q: 'Wer ist Lena?', ru: 'Кто такая Лена?', options: ['Die Teamleiterin', 'Andrijs Mutter', 'Eine Kundin'], answer: 'Die Teamleiterin' },

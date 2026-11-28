@@ -46,7 +46,7 @@ Zu Hause kocht er Borschtsch, wie seine Mutter. Dann ruft er seine Familie in Ch
 Am Sonntag kommt Sophie mit einer Freundin. Sie sehen zusammen einen Film auf Deutsch. Andrij versteht schon viel!`,
       ru: `В субботу Андрей встаёт поздно, в десять. Он спокойно завтракает. Потом занимается спортом в парке. Днём он встречается с другом из Харькова. Они вместе играют на гитаре. Это хобби Андрея.
 В воскресенье приходит Софи с подругой. Они вместе смотрят фильм на немецком. Андрей уже многое понимает!`,
-      gloss: { samstag: 'суббота', andrij: 'Андрей (имя)', nachmittag: 'вторая половина дня', charkiw: 'Харьков', gitarre: 'гитара', andrijs: 'Андрея (чей?)', sonntag: 'воскресенье', sophie: 'Софи (имя)', deutsch: 'немецкий язык',},
+      gloss: { ruhe: 'покой, тишина', samstag: 'суббота', andrij: 'Андрей (имя)', nachmittag: 'вторая половина дня', charkiw: 'Харьков', gitarre: 'гитара', andrijs: 'Андрея (чей?)', sonntag: 'воскресенье', sophie: 'Софи (имя)', deutsch: 'немецкий язык',},
       questions: [
         { q: 'Wann steht Andrij am Samstag auf?', ru: 'Когда Андрей встаёт в субботу?', options: ['Um zehn', 'Um sieben', 'Um zwölf'], answer: 'Um zehn' },
         { q: 'Was ist Andrijs Hobby?', ru: 'Какое у Андрея хобби?', options: ['Gitarre spielen', 'Kochen', 'Fußball'], answer: 'Gitarre spielen' },

@@ -1,6 +1,6 @@
 import type { WordIcon } from './icons.ts';
 
-export type Sphere = 'informatik' | 'cyber' | 'mathe' | 'pflege' | 'alltag' | 'gastro';
+export type Sphere = 'informatik' | 'cyber' | 'mathe' | 'alltag';
 export type ContentLevel = 'A1.1' | 'A1.2' | 'A2.1' | 'A2.2';
 export type Article = 'der' | 'die' | 'das';
 export type PartOfSpeech = 'noun' | 'verb' | 'adj' | 'adv' | 'phrase';
@@ -73,18 +73,13 @@ export type Module = {
   readings?: Reading[];
 };
 
+/** Spheres in display order. */
 export const spheres: { id: Sphere; label: string; de: string }[] = [
-  { id: 'informatik', label: 'IT', de: 'IT & Software' },
   { id: 'cyber', label: 'Кибербезопасность', de: 'Cybersecurity' },
   { id: 'mathe', label: 'Математика', de: 'Mathematik' },
-  { id: 'pflege', label: 'Медицина и уход', de: 'Pflege & Medizin' },
-  { id: 'alltag', label: 'Повседневная жизнь', de: 'Alltag & Behörden' },
-  { id: 'gastro', label: 'Гастрономия и отель', de: 'Gastronomie & Hotel' },
+  { id: 'informatik', label: 'IT', de: 'IT & Software' },
+  { id: 'alltag', label: 'Жизнь в Вене', de: 'Alltag in Wien' },
 ];
-/** Spheres everyone sees; the rest are shown to admins only (see isAdmin). */
-export const publicSpheres: Sphere[] = ['alltag', 'pflege', 'informatik'];
-/** Spheres admins see, in this order (personal use: pflege and gastro are kept in the code but hidden). */
-export const adminSpheres: Sphere[] = ['cyber', 'mathe', 'informatik', 'alltag'];
 export const contentLevels: ContentLevel[] = ['A1.1', 'A1.2', 'A2.1', 'A2.2'];
 /** Words per lesson; a lesson is split into blocks of BLOCK_SIZE. */
 export const LESSON_SIZE = 8;

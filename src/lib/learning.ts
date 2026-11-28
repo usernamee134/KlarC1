@@ -19,26 +19,27 @@ export type Progress = {
 };
 export type { WordProgress };
 
-export const initialProgress: Progress = { profile: null, sphere: 'alltag', words: {}, modules: {}, sessions: [], skills: [0, 0, 0, 0, 0, 0] };
+export const initialProgress: Progress = { profile: null, sphere: 'cyber', words: {}, modules: {}, sessions: [], skills: [0, 0, 0, 0, 0, 0] };
 export const skillNames = ['Lesen', 'Hören', 'Schreiben', 'Sprechen', 'Grammatik', 'Wortschatz'];
 
 /** Content exists up to A2.2 so far: A1 → A1.1, A2 → A2.1, B1 and above start with A2.2 until new modules arrive. */
 export const contentLevelFor = (level: Level | undefined): ContentLevel => !level || level === 'A1' ? 'A1.1' : level === 'A2' ? 'A2.1' : 'A2.2';
 
-/** Work-oriented exam goals offered in onboarding. Older profiles may still hold a study exam (e.g. ÖSD C1) — kept as is. */
-export const workExams = ['Ohne Prüfung', 'Goethe-Zertifikat A2', 'telc Deutsch A2', 'ÖSD Zertifikat A2', 'DTZ (A2/B1)', 'Goethe-Zertifikat B1', 'telc Deutsch B1', 'ÖSD Zertifikat B1', 'telc Deutsch B1·B2 Pflege'];
-export const defaultWorkExam = 'Ohne Prüfung';
+/** C1 certificates TU Wien accepts for German-taught programmes (check the programme page before applying). */
+export const studyExams = ['ÖSD C1', 'Goethe-Zertifikat C1', 'telc Deutsch C1 Hochschule', 'TestDaF TDN 4', 'DSH-2'];
+export const defaultStudyExam = 'ÖSD C1';
+export const VWU_EXAM = 'VWU Ergänzungsprüfung';
 
-// ---------- placement (unchanged short screening) ----------
+// ---------- placement (short screening) ----------
 export const placement = [
   { question: 'Hallo! Ich ___ Mila.', options: ['heiße', 'heißt', 'heißen'], correct: 0 },
-  { question: 'Wo wohnst du? — Ich wohne ___ Berlin.', options: ['aus', 'in', 'nach'], correct: 1 },
-  { question: 'Ich interessiere mich ___ eine Stelle in der Pflege.', options: ['an', 'für', 'mit'], correct: 1 },
-  { question: 'Ich lerne Deutsch, ___ ich in Deutschland arbeiten möchte.', options: ['weil', 'obwohl', 'trotzdem'], correct: 0 },
-  { question: 'Wenn ich mehr Zeit hätte, ___ ich einen Sprachkurs besuchen.', options: ['werde', 'würde', 'wurde'], correct: 1 },
-  { question: 'Die Unterlagen, ___ wir geschickt haben, sind vollständig.', options: ['denen', 'deren', 'die'], correct: 2 },
-  { question: 'Welche Formulierung passt in eine Bewerbung?', options: ['Ich will den Job halt.', 'Hiermit bewerbe ich mich um die Stelle als …', 'Ich finde den Job mega.'], correct: 1 },
-  { question: '„Ungeachtet der kurzfristigen Personalengpässe ist die Versorgung gesichert.“ bedeutet:', options: ['Wegen der Engpässe gibt es keine Versorgung.', 'Trotz fehlender Mitarbeiter ist die Versorgung sicher.', 'Es gibt genug Personal für alle Schichten.'], correct: 1 },
+  { question: 'Wo wohnst du? — Ich wohne ___ Wien.', options: ['aus', 'in', 'nach'], correct: 1 },
+  { question: 'Ich interessiere mich ___ ein Studium in Wien.', options: ['an', 'für', 'mit'], correct: 1 },
+  { question: 'Ich lerne Deutsch, ___ ich in Wien studieren möchte.', options: ['weil', 'obwohl', 'trotzdem'], correct: 0 },
+  { question: 'Wenn ich mehr Zeit hätte, ___ ich häufiger Vorlesungen besuchen.', options: ['werde', 'würde', 'wurde'], correct: 1 },
+  { question: 'Die Daten, ___ wir ausgewertet haben, bestätigen die Hypothese.', options: ['denen', 'deren', 'die'], correct: 2 },
+  { question: 'Welche Formulierung passt in einen wissenschaftlichen Text?', options: ['Das ist halt so.', 'Die Ergebnisse deuten darauf hin, dass …', 'Ich finde das mega.'], correct: 1 },
+  { question: '„Ungeachtet der methodischen Einschränkungen sind die Befunde konsistent.“ bedeutet:', options: ['Die Einschränkungen widerlegen die Befunde.', 'Trotz Einschränkungen stimmen die Ergebnisse überein.', 'Die Methode ist uneingeschränkt gültig.'], correct: 1 },
 ];
 export function placementLevel(answers: number[]): Level {
   const score = placement.reduce((n, q, i) => n + Number(q.correct === answers[i]), 0);
@@ -46,7 +47,7 @@ export function placementLevel(answers: number[]): Level {
 }
 
 export function updateProfile(progress: Progress, profile: Profile): Progress {
-  return { ...progress, profile: { ...profile, studyStage: normalizeStudyStage(profile.studyStage), exam: profile.vwuEnrolled ? 'VWU Ergänzungsprüfung' : profile.exam } };
+  return { ...progress, profile: { ...profile, studyStage: normalizeStudyStage(profile.studyStage), exam: profile.vwuEnrolled ? VWU_EXAM : profile.exam } };
 }
 export const setSphere = (progress: Progress, sphere: Sphere): Progress => ({ ...progress, sphere });
 
@@ -158,7 +159,7 @@ function number(value: unknown, fallback = 0) { return typeof value === 'number'
 export function restoreProgress(value: unknown): Progress {
   const source = record(value); const rawProfile = record(source.profile);
   const profile: Profile | null = typeof rawProfile.name === 'string' && levels.includes(rawProfile.level as Level) ? {
-    name: rawProfile.name, level: rawProfile.level as Level, track: text(rawProfile.track, defaultStudyTrack), exam: rawProfile.vwuEnrolled === true ? 'VWU Ergänzungsprüfung' : text(rawProfile.exam, 'ÖSD C1'), date: /^\d{4}-\d{2}-\d{2}$/.test(text(rawProfile.date)) ? text(rawProfile.date) : '', vwuEnrolled: rawProfile.vwuEnrolled === true, studyStage: normalizeStudyStage(rawProfile.studyStage),
+    name: rawProfile.name, level: rawProfile.level as Level, track: text(rawProfile.track, defaultStudyTrack), exam: rawProfile.vwuEnrolled === true ? VWU_EXAM : text(rawProfile.exam, defaultStudyExam), date: /^\d{4}-\d{2}-\d{2}$/.test(text(rawProfile.date)) ? text(rawProfile.date) : '', vwuEnrolled: rawProfile.vwuEnrolled === true, studyStage: normalizeStudyStage(rawProfile.studyStage),
   } : null;
   const sphere = spheres.some(s => s.id === source.sphere) ? source.sphere as Sphere : initialProgress.sphere;
   const words: Record<string, WordProgress> = {};

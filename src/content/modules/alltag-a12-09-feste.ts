@@ -37,7 +37,7 @@ Am Samstag kommen zwanzig Gäste. Alle bringen Geschenke mit. Die Feier ist laut
 Госпожа Шульц звонит. «Спасибо за приглашение! С удовольствием приду. Мне что-нибудь принести?» — «Может быть, пирог?»
 
 В субботу приходят двадцать гостей. Все приносят подарки. Праздник шумный и весёлый.`,
-      gloss: { samstag: 'суббота', karim: 'Карим (имя)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', wird: 'исполняется', liebe: 'дорогая', kuchen: 'пирог', lustig: 'весёлый', vielleicht: 'может быть' },
+      gloss: { bringen: 'приносить, приводить', blumen: 'цветы', samstag: 'суббота', karim: 'Карим (имя)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', wird: 'исполняется', liebe: 'дорогая', kuchen: 'пирог', lustig: 'весёлый', vielleicht: 'может быть' },
       questions: [
         { q: 'Wie alt wird Karim?', ru: 'Сколько исполняется Кариму?', options: ['Sechs', 'Fünf', 'Acht'], answer: 'Sechs' },
         { q: 'Was bringt Frau Schulz mit?', ru: 'Что приносит госпожа Шульц?', options: ['Einen Kuchen', 'Blumen', 'Ein Buch'], answer: 'Einen Kuchen' },

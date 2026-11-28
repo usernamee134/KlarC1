@@ -2,6 +2,7 @@
 import { useSyncExternalStore } from 'react';
 import { Turtle, Volume2 } from 'lucide-react';
 import { audioKey } from '@/lib/audio-key';
+import { asset } from '@/lib/base-path';
 import { dict } from '@/i18n/runtime';
 import { useI18n } from '@/i18n/client';
 
@@ -19,7 +20,7 @@ let manifestLoad: Promise<Set<string>> | null = null;
 const listeners = new Set<() => void>();
 
 function loadManifest(): Promise<Set<string>> {
-  manifestLoad ??= fetch('/audio/manifest.json')
+  manifestLoad ??= fetch(asset('/audio/manifest.json'))
     .then(r => (r.ok ? r.json() : { keys: [] }))
     .then((m: { keys?: string[] }) => new Set(m.keys ?? []))
     .catch(() => new Set<string>())
@@ -70,7 +71,7 @@ function speakWithBrowser(text: string, slow: boolean): Promise<void> {
 
 function playRecording(key: string, slow: boolean): Promise<boolean> {
   return new Promise(resolve => {
-    const audio = new Audio(`/audio/${key}.mp3`);
+    const audio = new Audio(asset(`/audio/${key}.mp3`));
     // The slow mode keeps the pitch (preservesPitch is on by default).
     audio.playbackRate = slow ? 0.7 : 1;
     current = audio;

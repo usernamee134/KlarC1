@@ -1,13 +1,16 @@
 import type { MetadataRoute } from 'next';
+import { BASE_PATH } from '@/lib/base-path';
+
+export const dynamic = 'force-static';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    id: '/',
-    name: 'Lernazo',
-    short_name: 'Lernazo',
-    description: 'Немецкий для работы и жизни: профессиональная лексика, реальные ситуации и AI-тьютор.',
-    start_url: '/',
-    scope: '/',
+    id: BASE_PATH + '/',
+    name: 'Klar C1',
+    short_name: 'Klar C1',
+    description: 'Немецкий для учёбы и жизни в Вене.',
+    start_url: BASE_PATH + '/',
+    scope: BASE_PATH + '/',
     display: 'standalone',
     lang: 'ru',
     dir: 'ltr',
@@ -15,9 +18,9 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#f7f8f3',
     categories: ['education'],
     icons: [
-      { src: '/icon/192', sizes: '192x192', type: 'image/png', purpose: 'any' },
-      { src: '/icon/512', sizes: '512x512', type: 'image/png', purpose: 'any' },
-      { src: '/icon-maskable', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      { src: BASE_PATH + '/icon/192', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: BASE_PATH + '/icon/512', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: BASE_PATH + '/icon-maskable', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
     ],
   };
 }

@@ -37,7 +37,7 @@ Dann bestellen sie. Als Vorspeise nehmen beide eine Suppe. Als Hauptgericht nimm
 Лейла спрашивает: «У вас есть что-нибудь вегетарианское?» — «Да, овощная сковорода». — «Она острая?» — «Нет, совсем нет».
 
 Потом они заказывают. На закуску оба берут суп. На основное Лейла берёт овощную сковороду, Амир — рыбу.`,
-      gloss: { karims: 'Карима (чей?)', apfelschorle: 'яблочный сок с минеральной водой', wein: 'вино', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', hochzeitstag: 'годовщина свадьбы', personen: 'человек, персоны', apfelschorlen: 'яблочный сок с минеральной водой', gemüsepfanne: 'овощная сковорода (блюдо)', beide: 'оба' },
+      gloss: { suppe: 'суп', karims: 'Карима (чей?)', apfelschorle: 'яблочный сок с минеральной водой', wein: 'вино', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', hochzeitstag: 'годовщина свадьбы', personen: 'человек, персоны', apfelschorlen: 'яблочный сок с минеральной водой', gemüsepfanne: 'овощная сковорода (блюдо)', beide: 'оба' },
       questions: [
         { q: 'Warum gehen sie ins Restaurant?', ru: 'Почему они идут в ресторан?', options: ['Sie haben ihren Hochzeitstag.', 'Es ist Karims Geburtstag.', 'Sie haben Hunger.'], answer: 'Sie haben ihren Hochzeitstag.' },
         { q: 'Was trinken sie?', ru: 'Что они пьют?', options: ['Apfelschorle', 'Wein', 'Tee'], answer: 'Apfelschorle' },

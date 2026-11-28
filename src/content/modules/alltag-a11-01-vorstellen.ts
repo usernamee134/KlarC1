@@ -61,7 +61,7 @@ Amir sagt: „Ich bin dreißig Jahre alt. Ich bin verheiratet. Meine Frau heißt
 Амир говорит: «Мне тридцать лет. Я женат. Мою жену зовут Лейла». Рядом с ним сидит Дмитро. Он холост.
 
 «Кто вы по профессии?» — «Я электрик, — говорит Амир. — А теперь я учу немецкий». После курса он говорит: «Пока, до завтра!»`,
-      gloss: { deutsch: 'немецкий язык', amir: 'Амир (имя)', leyla: 'Лейла (имя)', dmytro: 'Дмитро (имя)', lehrerin: 'учительница', elektriker: 'электрик', kurs: 'курс' },
+      gloss: { arzt: 'врач', deutsch: 'немецкий язык', amir: 'Амир (имя)', leyla: 'Лейла (имя)', dmytro: 'Дмитро (имя)', lehrerin: 'учительница', elektriker: 'электрик', kurs: 'курс' },
       questions: [
         { q: 'Wie alt ist Amir?', ru: 'Сколько лет Амиру?', options: ['Dreißig', 'Zwanzig', 'Vierzig'], answer: 'Dreißig' },
         { q: 'Wer ist ledig?', ru: 'Кто холост?', options: ['Dmytro', 'Amir', 'Leyla'], answer: 'Dmytro' },

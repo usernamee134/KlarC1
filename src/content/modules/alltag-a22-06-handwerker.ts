@@ -30,7 +30,7 @@ Am Dienstag kommt der Klempner. Er hat viel Werkzeug dabei. Er öffnet das Rohr 
       ru: `В воскресенье вечером на кухне засорилась раковина. Вода не уходит. К тому же кран капает всю ночь. Лейла боится затопления.
 В понедельник Амир звонит коменданту. Тот говорит: «Для трубы нужен сантехник. Я сообщу арендодателю. Ремонт оплачивает он».
 Во вторник приходит сантехник. У него с собой много инструментов. Он открывает трубу под мойкой и находит проблему: остатки еды и жир. «Пожалуйста, не лейте жир в раковину!» — говорит он. Потом он чинит и кран. Через час всё готово.`,
-      gloss: { sonntagabend: 'воскресный вечер', spüle: 'мойка', essensreste: 'остатки еды', gießen: 'лить', spielzeug: 'игрушка, игрушки', waschbecken: 'раковина', außerdem: 'кроме того', nacht: 'ночь', leyla: 'Лейла (имя)', amir: 'Амир (имя)', dienstag: 'вторник',},
+      gloss: { haare: 'волосы', sonntagabend: 'воскресный вечер', spüle: 'мойка', essensreste: 'остатки еды', gießen: 'лить', spielzeug: 'игрушка, игрушки', waschbecken: 'раковина', außerdem: 'кроме того', nacht: 'ночь', leyla: 'Лейла (имя)', amir: 'Амир (имя)', dienstag: 'вторник',},
       questions: [
         { q: 'Was ist in der Küche kaputt?', ru: 'Что сломано на кухне?', options: ['Das Waschbecken ist verstopft', 'Die Steckdose', 'Das Fenster'], answer: 'Das Waschbecken ist verstopft' },
         { q: 'Wer bezahlt die Reparatur?', ru: 'Кто оплачивает ремонт?', options: ['Der Vermieter', 'Amir', 'Der Hausmeister'], answer: 'Der Vermieter' },
@@ -50,7 +50,7 @@ Am Donnerstag kommt der Elektriker von der zweiten Firma. Er tauscht die Steckdo
       ru: `Через неделю перестаёт работать розетка в ванной. Лейла не может высушить волосы феном. Лампочку Амир может поменять сам, но электричество — это опасно. Это работа для электрика.
 Арендодатель говорит: «Это не срочно. Пожалуйста, сначала возьмите смету». Амир звонит в две фирмы. Первая хочет шестьдесят евро за выезд и семьдесят евро в час. Вторая дешевле: тридцать евро за выезд и пятьдесят евро в час.
 В четверг приходит электрик из второй фирмы. Он заменяет розетку. Счёт он отправляет прямо арендодателю.`,
-      gloss: { föhnen: 'сушить феном', günstigere: 'более дешёвая', leyla: 'Лейла (имя)', amir: 'Амир (имя)', arbeit: 'работа', donnerstag: 'четверг',},
+      gloss: { haare: 'волосы', föhnen: 'сушить феном', günstigere: 'более дешёвая', leyla: 'Лейла (имя)', amir: 'Амир (имя)', arbeit: 'работа', donnerstag: 'четверг',},
       questions: [
         { q: 'Was funktioniert im Bad nicht?', ru: 'Что не работает в ванной?', options: ['Die Steckdose', 'Der Wasserhahn', 'Die Heizung'], answer: 'Die Steckdose' },
         { q: 'Was möchte der Vermieter zuerst?', ru: 'Что арендодатель хочет сначала?', options: ['Einen Kostenvoranschlag', 'Eine Mahnung', 'Ein Foto'], answer: 'Einen Kostenvoranschlag' },

@@ -1,23 +1,13 @@
 import type { NextConfig } from 'next';
 
+// Static site for GitHub Pages: `next build` writes `out/`. The workflow sets NEXT_PUBLIC_BASE_PATH=/<repo>.
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 const nextConfig: NextConfig = {
-  async headers() {
-    return [
-      {
-        // The service worker must never be served from an HTTP cache, so a new deploy is picked up.
-        source: '/sw.js',
-        headers: [
-          { key: 'Content-Type', value: 'application/javascript; charset=utf-8' },
-          { key: 'Cache-Control', value: 'no-cache, no-store, must-revalidate' },
-          { key: 'Content-Security-Policy', value: "default-src 'self'; script-src 'self'" },
-        ],
-      },
-      {
-        source: '/offline.html',
-        headers: [{ key: 'Cache-Control', value: 'no-cache' }],
-      },
-    ];
-  },
+  output: 'export',
+  trailingSlash: true,
+  basePath,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

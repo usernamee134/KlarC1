@@ -37,7 +37,7 @@ Dann kauft Leyla noch zwei Briefmarken und einen Umschlag. Sie schreibt den Empf
 Женщина в окошке взвешивает посылку. «Она весит три килограмма. Это стоит тридцать пять евро». — «Ох, дорого».
 
 Потом Лейла покупает ещё две марки и конверт. Получателя она пишет посередине, а отправителя — слева вверху. Письмо она бросает в жёлтый почтовый ящик.`,
-      gloss: { leylas: 'Лейлы (чей?)', oh: 'ой, о', karim: 'Карим (имя)', hin: '(legt … hin) кладёт, стелет', unten: 'внизу', leyla: 'Лейла (имя)', syrien: 'Сирия', darin: 'в нём', geschenke: 'подарки', schalter: 'окошко', fünfunddreißig: 'тридцать пять', mitte: 'середина', oben: 'вверху', wirft: 'бросает', gelben: 'жёлтый', oma: 'бабушка' },
+      gloss: { kleidung: 'одежда', leylas: 'Лейлы (чей?)', oh: 'ой, о', karim: 'Карим (имя)', hin: '(legt … hin) кладёт, стелет', unten: 'внизу', leyla: 'Лейла (имя)', syrien: 'Сирия', darin: 'в нём', geschenke: 'подарки', schalter: 'окошко', fünfunddreißig: 'тридцать пять', mitte: 'середина', oben: 'вверху', wirft: 'бросает', gelben: 'жёлтый', oma: 'бабушка' },
       questions: [
         { q: 'Was ist im Paket?', ru: 'Что в посылке?', options: ['Geschenke für Leylas Mutter', 'Briefe', 'Kleidung für Karim'], answer: 'Geschenke für Leylas Mutter' },
         { q: 'Wie viel wiegt das Paket?', ru: 'Сколько весит посылка?', options: ['Drei Kilo', 'Dreißig Kilo', 'Ein Kilo'], answer: 'Drei Kilo' },

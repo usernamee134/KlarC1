@@ -37,7 +37,7 @@ Jedes Teammitglied schreibt jeden Freitag eine kurze Nachricht über seine Arbei
 Никлас — руководитель команды. Он говорит: «Срок — конец января. Нам нужен план, иначе мы не успеем». Потом он распределяет задачи. Элиф отвечает за базу данных, потому что уже делала это на прошлой работе. Мара делает дизайн, а Никлас пишет код для сервера.
 
 Каждый участник команды по пятницам пишет короткое сообщение о своей работе. В конце совещания все довольны, потому что задачи теперь понятны.`,
-      gloss: { entwicklerin: 'разработчица', agentur: 'агентство', frankfurt: 'Франкфурт', niklas: 'Никлас (имя)', mara: 'Мара (имя)', design: 'дизайн', elif: 'Элиф (имя)', oktober: 'октябрь', filialen: 'филиалы', januar: 'январь', sonst: 'иначе', freitag: 'пятница', kurze: 'короткое', arbeit: 'работа', zufrieden: 'довольный, довольны', klar: 'ясно',},
+      gloss: { krankenhaus: 'больница', entwicklerin: 'разработчица', agentur: 'агентство', frankfurt: 'Франкфурт', niklas: 'Никлас (имя)', mara: 'Мара (имя)', design: 'дизайн', elif: 'Элиф (имя)', oktober: 'октябрь', filialen: 'филиалы', januar: 'январь', sonst: 'иначе', freitag: 'пятница', kurze: 'короткое', arbeit: 'работа', zufrieden: 'довольный, довольны', klar: 'ясно',},
       questions: [
         { q: 'Für wen entwickelt das Team eine App?', ru: 'Для кого команда разрабатывает приложение?', options: ['Für eine Bäckerei', 'Für eine Schule', 'Für ein Krankenhaus'], answer: 'Für eine Bäckerei' },
         { q: 'Wann ist die Frist?', ru: 'Когда срок?', options: ['Ende Januar', 'Ende Oktober', 'Am Freitag'], answer: 'Ende Januar' },

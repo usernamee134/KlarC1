@@ -61,7 +61,7 @@ Frau Schulz rät: „Gehen Sie zum Mieterverein. Als Mieter haben Sie Rechte. De
 Арендодатель приходит и говорит: «Вам нужно больше проветривать. Три раза в день по пять минут». Но окно в ванной сломано и плохо закрывается. Это недостаток квартиры. Кто будет чинить?
 
 Госпожа Шульц советует: «Сходите в союз арендаторов. У вас как у арендаторов есть права. Арендодатель обязан починить окно». Через две недели окно новое. Лейла теперь проветривает каждый день.`,
-      gloss: { kaputten: 'сломанный', spiegel: 'зеркало', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', winter: 'зима', schwarze: 'чёрные', flecken: 'пятна', wand: 'стена', meldet: 'сообщает', kaputt: 'сломано', schließt: 'закрывается', richtig: 'правильно, как следует', rät: 'советует', mieterverein: 'союз арендаторов' },
+      gloss: { boden: 'пол', kaputten: 'сломанный', spiegel: 'зеркало', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', winter: 'зима', schwarze: 'чёрные', flecken: 'пятна', wand: 'стена', meldet: 'сообщает', kaputt: 'сломано', schließt: 'закрывается', richtig: 'правильно, как следует', rät: 'советует', mieterverein: 'союз арендаторов' },
       questions: [
         { q: 'Was sieht Leyla im Bad?', ru: 'Что Лейла видит в ванной?', options: ['Schimmel', 'Wasser auf dem Boden', 'Einen kaputten Spiegel'], answer: 'Schimmel' },
         { q: 'Was ist mit dem Fenster?', ru: 'Что с окном?', options: ['Es schließt nicht richtig.', 'Es ist zu klein.', 'Es ist neu.'], answer: 'Es schließt nicht richtig.' },

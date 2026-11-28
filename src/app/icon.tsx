@@ -1,4 +1,5 @@
 import { brandIcon } from '@/lib/brand-icon';
+export const dynamic = 'force-static';
 
 // Served at /icon/192 and /icon/512 (also used by the web app manifest).
 export function generateImageMetadata() {

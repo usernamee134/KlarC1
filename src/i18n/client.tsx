@@ -1,7 +1,7 @@
 'use client';
-import { createContext, useContext, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { Languages } from 'lucide-react';
-import { intlLocale, LOCALE_COOKIE, localeNames, locales, type Locale } from './locales';
+import { defaultLocale, intlLocale, isLocale, LOCALE_KEY, localeNames, locales, type Locale } from './locales';
 import { dicts, setRuntimeLocale } from './runtime';
 import type { Dict } from './dict/ru';
 
@@ -14,16 +14,30 @@ type I18n = {
 };
 const Context = createContext<I18n | null>(null);
 
-/** Remembers the choice for a year and reloads, so server-rendered parts and cached runs switch too. */
+function readLocale(): Locale {
+  try { const saved = localStorage.getItem(LOCALE_KEY); if (isLocale(saved)) return saved; } catch {}
+  return navigator.language?.toLowerCase().startsWith('en') ? 'en' : defaultLocale;
+}
+
+/** Remembers the choice and reloads, so cached runs and exercise texts switch too. */
 function chooseLocale(locale: Locale) {
-  document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=31536000; samesite=lax`;
+  try { localStorage.setItem(LOCALE_KEY, locale); } catch {}
   location.reload();
 }
 
-export function I18nProvider({ locale, children }: { locale: Locale; children: ReactNode }) {
-  // Before any child renders: exercise builders and hooks outside React read the runtime locale.
-  // Only in the browser: on the server one module instance serves every request.
-  if (typeof window !== 'undefined') setRuntimeLocale(locale);
+/**
+ * The static HTML is rendered in the default language; the saved choice is applied after mount.
+ * Children render only once the locale is known, so exercise builders read the right runtime locale.
+ */
+export function I18nProvider({ children }: { children: ReactNode }) {
+  const [locale, setLocale] = useState<Locale | null>(null);
+  useEffect(() => {
+    const chosen = readLocale();
+    setRuntimeLocale(chosen);
+    document.documentElement.lang = chosen;
+    setLocale(chosen);
+  }, []);
+  if (!locale) return <div className="loading" />;
   return <Context.Provider value={{ locale, t: dicts[locale], intl: intlLocale[locale], setLocale: chooseLocale }}>{children}</Context.Provider>;
 }
 

@@ -37,7 +37,7 @@ Der Vermieter sagt: „Die Warmmiete ist achthundert Euro. Die Kaution ist drei 
 Она звонит арендодателю. Просмотр в субботу. Там ещё десять других людей!
 
 Арендодатель говорит: «Аренда с коммуналкой — восемьсот евро. Залог — три месячные аренды. Пожалуйста, принесите трудовой договор».`,
-      gloss: { mitbringen: 'принести с собой', samstag: 'суббота', achthundert: 'восемьсот', haddad: 'Хаддад (фамилия)', leyla: 'Лейла (имя)', internet: 'интернет', 'drei-zimmer-wohnung': 'трёхкомнатная квартира', sechshundert: 'шестьсот', zweihundert: 'двести', siebzig: 'семьдесят', andere: 'других', leute: 'людей', monatsmieten: 'месячные аренды', arbeitsvertrag: 'трудовой договор', größere: 'побольше' },
+      gloss: { bringen: 'приносить, приводить', mitbringen: 'принести с собой', samstag: 'суббота', achthundert: 'восемьсот', haddad: 'Хаддад (фамилия)', leyla: 'Лейла (имя)', internet: 'интернет', 'drei-zimmer-wohnung': 'трёхкомнатная квартира', sechshundert: 'шестьсот', zweihundert: 'двести', siebzig: 'семьдесят', andere: 'других', leute: 'людей', monatsmieten: 'месячные аренды', arbeitsvertrag: 'трудовой договор', größere: 'побольше' },
       questions: [
         { q: 'Wie groß ist die Wohnung?', ru: 'Какая площадь квартиры?', options: ['Siebzig Quadratmeter', 'Siebzehn Quadratmeter', 'Hundert Quadratmeter'], answer: 'Siebzig Quadratmeter' },
         { q: 'Wie hoch ist die Warmmiete?', ru: 'Какая аренда с коммуналкой?', options: ['Achthundert Euro', 'Sechshundert Euro', 'Zweihundert Euro'], answer: 'Achthundert Euro' },
@@ -61,7 +61,7 @@ Am ersten Abend ist es kalt. Die Heizung funktioniert nicht. Amir ruft den Hausm
 Переезд утомительный. Помогают Дмитро и другие друзья. Квартира без мебели, поэтому они привозят всю мебель с собой.
 
 В первый вечер холодно. Отопление не работает. Амир звонит управдому. Тот приходит на следующее утро и чинит его.`,
-      gloss: { samstag: 'суббота', mai: 'май', schulz: 'Шульц (фамилия)', haddad: 'Хаддад (фамилия)', dmytro: 'Дмитро (имя)', amir: 'Амир (имя)', mieterin: 'жиличка, арендатор (женщина)', juni: 'июнь', anstrengend: 'утомительный', funktioniert: 'работает, функционирует', repariert: 'чинит' },
+      gloss: { bringen: 'приносить, приводить', samstag: 'суббота', mai: 'май', schulz: 'Шульц (фамилия)', haddad: 'Хаддад (фамилия)', dmytro: 'Дмитро (имя)', amir: 'Амир (имя)', mieterin: 'жиличка, арендатор (женщина)', juni: 'июнь', anstrengend: 'утомительный', funktioniert: 'работает, функционирует', repariert: 'чинит' },
       questions: [
         { q: 'Wann ziehen sie ein?', ru: 'Когда они въезжают?', options: ['Am ersten Juni', 'Am Samstag', 'Im Mai'], answer: 'Am ersten Juni' },
         { q: 'Wer hilft beim Umzug?', ru: 'Кто помогает с переездом?', options: ['Dmytro und andere Freunde', 'Der Vermieter', 'Frau Schulz'], answer: 'Dmytro und andere Freunde' },

@@ -94,12 +94,12 @@ test('old story saves keep profile, skills and log; drop drafts and story cards'
   assert.deepEqual(restored.skills, [20, 40, 60, 80, 30, 50]);
   assert.deepEqual(restored.sessions, [{ date: '2026-11-18T10:00:00.000Z', minutes: 20, title: 'Hallo, Wien!', kind: 'lesson' }]);
   assert.deepEqual(restored.words, {});
-  assert.equal(restored.sphere, 'alltag');
+  assert.equal(restored.sphere, 'cyber');
 });
 
 test('restoration tolerates corrupt fields', () => {
   const restored = restoreProgress({ sphere: 'kochen', words: { 'cyb-a2-angriff': { card: { due: 'x' } }, nope: {} }, modules: { 'cyber-a2-angriffe': { lessons: [0, 0, 7, -1, 'a'], test: { best: 3 } }, fake: {} }, sessions: [null], skills: [200, -10, 'bad'] });
-  assert.equal(restored.sphere, 'alltag');
+  assert.equal(restored.sphere, 'cyber');
   assert.deepEqual(restored.words, {});
   assert.deepEqual(restored.modules, { 'cyber-a2-angriffe': { lessons: [0], test: { best: 1, passed: true, date: '' } } });
   assert.deepEqual(restored.skills, [100, 0, 0, 0, 0, 0]);

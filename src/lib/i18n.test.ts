@@ -1,31 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
-import { pickLocale } from '../i18n/locales.ts';
 import ru from '../i18n/dict/ru.ts';
 import en from '../i18n/dict/en.ts';
-import uk from '../i18n/dict/uk.ts';
-import { dict, serverText, setRuntimeLocale } from '../i18n/runtime.ts';
+import { dict, setRuntimeLocale } from '../i18n/runtime.ts';
 import { getWord, modules, readingFor } from '../content/index.ts';
 import { setContentOverlay, trExample, trNote, trReading, trWord, type ContentOverlay } from '../content/translate.ts';
 import { glossFor } from './gloss.ts';
 import { buildLessonRun } from './lesson.ts';
 import { studyTracks } from './study-focus.ts';
-import { scenarios } from './scenarios.ts';
-import { assignments } from './homework.ts';
-import { tutorPrompt } from './tutor.ts';
-
-test('locale: cookie first, then Accept-Language by q-value; Russian readers get Russian, others English', () => {
-  assert.equal(pickLocale('en', 'ru-RU,ru;q=0.9'), 'en');
-  assert.equal(pickLocale('xx', 'ru-RU,ru;q=0.9'), 'ru');
-  assert.equal(pickLocale(undefined, 'de-AT,de;q=0.9,en;q=0.8,ru;q=0.7'), 'en');
-  assert.equal(pickLocale(undefined, 'en;q=0.5,ru;q=0.9'), 'ru');
-  assert.equal(pickLocale(undefined, 'uk-UA,uk;q=0.9,ru;q=0.8'), 'uk');
-  assert.equal(pickLocale(undefined, 'be-BY'), 'ru');
-  assert.equal(pickLocale(undefined, 'es-ES,es;q=0.9'), 'en');
-  assert.equal(pickLocale(undefined, ''), 'en');
-});
 
 /** Every key of `a` exists in `b` with the same kind of value (string, function, array, object). */
 function sameShape(a: unknown, b: unknown, path: string, open: Set<string>) {
@@ -36,36 +18,9 @@ function sameShape(a: unknown, b: unknown, path: string, open: Set<string>) {
 }
 
 test('English dictionary has every Russian key, and the open maps cover their data', () => {
-  sameShape(ru, en, 'dict', new Set(['dict.server', 'dict.tracks', 'dict.tutor.scenarios', 'dict.homework.tasks']));
+  sameShape(ru, en, 'dict', new Set(['dict.tracks']));
   for (const track of studyTracks) assert.ok(en.tracks[track], `track ${track}`);
-  for (const { id } of scenarios) assert.ok(en.tutor.scenarios[id] && ru.tutor.scenarios[id] && uk.tutor.scenarios[id], `scenario ${id}`);
-  for (const a of assignments) assert.ok(en.homework.tasks[a.id] && ru.homework.tasks[a.id] && uk.homework.tasks[a.id], `homework ${a.id}`);
   assert.equal(en.stages.length, ru.stages.length);
-});
-
-/** Russian string literals (single-quoted) in server code: error and status messages sent to the client. */
-function serverMessages() {
-  const files: string[] = [];
-  const walk = (dir: string) => { for (const name of readdirSync(dir)) { const p = join(dir, name); if (statSync(p).isDirectory()) walk(p); else if (p.endsWith('.ts')) files.push(p); } };
-  walk('src/app/api');
-  files.push(...['auth', 'auth-local', 'auth-http', 'email-verification', 'password-reset', 'leads'].map(f => `src/lib/${f}.ts`));
-  const found = new Set<string>();
-  for (const file of files) for (const m of readFileSync(file, 'utf8').matchAll(/'([^'\n]*[А-Яа-яЁё][^'\n]*)'/g)) found.add(m[1]);
-  return [...found].filter(text => text !== 'УДАЛИТЬ' && text !== 'ВИДАЛИТИ');
-}
-
-test('every Russian server message has an English translation', () => {
-  const messages = serverMessages();
-  assert.ok(messages.length > 30, 'messages found');
-  const missing = messages.filter(m => !en.server[m]);
-  assert.deepEqual(missing, []);
-  assert.deepEqual(messages.filter(m => !uk.server[m]), [], 'Ukrainian server messages');
-  setRuntimeLocale('en');
-  assert.equal(serverText('Неверный email или пароль.', 'x'), 'Wrong email or password.');
-  assert.equal(serverText('unknown text', 'x'), 'unknown text');
-  assert.equal(serverText(undefined, 'fallback'), 'fallback');
-  setRuntimeLocale('ru');
-  assert.equal(serverText('Неверный email или пароль.', 'x'), 'Неверный email или пароль.');
 });
 
 test('course translations: an overlay replaces the Russian text, missing entries fall back to it', () => {
@@ -100,11 +55,4 @@ test('course translations: an overlay replaces the Russian text, missing entries
   assert.equal(trWord(word), word.ru);
   assert.equal(glossFor(word.de)?.tr, getWord(word.id)!.ru);
   assert.equal(dict().run.review, 'Повторение');
-});
-
-test('tutor explains in the interface language', () => {
-  assert.match(tutorPrompt({ level: 'A1' }), /Russian/);
-  const english = tutorPrompt({ level: 'A1', mode: 'homework', assignmentId: 'a1-introduction' }, 'en');
-  assert.match(english, /in English using short sections: “What worked”/);
-  assert.doesNotMatch(english, /in Russian/);
 });

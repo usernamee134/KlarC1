@@ -61,7 +61,7 @@ Amir hat nur den Arbeitsvertrag dabei. „Kein Problem“, sagt die Sachbearbeit
 «Кроме того, нам нужно подтверждение вашего дохода, например трудовой договор. И биометрическое фото на каждого человека».
 
 У Амира с собой только трудовой договор. «Не проблема, — говорит сотрудница. — Пришлите недостающие документы по почте или по электронной почте. Паспорт для Карима оформите в вашем посольстве».`,
-      gloss: { sachbearbeiterin: 'сотрудница, ответственный специалист', amirs: 'Амира (чей?)', leylas: 'Лейлы (чей?)', amir: 'Амир (имя)', karim: 'Карим (имя)', prüft: 'проверяет', überrascht: 'удивлён', außerdem: 'кроме того', einkommen: 'доход', arbeitsvertrag: 'трудовой договор', jede: 'каждого', person: 'человек', fehlenden: 'недостающие', botschaft: 'посольство', fehlende: 'недостающие' },
+      gloss: { bringen: 'приносить, приводить', sachbearbeiterin: 'сотрудница, ответственный специалист', amirs: 'Амира (чей?)', leylas: 'Лейлы (чей?)', amir: 'Амир (имя)', karim: 'Карим (имя)', prüft: 'проверяет', überrascht: 'удивлён', außerdem: 'кроме того', einkommen: 'доход', arbeitsvertrag: 'трудовой договор', jede: 'каждого', person: 'человек', fehlenden: 'недостающие', botschaft: 'посольство', fehlende: 'недостающие' },
       questions: [
         { q: 'Welcher Pass ist abgelaufen?', ru: 'Чей паспорт просрочен?', options: ['Der Pass von Amirs Sohn', 'Amirs Pass', 'Leylas Pass'], answer: 'Der Pass von Amirs Sohn' },
         { q: 'Was ist ein Nachweis über das Einkommen?', ru: 'Что подтверждает доход?', options: ['Der Arbeitsvertrag', 'Das Passfoto', 'Die Meldebescheinigung'], answer: 'Der Arbeitsvertrag' },

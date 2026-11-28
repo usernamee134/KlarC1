@@ -37,7 +37,7 @@ Leyla nimmt eine Prepaidkarte. Sie lädt das Guthaben im Supermarkt auf. Zu Haus
 «А что лучше?» — «Договор действует двадцать четыре месяца. Он стоит двадцать евро в месяц, с двадцатью гигабайтами трафика. С предоплаченной картой вы платите только за то, что вам нужно».
 
 Лейла берёт предоплаченную карту. Баланс она пополняет в супермаркете. Дома она пользуется Wi-Fi.`,
-      gloss: { günstigsten: '(am günstigsten) самый выгодный', leyla: 'Лейла (имя)', handyladen: 'салон связи', verkäufer: 'продавец', vierundzwanzig: 'двадцать четыре', gigabyte: 'гигабайт', zahlen: 'платите', nimmt: 'берёт', benutzt: 'пользуется' },
+      gloss: { besser: 'лучше', günstigsten: '(am günstigsten) самый выгодный', leyla: 'Лейла (имя)', handyladen: 'салон связи', verkäufer: 'продавец', vierundzwanzig: 'двадцать четыре', gigabyte: 'гигабайт', zahlen: 'платите', nimmt: 'берёт', benutzt: 'пользуется' },
       questions: [
         { q: 'Wie lange läuft der Vertrag?', ru: 'Сколько действует договор?', options: ['Vierundzwanzig Monate', 'Ein Jahr', 'Einen Monat'], answer: 'Vierundzwanzig Monate' },
         { q: 'Was nimmt Leyla?', ru: 'Что берёт Лейла?', options: ['Eine Prepaidkarte', 'Einen Vertrag', 'Ein neues Handy'], answer: 'Eine Prepaidkarte' },
@@ -61,7 +61,7 @@ Zu Hause sagt Amir: „Mein alter Vertrag ist zu teuer. Ich möchte ihn kündige
 Потом он звонит Лейле. «Я приду позже, автобус отменили».
 
 Дома Амир говорит: «Мой старый договор слишком дорогой. Я хочу его расторгнуть». Госпожа Шульц объясняет: «Расторгать нужно письменно, за три месяца до окончания».`,
-      gloss: { stadt: 'город', amirs: 'Амира (чей?)', vorher: 'раньше', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', café: 'кафе', kellnerin: 'официантка', hilft: 'помогает', fällt: '(fällt aus) отменяется', alter: 'старый', schriftlich: 'письменно', ende: 'конец, окончание' },
+      gloss: { telefon: 'телефон', stadt: 'город', amirs: 'Амира (чей?)', vorher: 'раньше', gar: 'вовсе (gar nicht — вообще нет)', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', café: 'кафе', kellnerin: 'официантка', hilft: 'помогает', fällt: '(fällt aus) отменяется', alter: 'старый', schriftlich: 'письменно', ende: 'конец, окончание' },
       questions: [
         { q: 'Was ist das Problem mit Amirs Handy?', ru: 'В чём проблема с телефоном Амира?', options: ['Der Akku ist fast leer.', 'Er hat kein Netz.', 'Es ist kaputt.'], answer: 'Der Akku ist fast leer.' },
         { q: 'Warum kommt Amir später?', ru: 'Почему Амир придёт позже?', options: ['Der Bus fällt aus.', 'Er arbeitet.', 'Er ist im Café.'], answer: 'Der Bus fällt aus.' },
