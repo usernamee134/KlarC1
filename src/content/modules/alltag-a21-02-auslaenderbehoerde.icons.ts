@@ -1,2 +1,2 @@
-import { Landmark, IdCard, BadgeCheck, CalendarPlus, FileText, FilePlus, Loader, FileClock, Files, UserCheck, CircleCheck, Hourglass, Camera, ScanFace, Clock } from 'lucide-react';
-export const icons = { Landmark, IdCard, BadgeCheck, CalendarPlus, FileText, FilePlus, Loader, FileClock, Files, UserCheck, CircleCheck, Hourglass, Camera, ScanFace, Clock };
+import { BadgeCheck, CalendarPlus, Camera, CircleCheck, Clock, FilePlus, FileText, Files, GraduationCap, Hourglass, IdCard, Landmark, Loader, ScanFace, UserCheck } from 'lucide-react';
+export const icons = { BadgeCheck, CalendarPlus, Camera, CircleCheck, Clock, FilePlus, FileText, Files, GraduationCap, Hourglass, IdCard, Landmark, Loader, ScanFace, UserCheck };

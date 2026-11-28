@@ -4,20 +4,20 @@ import type { Module } from '../types.ts';
 
 export const module: Module = {
   id: 'alltag-a21-02-auslaenderbehoerde', sphere: 'alltag', level: 'A2.1',
-  title: 'Bei der Ausländerbehörde', subtitle: 'Ведомство по делам иностранцев: вид на жительство, продление, заявление, документы и сроки.',
+  title: 'Bei der MA 35', subtitle: 'Вид на жительство для студентов в Вене: MA 35, продление, успеваемость, документы и сроки.',
   words: [
-    { id: 'all-a21-02-auslaenderbehoerde', icon: 'Landmark', de: 'Ausländerbehörde', pos: 'noun', article: 'die', plural: 'Ausländerbehörden', ru: 'ведомство по делам иностранцев', parts: ['Ausländer', 'behörde'], example: { de: 'Ich habe einen Termin bei der Ausländerbehörde.', ru: 'У меня запись в ведомство по делам иностранцев.', cloze: 'Ausländerbehörde' } },
+    { id: 'all-a21-02-magistratsabteilung', icon: 'Landmark', de: 'Magistratsabteilung', pos: 'noun', article: 'die', plural: 'Magistratsabteilungen', ru: 'отдел венского магистрата (городской администрации)', parts: ['Magistrats', 'abteilung'], note: 'Сокращённо MA. Иностранцами в Вене занимается MA 35 (Einwanderung und Staatsbürgerschaft).', example: { de: 'Für das Visum ist eine Magistratsabteilung zuständig.', ru: 'За визу отвечает один из отделов магистрата.', cloze: 'Magistratsabteilung' } },
     { id: 'all-a21-02-aufenthaltstitel', icon: 'IdCard', de: 'Aufenthaltstitel', pos: 'noun', article: 'der', plural: 'Aufenthaltstitel', ru: 'вид на жительство (документ)', parts: ['Aufenthalts', 'titel'], example: { de: 'Mein Aufenthaltstitel läuft im März ab.', ru: 'Мой вид на жительство истекает в марте.', cloze: 'Aufenthaltstitel' } },
-    { id: 'all-a21-02-aufenthaltserlaubnis', icon: 'BadgeCheck', de: 'Aufenthaltserlaubnis', pos: 'noun', article: 'die', plural: 'Aufenthaltserlaubnisse', ru: 'разрешение на пребывание', parts: ['Aufenthalts', 'erlaubnis'], example: { de: 'Die Aufenthaltserlaubnis gilt drei Jahre.', ru: 'Разрешение на пребывание действует три года.', cloze: 'Aufenthaltserlaubnis' } },
+    { id: 'all-a21-02-aufenthaltsbewilligung', icon: 'BadgeCheck', de: 'Aufenthaltsbewilligung', pos: 'noun', article: 'die', plural: 'Aufenthaltsbewilligungen', ru: 'разрешение на временное пребывание (Австрия)', parts: ['Aufenthalts', 'bewilligung'], note: 'Для студентов — Aufenthaltsbewilligung „Studierender“, обычно на год. В Германии — die Aufenthaltserlaubnis.', example: { de: 'Die Aufenthaltsbewilligung gilt ein Jahr.', ru: 'Разрешение на пребывание действует год.', cloze: 'Aufenthaltsbewilligung' } },
     { id: 'all-a21-02-verlaengern', icon: 'CalendarPlus', de: 'verlängern', pos: 'verb', ru: 'продлевать', forms: 'er verlängert · hat verlängert', example: { de: 'Ich muss meinen Aufenthalt verlängern.', ru: 'Мне нужно продлить пребывание.', cloze: 'verlängern' } },
     { id: 'all-a21-02-antrag', icon: 'FileText', de: 'Antrag', pos: 'noun', article: 'der', plural: 'Anträge', ru: 'заявление', collocation: { de: 'einen Antrag stellen', ru: 'подать заявление' }, example: { de: 'Stellen Sie den Antrag rechtzeitig.', ru: 'Подайте заявление вовремя.', cloze: 'Antrag' } },
     { id: 'all-a21-02-beantragen', icon: 'FilePlus', de: 'beantragen', pos: 'verb', ru: 'подавать заявление (на что-то)', forms: 'er beantragt · hat beantragt', example: { de: 'Ich beantrage eine Verlängerung.', ru: 'Я подаю заявление на продление.', cloze: 'beantrage' } },
     { id: 'all-a21-02-bearbeitung', icon: 'Loader', de: 'Bearbeitung', pos: 'noun', article: 'die', ru: 'обработка, рассмотрение', example: { de: 'Die Bearbeitung dauert sechs Wochen.', ru: 'Рассмотрение длится шесть недель.', cloze: 'Bearbeitung' } },
-    { id: 'all-a21-02-fiktionsbescheinigung', icon: 'FileClock', de: 'Fiktionsbescheinigung', pos: 'noun', article: 'die', plural: 'Fiktionsbescheinigungen', ru: 'временное подтверждение права на пребывание', parts: ['Fiktions', 'bescheinigung'], note: 'Выдаётся, пока заявление на продление рассматривается.', example: { de: 'Bis zur Entscheidung bekommen Sie eine Fiktionsbescheinigung.', ru: 'До решения вы получите временное подтверждение.', cloze: 'Fiktionsbescheinigung' } },
+    { id: 'all-a21-02-studienerfolg', icon: 'GraduationCap', de: 'Studienerfolg', pos: 'noun', article: 'der', ru: 'успеваемость в учёбе (сданные экзамены)', parts: ['Studien', 'erfolg'], note: 'Для продления студенческого разрешения нужен Studienerfolgsnachweis — подтверждение сданных курсов (обычно не меньше 16 ECTS за год).', example: { de: 'Für die Verlängerung brauchen Sie einen Nachweis über Ihren Studienerfolg.', ru: 'Для продления вам нужно подтверждение успеваемости.', cloze: 'Studienerfolg' } },
 
     { id: 'all-a21-02-unterlagen', icon: 'Files', de: 'Unterlagen', pos: 'noun', article: 'die', pluralOnly: true, ru: 'документы, бумаги', example: { de: 'Bringen Sie alle Unterlagen mit.', ru: 'Принесите все документы.', cloze: 'Unterlagen' } },
     { id: 'all-a21-02-nachweis', icon: 'BadgeCheck', de: 'Nachweis', pos: 'noun', article: 'der', plural: 'Nachweise', ru: 'подтверждение, доказательство', example: { de: 'Wir brauchen einen Nachweis über Ihr Einkommen.', ru: 'Нам нужно подтверждение вашего дохода.', cloze: 'Nachweis' } },
-    { id: 'all-a21-02-sachbearbeiter', icon: 'UserCheck', de: 'Sachbearbeiter', pos: 'noun', article: 'der', plural: 'Sachbearbeiter', ru: 'сотрудник, ответственный специалист', note: 'Женщина — die Sachbearbeiterin.', example: { de: 'Mein Sachbearbeiter heißt Herr Krause.', ru: 'Моего специалиста зовут господин Краузе.', cloze: 'Sachbearbeiter' } },
+    { id: 'all-a21-02-sachbearbeiter', icon: 'UserCheck', de: 'Sachbearbeiter', pos: 'noun', article: 'der', plural: 'Sachbearbeiter', ru: 'сотрудник, ответственный специалист', note: 'Женщина — die Sachbearbeiterin.', example: { de: 'Mein Sachbearbeiter heißt Herr Gruber.', ru: 'Моего специалиста зовут господин Грубер.', cloze: 'Sachbearbeiter' } },
     { id: 'all-a21-02-gueltig', icon: 'CircleCheck', de: 'gültig', pos: 'adj', ru: 'действительный', note: 'ungültig — недействительный.', example: { de: 'Ist Ihr Pass noch gültig?', ru: 'Ваш паспорт ещё действителен?', cloze: 'gültig' } },
     { id: 'all-a21-02-ablaufen', icon: 'Hourglass', de: 'ablaufen', pos: 'verb', ru: 'истекать (о сроке)', forms: 'es läuft ab · ist abgelaufen', example: { de: 'Der Pass ist leider abgelaufen.', ru: 'Паспорт, к сожалению, просрочен.', cloze: 'abgelaufen' } },
     { id: 'all-a21-02-passfoto', icon: 'Camera', imageQuery: 'passport photo', de: 'Passfoto', pos: 'noun', article: 'das', plural: 'Passfotos', ru: 'фото на паспорт', parts: ['Pass', 'foto'], example: { de: 'Ich brauche ein biometrisches Passfoto.', ru: 'Мне нужно биометрическое фото на паспорт.', cloze: 'Passfoto' } },
@@ -26,51 +26,51 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Die Aufenthaltserlaubnis verlängern',
-      de: `Die Aufenthaltserlaubnis von Amir und Leyla läuft im März ab. Sie müssen sie verlängern. Frau Schulz sagt: „Stellen Sie den Antrag rechtzeitig, mindestens acht Wochen vorher. Die Wartezeit für einen Termin ist lang.“
+      lesson: 0, title: 'Die Bewilligung verlängern',
+      de: `Anna studiert seit einem Jahr an der TU Wien. Ihre Aufenthaltsbewilligung als Studentin läuft im Oktober ab. Das Datum steht auf der Karte mit ihrem Aufenthaltstitel. Sie muss die Bewilligung verlängern, und zwar rechtzeitig: Den Antrag stellt man spätestens am letzten Tag der alten Bewilligung.
 
-Amir schreibt eine E-Mail an die Ausländerbehörde. Zwei Wochen später bekommt er einen Termin. Er beantragt die Verlängerung für die ganze Familie.
+Zuständig ist in Wien die Magistratsabteilung 35. Alle nennen sie einfach „MA 35“. Die Bearbeitung dauert oft mehrere Monate. „Wenn du den Antrag rechtzeitig stellst, darfst du bis zur Entscheidung in Österreich bleiben“, erklärt ihr eine Kollegin.
 
-Die Sachbearbeiterin erklärt: „Die Bearbeitung dauert etwa sechs Wochen. Bis zur Entscheidung bekommen Sie eine Fiktionsbescheinigung. Damit dürfen Sie weiter in Deutschland bleiben und arbeiten.“`,
-      ru: `Разрешение на пребывание у Амира и Лейлы истекает в марте. Им нужно его продлить. Госпожа Шульц говорит: «Подайте заявление вовремя, минимум за восемь недель. Записи ждать долго».
+Für die Verlängerung braucht Anna einen Nachweis über ihren Studienerfolg. Zum Glück hat sie genug Prüfungen bestanden. Sie beantragt die Verlängerung im Juli – lieber zu früh als zu spät.`,
+      ru: `Анна уже год учится в Венском техническом университете. Её разрешение на пребывание как студентки истекает в октябре. Дата указана на карточке с её видом на жительство. Ей нужно продлить разрешение, причём вовремя: заявление подают не позднее последнего дня старого разрешения.
 
-Амир пишет письмо в ведомство по делам иностранцев. Через две недели он получает запись. Он подаёт заявление на продление для всей семьи.
+В Вене за это отвечает 35-й отдел магистрата. Все называют его просто «MA 35». Рассмотрение часто длится несколько месяцев. «Если ты подашь заявление вовремя, ты можешь оставаться в Австрии до решения», — объясняет ей однокурсница.
 
-Сотрудница объясняет: «Рассмотрение длится около шести недель. До решения вы получите временное подтверждение. С ним вы можете дальше оставаться в Германии и работать».`,
-      gloss: { aufenthalt: 'пребывание', märz: 'март', sachbearbeiterin: 'сотрудница, ответственный специалист', deutschland: 'Германия', mai: 'май', amir: 'Амир (имя)', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', mindestens: 'минимум, по крайней мере', vorher: 'заранее, до этого', verlängerung: 'продление', ganze: 'всей', entscheidung: 'решение', damit: 'с этим', dürfen: 'можете (разрешено)', weiter: 'дальше' },
+Для продления Анне нужно подтверждение успеваемости. К счастью, она сдала достаточно экзаменов. Она подаёт заявление на продление в июле — лучше слишком рано, чем слишком поздно.`,
+      gloss: { glück: "(zum Glück) к счастью", annas: "Анны", dezember: "декабрь", datum: 'дата', steht: 'указана, стоит', karte: 'карточка', ihrem: 'её', bewilligung: 'разрешение', anna: 'Анна (имя)', studiert: 'учится (в вузе)', seit: 'уже (столько-то)', jahr: 'год', tu: 'TU Wien — Венский технический университет', wien: 'Вена', ihre: 'её', studentin: 'студентка', läuft: '(läuft ab) истекает', oktober: 'октябрь', ab: '(ablaufen) истекать', muss: 'должна', sie: 'она; его/её', zwar: '(und zwar) причём', rechtzeitig: 'вовремя, своевременно', stellt: '(einen Antrag stellen) подавать заявление', man: '(безличное) подают', spätestens: 'не позднее', letzten: 'последний', tag: 'день', alten: 'старого', zuständig: 'ответственный, компетентный', alle: 'все', nennen: 'называют', einfach: 'просто', ma: 'MA — отдел магистрата', dauert: 'длится', oft: 'часто', mehrere: 'несколько', monate: 'месяцев', wenn: 'если', stellst: 'подаёшь', darfst: 'можешь, тебе разрешено', bis: 'до', entscheidung: 'решение', österreich: 'Австрия', bleiben: 'оставаться', erklärt: 'объясняет', ihr: 'ей', kollegin: 'коллега, однокурсница', verlängerung: 'продление', braucht: 'нужен', genug: 'достаточно', prüfungen: 'экзамены', bestanden: 'сдала', juli: 'июль', lieber: 'лучше', früh: 'рано', spät: 'поздно' },
       questions: [
-        { q: 'Wann läuft die Aufenthaltserlaubnis ab?', ru: 'Когда истекает разрешение на пребывание?', options: ['Im März', 'Im Mai', 'In zwei Wochen'], answer: 'Im März' },
-        { q: 'Wie lange dauert die Bearbeitung?', ru: 'Сколько длится рассмотрение?', options: ['Etwa sechs Wochen', 'Zwei Tage', 'Ein Jahr'], answer: 'Etwa sechs Wochen' },
-        { q: 'Was bekommen sie bis zur Entscheidung?', ru: 'Что они получают до решения?', options: ['Eine Fiktionsbescheinigung', 'Einen neuen Pass', 'Nichts'], answer: 'Eine Fiktionsbescheinigung' },
+        { q: 'Wann läuft Annas Aufenthaltsbewilligung ab?', ru: 'Когда истекает разрешение Анны?', options: ['Im Oktober', 'Im Juli', 'Im Dezember'], answer: 'Im Oktober' },
+        { q: 'Wie nennen alle die Magistratsabteilung 35?', ru: 'Как все называют 35-й отдел магистрата?', options: ['MA 35', 'Die Uni', 'Das Bezirksamt'], answer: 'MA 35' },
+        { q: 'Was braucht Anna für die Verlängerung?', ru: 'Что нужно Анне для продления?', options: ['Einen Nachweis über ihren Studienerfolg', 'Einen neuen Reisepass', 'Eine Wohnung'], answer: 'Einen Nachweis über ihren Studienerfolg' },
       ],
       translate: [
-        { de: 'Ich muss meinen Aufenthalt verlängern.', ru: 'Мне нужно продлить пребывание.', wrongRu: ['Мне нужно закончить пребывание.', 'Мне нужно продлить паспорт.'] },
-        { de: 'Stellen Sie den Antrag rechtzeitig.', ru: 'Подайте заявление вовремя.', wrongRu: ['Подайте заявление позже.', 'Заберите заявление вовремя.'] },
-        { de: 'Die Bearbeitung dauert sechs Wochen.', ru: 'Рассмотрение длится шесть недель.', wrongRu: ['Ожидание записи — шесть недель.', 'Рассмотрение длится шесть дней.'] },
+        { de: 'Sie muss ihre Bewilligung verlängern.', ru: 'Ей нужно продлить своё разрешение.', wrongRu: ['Ей нужно получить новое разрешение.', 'Ей не нужно продлевать разрешение.'] },
+        { de: 'Die Bearbeitung dauert mehrere Monate.', ru: 'Рассмотрение длится несколько месяцев.', wrongRu: ['Рассмотрение длится несколько дней.', 'Рассмотрение уже закончено.'] },
+        { de: 'Lieber zu früh als zu spät.', ru: 'Лучше слишком рано, чем слишком поздно.', wrongRu: ['Лучше поздно, чем никогда.', 'Слишком рано — тоже плохо.'] },
       ],
     },
     {
-      lesson: 1, title: 'Fehlende Unterlagen',
-      de: `Beim Termin prüft die Sachbearbeiterin die Unterlagen. „Ihr Pass ist noch gültig, gut. Aber der Pass von Ihrem Sohn ist abgelaufen.“ Amir ist überrascht. Das hat er nicht gesehen.
+      lesson: 1, title: 'Bei der MA 35',
+      de: `Der Termin bei der MA 35 ist im September. Die Wartezeit im Gang ist lang, aber endlich ruft der Sachbearbeiter Annas Nummer auf.
 
-„Außerdem brauchen wir einen Nachweis über Ihr Einkommen, zum Beispiel Ihren Arbeitsvertrag. Und für jede Person ein biometrisches Passfoto.“
+„Haben Sie alle Unterlagen?“ Anna gibt ihm den Antrag, die Bestätigung von der Uni, den Mietvertrag, einen Nachweis über ihr Geld und ihre Krankenversicherung. Dazu kommt ein Passfoto. „Das Foto muss biometrisch sein“, sagt Herr Gruber. „Ja, das ist es.“
 
-Amir hat nur den Arbeitsvertrag dabei. „Kein Problem“, sagt die Sachbearbeiterin. „Schicken Sie die fehlenden Unterlagen per Post oder E-Mail. Den Pass für Karim beantragen Sie bei Ihrer Botschaft.“`,
-      ru: `На приёме сотрудница проверяет документы. «Ваш паспорт ещё действителен, хорошо. Но паспорт вашего сына просрочен». Амир удивлён. Он этого не заметил.
+Dann schaut er in den Reisepass. „Ihr Pass ist nur noch drei Monate gültig. Er läuft im Dezember ab. Bitte kümmern Sie sich bald um einen neuen Pass.“ Anna seufzt: Das bedeutet einen Termin beim Konsulat.`,
+      ru: `Приём в MA 35 в сентябре. Ждать в коридоре приходится долго, но наконец специалист вызывает номер Анны.
 
-«Кроме того, нам нужно подтверждение вашего дохода, например трудовой договор. И биометрическое фото на каждого человека».
+«У вас есть все документы?» Анна даёт ему заявление, справку из университета, договор аренды, подтверждение денежных средств и медицинскую страховку. К этому — фото на паспорт. «Фото должно быть биометрическим», — говорит господин Грубер. «Да, оно такое».
 
-У Амира с собой только трудовой договор. «Не проблема, — говорит сотрудница. — Пришлите недостающие документы по почте или по электронной почте. Паспорт для Карима оформите в вашем посольстве».`,
-      gloss: { bringen: 'приносить, приводить', sachbearbeiterin: 'сотрудница, ответственный специалист', amirs: 'Амира (чей?)', leylas: 'Лейлы (чей?)', amir: 'Амир (имя)', karim: 'Карим (имя)', prüft: 'проверяет', überrascht: 'удивлён', außerdem: 'кроме того', einkommen: 'доход', arbeitsvertrag: 'трудовой договор', jede: 'каждого', person: 'человек', fehlenden: 'недостающие', botschaft: 'посольство', fehlende: 'недостающие' },
+Потом он смотрит в загранпаспорт. «Ваш паспорт действителен ещё только три месяца. Он истекает в декабре. Пожалуйста, позаботьтесь скорее о новом паспорте». Анна вздыхает: это значит — запись в консульство.`,
+      gloss: { juli: "июль", farbig: "цветной", ma: 'MA — отдел магистрата', termin: 'приём, запись', september: 'сентябрь', gang: 'коридор', lang: 'долгий', aber: 'но', endlich: 'наконец', ruft: '(ruft auf) вызывает', annas: 'Анны', nummer: 'номер', auf: '(aufrufen) вызывать', alle: 'все', anna: 'Анна (имя)', gibt: 'даёт', ihm: 'ему', antrag: 'заявление', bestätigung: 'справка, подтверждение', uni: 'университет', mietvertrag: 'договор аренды', ihr: 'её; ваш', geld: 'деньги', ihre: 'её', krankenversicherung: 'медицинская страховка', dazu: 'к этому', kommt: 'добавляется', foto: 'фото', muss: 'должно', sagt: 'говорит', herr: 'господин', gruber: 'Грубер (фамилия)', dann: 'потом', schaut: 'смотрит', reisepass: 'загранпаспорт', pass: 'паспорт', nur: 'только', noch: 'ещё', drei: 'три', monate: 'месяца', läuft: '(läuft ab) истекает', dezember: 'декабрь', kümmern: '(sich kümmern um) позаботиться о', bald: 'скоро', neuen: 'новом', seufzt: 'вздыхает', bedeutet: 'означает', konsulat: 'консульство' },
       questions: [
-        { q: 'Welcher Pass ist abgelaufen?', ru: 'Чей паспорт просрочен?', options: ['Der Pass von Amirs Sohn', 'Amirs Pass', 'Leylas Pass'], answer: 'Der Pass von Amirs Sohn' },
-        { q: 'Was ist ein Nachweis über das Einkommen?', ru: 'Что подтверждает доход?', options: ['Der Arbeitsvertrag', 'Das Passfoto', 'Die Meldebescheinigung'], answer: 'Der Arbeitsvertrag' },
-        { q: 'Wo beantragt Amir den Pass für Karim?', ru: 'Где Амир оформляет паспорт для Карима?', options: ['Bei der Botschaft', 'Bei der Ausländerbehörde', 'Im Bürgeramt'], answer: 'Bei der Botschaft' },
+        { q: 'Wann ist der Termin bei der MA 35?', ru: 'Когда приём в MA 35?', options: ['Im September', 'Im Juli', 'Im Dezember'], answer: 'Im September' },
+        { q: 'Wie muss das Passfoto sein?', ru: 'Каким должно быть фото?', options: ['Biometrisch', 'Farbig und groß', 'Ganz alt'], answer: 'Biometrisch' },
+        { q: 'Was ist das Problem mit Annas Pass?', ru: 'В чём проблема с паспортом Анны?', options: ['Er läuft bald ab.', 'Er ist schon abgelaufen.', 'Sie hat ihn vergessen.'], answer: 'Er läuft bald ab.' },
       ],
       translate: [
-        { de: 'Ist Ihr Pass noch gültig?', ru: 'Ваш паспорт ещё действителен?', wrongRu: ['Ваш паспорт просрочен?', 'Где ваш паспорт?'] },
-        { de: 'Bringen Sie alle Unterlagen mit.', ru: 'Принесите все документы.', wrongRu: ['Отправьте все документы.', 'Принесите только паспорт.'] },
-        { de: 'Das Foto muss biometrisch sein.', ru: 'Фото должно быть биометрическим.', wrongRu: ['Фото может быть любым.', 'Фото должно быть цветным.'] },
+        { de: 'Haben Sie alle Unterlagen?', ru: 'У вас есть все документы?', wrongRu: ['Вы принесли фото?', 'Где ваши документы?'] },
+        { de: 'Das Foto muss biometrisch sein.', ru: 'Фото должно быть биометрическим.', wrongRu: ['Фото должно быть цветным.', 'Фото не обязательно.'] },
+        { de: 'Ihr Pass ist nur noch drei Monate gültig.', ru: 'Ваш паспорт действителен ещё только три месяца.', wrongRu: ['Ваш паспорт действителен ещё три года.', 'Ваш паспорт уже недействителен.'] },
       ],
     },
   ],

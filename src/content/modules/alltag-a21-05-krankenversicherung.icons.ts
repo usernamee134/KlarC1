@@ -1,2 +1,2 @@
-import { ShieldPlus, Building, ShieldCheck, Scale, Lock, Percent, Coins, CreditCard, Stethoscope, Smile, Baby, Syringe, HeartPulse, BookOpen, CircleAlert } from 'lucide-react';
-export const icons = { ShieldPlus, Building, ShieldCheck, Scale, Lock, Percent, Coins, CreditCard, Stethoscope, Smile, Baby, Syringe, HeartPulse, BookOpen, CircleAlert };
+import { Baby, BadgeCheck, Building2, ClipboardCheck, HeartPulse, Lock, Percent, Scale, ShieldCheck, ShieldPlus, Smile, Stethoscope, Syringe, Wallet } from 'lucide-react';
+export const icons = { Baby, BadgeCheck, Building2, ClipboardCheck, HeartPulse, Lock, Percent, Scale, ShieldCheck, ShieldPlus, Smile, Stethoscope, Syringe, Wallet };

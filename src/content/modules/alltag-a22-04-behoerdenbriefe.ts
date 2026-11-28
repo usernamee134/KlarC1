@@ -30,7 +30,7 @@ Amir geht zur Beratungsstelle. Die Beraterin hilft ihm. Sie schreiben zusammen e
       ru: `Амир открывает почтовый ящик. Письмо из отдела жилищной субсидии! Он читает решение, но почти не понимает канцелярский немецкий. Лейла тоже читает. Потом они понимают: ведомство отклонило заявление на жилищную субсидию.
 Обоснование короткое: не хватает выписки со счёта. Амир злится, ведь он отправил все документы. Внизу письма написано: «Против этого решения вы можете подать возражение в течение месяца».
 Амир идёт в консультационный центр. Консультант ему помогает. Вместе они пишут короткое возражение с номером дела и подписью. Амир ещё раз прикладывает выписку. Он лично относит письмо в ведомство — так оно придёт в срок.`,
-      gloss: { wohngeldstelle: 'отдел жилищной субсидии', innerhalb: 'в течение', monats: '(eines Monats) месяца', amir: 'Амир (имя)', kaum: 'почти не', leyla: 'Лейла (имя)', sauer: 'злой, сердитый; кислый', unten: 'внизу', beraterin: 'консультант (женщина)', kurzen: 'короткий',},
+      gloss: { wohngeld: "жилищная субсидия", wohngeldstelle: 'отдел жилищной субсидии', innerhalb: 'в течение', monats: '(eines Monats) месяца', amir: 'Амир (имя)', kaum: 'почти не', leyla: 'Лейла (имя)', sauer: 'злой, сердитый; кислый', unten: 'внизу', beraterin: 'консультант (женщина)', kurzen: 'короткий',},
       questions: [
         { q: 'Was hat die Behörde gemacht?', ru: 'Что сделало ведомство?', options: ['Sie hat den Antrag abgelehnt', 'Sie hat den Antrag genehmigt', 'Sie hat Geld geschickt'], answer: 'Sie hat den Antrag abgelehnt' },
         { q: 'Was fehlt laut Begründung?', ru: 'Чего не хватает, согласно обоснованию?', options: ['Ein Kontoauszug', 'Ein Reisepass', 'Ein Mietvertrag'], answer: 'Ein Kontoauszug' },
@@ -50,7 +50,7 @@ Am Freitag kommt noch ein Brief, diesmal von der Wohngeldstelle. Leyla öffnet i
       ru: `Три недели спустя Лейла снова получает почту. На этот раз это требование об оплате от поставщика электроэнергии. Она должна заплатить шестьдесят евро и пять евро сбора. Лейла удивлена. Она не получала напоминания об оплате.
 Она звонит в службу поддержки. «Кто отвечает за мой счёт?» — спрашивает она. Сотрудник долго ищет. Потом говорит: «Вы правы. Вы уже заплатили в марте. Требование — ошибка. Вам ничего не нужно платить».
 В пятницу приходит ещё одно письмо, на этот раз из отдела жилищной субсидии. Лейла быстро его открывает. Возражение было успешным! Субсидия одобрена. Амир и Лейла празднуют с тортом.`,
-      gloss: { wohngeldstelle: 'отдел жилищной субсидии', erfolgreich: 'успешный, успешно', leyla: 'Лейла (имя)', diesmal: 'на этот раз', stromanbieter: 'поставщик электроэнергии', überrascht: 'удивлена', märz: 'март', freitag: 'пятница', amir: 'Амир (имя)', kuchen: 'торт, пирог',},
+      gloss: { wohngeld: "жилищная субсидия", jobcenter: "Jobcenter (центр занятости)", wohngeldstelle: 'отдел жилищной субсидии', erfolgreich: 'успешный, успешно', leyla: 'Лейла (имя)', diesmal: 'на этот раз', stromanbieter: 'поставщик электроэнергии', überrascht: 'удивлена', märz: 'март', freitag: 'пятница', amir: 'Амир (имя)', kuchen: 'торт, пирог',},
       questions: [
         { q: 'Von wem kommt die Mahnung?', ru: 'От кого пришло требование об оплате?', options: ['Vom Stromanbieter', 'Vom Jobcenter', 'Vom Vermieter'], answer: 'Vom Stromanbieter' },
         { q: 'Warum muss Leyla nichts zahlen?', ru: 'Почему Лейле не нужно платить?', options: ['Sie hat schon bezahlt', 'Sie hat kein Geld', 'Der Strom ist kostenlos'], answer: 'Sie hat schon bezahlt' },

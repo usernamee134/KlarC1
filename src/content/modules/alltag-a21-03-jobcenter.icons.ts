@@ -1,2 +1,2 @@
-import { Building2, Building, UserMinus, Euro, UserCheck, Send, FileUser, Briefcase, Clock, Clock3, Coins, Banknote, MessagesSquare, GraduationCap, Award } from 'lucide-react';
-export const icons = { Building2, Building, UserMinus, Euro, UserCheck, Send, FileUser, Briefcase, Clock, Clock3, Coins, Banknote, MessagesSquare, GraduationCap, Award };
+import { Award, Banknote, Briefcase, Building2, Clock, Clock3, Coins, FileUser, GraduationCap, HandCoins, MessagesSquare, Send, UserCheck, UserMinus } from 'lucide-react';
+export const icons = { Award, Banknote, Briefcase, Building2, Clock, Clock3, Coins, FileUser, GraduationCap, HandCoins, MessagesSquare, Send, UserCheck, UserMinus };
