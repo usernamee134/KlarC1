@@ -11,7 +11,7 @@ export const module: Module = {
     { id: 'inf-a11-01-heissen', icon: 'MessageCircle', de: 'heißen', pos: 'verb', ru: 'зваться', forms: 'er heißt · hat geheißen', note: 'Ich heiße … — меня зовут …', example: { de: 'Wie heißt du?', ru: 'Как тебя зовут?', cloze: 'heißt' } },
     { id: 'inf-a11-01-name', icon: 'IdCard', de: 'Name', pos: 'noun', article: 'der', plural: 'Namen', ru: 'имя; фамилия', note: 'Vorname — имя, Nachname — фамилия.', example: { de: 'Mein Name ist Kovalenko.', ru: 'Моя фамилия Коваленко.', cloze: 'Name' } },
     { id: 'inf-a11-01-kommen', icon: 'Plane', de: 'kommen', pos: 'verb', ru: 'приходить; (kommen aus) быть родом из', forms: 'er kommt · ist gekommen', note: 'Woher kommst du? — Откуда ты?', example: { de: 'Ich komme aus der Ukraine.', ru: 'Я из Украины.', cloze: 'komme' } },
-    { id: 'inf-a11-01-wohnen', icon: 'House', de: 'wohnen', pos: 'verb', ru: 'жить, проживать', forms: 'er wohnt · hat gewohnt', example: { de: 'Ich wohne in Berlin.', ru: 'Я живу в Берлине.', cloze: 'wohne' } },
+    { id: 'inf-a11-01-wohnen', icon: 'House', de: 'wohnen', pos: 'verb', ru: 'жить, проживать', forms: 'er wohnt · hat gewohnt', example: { de: 'Ich wohne in Wien.', ru: 'Я живу в Вене.', cloze: 'wohne' } },
     { id: 'inf-a11-01-arbeiten', icon: 'Laptop', de: 'arbeiten', pos: 'verb', ru: 'работать', forms: 'er arbeitet · hat gearbeitet', example: { de: 'Ich arbeite bei Datenwerk.', ru: 'Я работаю в «Датенверк».', cloze: 'arbeite' } },
     { id: 'inf-a11-01-sprechen', icon: 'MessagesSquare', de: 'sprechen', pos: 'verb', ru: 'говорить', forms: 'er spricht · hat gesprochen', note: 'du sprichst, er spricht — меняется гласная.', example: { de: 'Sprichst du Englisch?', ru: 'Ты говоришь по-английски?', cloze: 'Sprichst' } },
     { id: 'inf-a11-01-sprache', icon: 'Languages', de: 'Sprache', pos: 'noun', article: 'die', plural: 'Sprachen', ru: 'язык (речь)', example: { de: 'Deutsch ist eine schwere Sprache.', ru: 'Немецкий — трудный язык.', cloze: 'Sprache' } },
@@ -25,19 +25,19 @@ export const module: Module = {
     {
       lesson: 0, title: 'Der erste Tag',
       de: `Heute ist Andrij neu im Büro. Eine Frau kommt: „Guten Morgen! Ich bin Lena. Ich bin die Teamleiterin.“
-„Guten Morgen, Lena! Ich heiße Andrij. Mein Name ist Kovalenko.“ – „Freut mich! Woher kommst du?“ – „Ich komme aus der Ukraine, aus Charkiw. Jetzt wohne ich in Berlin.“`,
+„Guten Morgen, Lena! Ich heiße Andrij. Mein Name ist Kovalenko.“ – „Freut mich! Woher kommst du?“ – „Ich komme aus der Ukraine, aus Charkiw. Jetzt wohne ich in Wien.“`,
       ru: `Сегодня Андрей новенький в офисе. Подходит женщина: «Доброе утро! Я Лена. Я руководитель команды».
-«Доброе утро, Лена! Меня зовут Андрей. Моя фамилия Коваленко». — «Очень приятно! Откуда ты?» — «Я из Украины, из Харькова. Сейчас я живу в Берлине».`,
+«Доброе утро, Лена! Меня зовут Андрей. Моя фамилия Коваленко». — «Очень приятно! Откуда ты?» — «Я из Украины, из Харькова. Сейчас я живу в Вене».`,
       gloss: { kommst: '(ты) приходишь; (woher kommst du) откуда ты', andrij: 'Андрей (имя)', lena: 'Лена (имя)', teamleiterin: 'руководительница команды', kovalenko: 'Коваленко (фамилия)', ukraine: 'Украина', charkiw: 'Харьков', berlin: 'Берлин', kundin: 'клиентка', andrijs: 'Андрея (чей?)', polen: 'Польша', wien: 'Вена',},
       questions: [
         { q: 'Wer ist Lena?', ru: 'Кто такая Лена?', options: ['Die Teamleiterin', 'Eine Kundin', 'Andrijs Schwester'], answer: 'Die Teamleiterin' },
-        { q: 'Woher kommt Andrij?', ru: 'Откуда Андрей?', options: ['Aus der Ukraine', 'Aus Berlin', 'Aus Polen'], answer: 'Aus der Ukraine' },
-        { q: 'Wo wohnt Andrij jetzt?', ru: 'Где сейчас живёт Андрей?', options: ['In Berlin', 'In Charkiw', 'In Wien'], answer: 'In Berlin' },
+        { q: 'Woher kommt Andrij?', ru: 'Откуда Андрей?', options: ['Aus der Ukraine', 'Aus Wien', 'Aus Polen'], answer: 'Aus der Ukraine' },
+        { q: 'Wo wohnt Andrij jetzt?', ru: 'Где сейчас живёт Андрей?', options: ['In Wien', 'In Charkiw', 'In Berlin'], answer: 'In Wien' },
       ],
       translate: [
-        { de: 'Ich heiße Andrij.', ru: 'Меня зовут Андрей.', wrongRu: ['Я Андрей из Берлина.', 'Его зовут Андрей.'] },
+        { de: 'Ich heiße Andrij.', ru: 'Меня зовут Андрей.', wrongRu: ['Я Андрей из Вены.', 'Его зовут Андрей.'] },
         { de: 'Ich komme aus der Ukraine.', ru: 'Я из Украины.', wrongRu: ['Я живу в Украине.', 'Я еду в Украину.'] },
-        { de: 'Ich wohne in Berlin.', ru: 'Я живу в Берлине.', wrongRu: ['Я работаю в Берлине.', 'Я из Берлина.'] },
+        { de: 'Ich wohne in Wien.', ru: 'Я живу в Вене.', wrongRu: ['Я работаю в Вене.', 'Я из Вены.'] },
       ],
     },
     {

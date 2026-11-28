@@ -27,13 +27,13 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Davids Kalender',
-      de: `David ist dreißig und wohnt in Köln. Er hat einen Kalender auf dem Handy. Seine Frau sagt: „Du hast einen Termin beim Zahnarzt. Das Datum ist der zehnte März, um vier Uhr.“ David trägt den Termin sofort ein. Die App zeigt auch den Wochentag: Dienstag.
+      de: `David ist sechzehn und wohnt in Wien. Er hat einen Kalender auf dem Handy. Seine Mutter sagt: „Du hast einen Termin beim Zahnarzt. Das Datum ist der zehnte März, um vier Uhr.“ David trägt den Termin sofort ein. Die App zeigt auch den Wochentag: Dienstag.
 
 Am Montagabend bekommt David eine Erinnerung. Aber am Dienstag um vier hat er Fußball! Das ist genau dieselbe Uhrzeit. David ruft beim Zahnarzt an und verschiebt den Termin auf Freitag. Dann ändert er das Datum im Kalender. Jetzt passt alles.`,
-      ru: `Давиду тридцать, он живёт в Кёльне. У него на телефоне есть календарь. Жена говорит: «Ты записан к зубному врачу. Дата — десятое марта, в четыре часа». Давид сразу вносит запись. Приложение показывает и день недели: вторник.
+      ru: `Давиду шестнадцать, он живёт в Вене. У него на телефоне есть календарь. Мама говорит: «Ты записан к зубному врачу. Дата — десятое марта, в четыре часа». Давид сразу вносит запись. Приложение показывает и день недели: вторник.
 
 В понедельник вечером Давид получает напоминание. Но во вторник в четыре у него футбол! Это ровно то же самое время. Давид звонит зубному врачу и переносит приём на пятницу. Потом он меняет дату в календаре. Теперь всё сходится.`,
-      gloss: { köln: 'Кёльн',
+      gloss: {
         david: 'Давид (имя)', davids: 'Давида (чей?)', sechzehn: 'шестнадцать', wien: 'Вена', handy: 'мобильный телефон', hast: '(ты) имеешь; (einen Termin haben) ты записан',
         beim: 'у (bei dem)', zahnarzt: 'зубной врач', zehnte: 'десятое', märz: 'март', uhr: 'час (о времени); часы', trägt: 'вносит (eintragen)', ein: 'одна; (trägt … ein) приставка от eintragen',
         app: 'приложение', dienstag: 'вторник', montagabend: 'вечер понедельника', fußball: 'футбол', dieselbe: 'та же самая', ruft: 'звонит (anrufen)', an: 'на; (ruft … an) приставка от anrufen',

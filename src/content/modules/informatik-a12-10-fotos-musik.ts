@@ -25,41 +25,41 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Fotos vom Ausflug',
-      de: `Emma und ihre Klasse machen einen Ausflug in den Zoo. Emma knipst viel: Bäume, Affen und die Giraffen. Am Ende machen alle zusammen ein Selfie.
+      de: `Emma und ihre Klasse machen einen Ausflug in den Prater. Emma knipst viel: Bäume, Tiere und das Riesenrad. Am Ende machen alle zusammen ein Selfie.
 
 Am Abend sitzt Emma zu Hause. In der Galerie hat sie jetzt hundert Bilder! Manche Bilder sind zu dunkel. Emma nimmt einen Filter, und die Bilder sind wieder schön.
 
-Dann macht sie ein Album. Es heißt „Zoo“. Emma teilt das Album mit der Klasse. Die Lehrerin schreibt: „Danke, Emma! Die Bilder sind super.“`,
-      ru: `Эмма и её класс едут на экскурсию в зоопарк. Эмма много фотографирует: деревья, обезьян и жирафов. В конце все вместе делают селфи.
+Dann macht sie ein Album. Es heißt „Prater“. Emma teilt das Album mit der Klasse. Die Lehrerin schreibt: „Danke, Emma! Die Bilder sind super.“`,
+      ru: `Эмма и её класс едут на экскурсию в Пратер. Эмма много фотографирует: деревья, животных и колесо обозрения. В конце все вместе делают селфи.
 
 Вечером Эмма сидит дома. В галерее у неё теперь сто фотографий! Некоторые фото слишком тёмные. Эмма берёт фильтр, и фото снова красивые.
 
-Потом она делает альбом. Он называется «Зоопарк». Эмма делится альбомом с классом. Учительница пишет: «Спасибо, Эмма! Фото супер».`,
-      gloss: { zoo: 'зоопарк', affen: 'обезьяны', giraffen: 'жирафы', emma: 'Эмма (имя)', ausflug: 'экскурсия, поездка', prater: 'Пратер (парк в Вене)', tiere: 'животные', riesenrad: 'колесо обозрения', schön: 'красивый', super: 'супер, отлично', kino: 'кино, кинотеатр', manchen: 'некоторыми', manche: 'некоторые', bildern: 'картинками, фото (дат. мн.)', danke: 'спасибо' },
+Потом она делает альбом. Он называется «Пратер». Эмма делится альбомом с классом. Учительница пишет: «Спасибо, Эмма! Фото супер».`,
+      gloss: { emma: 'Эмма (имя)', ausflug: 'экскурсия, поездка', prater: 'Пратер (парк в Вене)', tiere: 'животные', riesenrad: 'колесо обозрения', schön: 'красивый', super: 'супер, отлично', kino: 'кино, кинотеатр', manchen: 'некоторыми', manche: 'некоторые', bildern: 'картинками, фото (дат. мн.)', danke: 'спасибо' },
       questions: [
-        { q: 'Wohin macht die Klasse einen Ausflug?', ru: 'Куда класс едет на экскурсию?', options: ['In den Zoo', 'In die Schule', 'Ins Kino'], answer: 'In den Zoo' },
+        { q: 'Wohin macht die Klasse einen Ausflug?', ru: 'Куда класс едет на экскурсию?', options: ['In den Prater', 'In die Schule', 'Ins Kino'], answer: 'In den Prater' },
         { q: 'Was ist das Problem mit manchen Bildern?', ru: 'Какая проблема с некоторыми фото?', options: ['Sie sind zu dunkel.', 'Sie sind zu klein.', 'Sie sind gelöscht.'], answer: 'Sie sind zu dunkel.' },
         { q: 'Mit wem teilt Emma das Album?', ru: 'С кем Эмма делится альбомом?', options: ['Mit der Klasse', 'Mit ihrer Mutter', 'Mit ihrem Bruder'], answer: 'Mit der Klasse' },
       ],
       translate: [
-        { de: 'Emma knipst die Giraffen.', ru: 'Эмма фотографирует жирафов.', wrongRu: ['Эмма рисует жирафов.', 'Эмма фотографировала жирафов.'] },
+        { de: 'Emma knipst das Riesenrad.', ru: 'Эмма фотографирует колесо обозрения.', wrongRu: ['Эмма рисует колесо обозрения.', 'Эмма фотографировала колесо обозрения.'] },
         { de: 'Manche Bilder sind zu dunkel.', ru: 'Некоторые фото слишком тёмные.', wrongRu: ['Все фото слишком тёмные.', 'Некоторые фото слишком светлые.'] },
         { de: 'Emma teilt das Album mit der Klasse.', ru: 'Эмма делится альбомом с классом.', wrongRu: ['Эмма удаляет альбом класса.', 'Класс делится альбомом с Эммой.'] },
       ],
     },
     {
       lesson: 1, title: 'Musik in der WG',
-      de: `Valentin arbeitet in Leipzig und wohnt mit Pia in einer WG. Valentin hört gern Musik. Er streamt jeden Tag Lieder auf dem Handy.
+      de: `Valentin studiert an der TU Wien und wohnt mit Pia in einer WG. Valentin hört gern Musik. Er streamt jeden Tag Lieder auf dem Handy.
 
-Am Freitag hat Pia Geburtstag. Valentin macht eine Playlist für die Party. Sie hat fünfzig Lieder. Das erste Lied ist von Nena, denn Pia liebt Musik aus den Achtzigern.
+Am Freitag hat Pia Geburtstag. Valentin macht eine Playlist für die Party. Sie hat fünfzig Lieder. Das erste Lied ist von Falco, denn Pia liebt Musik aus Österreich.
 
 Am Abend kommen viele Freunde. Der Lautsprecher ist neu und sehr laut. Um elf klopft die Nachbarin: „Bitte leise! Ich muss morgen früh arbeiten.“ Valentin macht die Musik leise. Die Party geht weiter.`,
-      ru: `Валентин работает в Лейпциге и живёт с Пией в общей квартире. Валентин любит слушать музыку. Каждый день он слушает песни онлайн на телефоне.
+      ru: `Валентин учится в Венском техническом университете и живёт с Пией в общей квартире. Валентин любит слушать музыку. Каждый день он слушает песни онлайн на телефоне.
 
-В пятницу у Пии день рождения. Валентин делает плейлист для вечеринки. В нём пятьдесят песен. Первая песня — Нены, потому что Пия любит музыку восьмидесятых.
+В пятницу у Пии день рождения. Валентин делает плейлист для вечеринки. В нём пятьдесят песен. Первая песня — Фалько, потому что Пия любит музыку из Австрии.
 
 Вечером приходит много друзей. Колонка новая и очень громкая. В одиннадцать стучит соседка: «Потише, пожалуйста! Мне завтра рано на работу». Валентин делает музыку тише. Вечеринка продолжается.`,
-      gloss: { nena: 'Нена (немецкая певица)', achtzigern: '(aus den Achtzigern) из восьмидесятых', leipzig: 'Лейпциг', valentin: 'Валентин (имя)', tu: 'TU — технический университет', wien: 'Вена', pia: 'Пия (имя)', wg: 'WG — общая квартира (Wohngemeinschaft)', freitag: 'пятница', geburtstag: 'день рождения', party: 'вечеринка', fünfzig: 'пятьдесят', falco: 'Фалько (австрийский певец)', liebt: 'любит', österreich: 'Австрия', klopft: 'стучит', nachbarin: 'соседка', früh: 'рано', worauf: 'на чём', fernseher: 'телевизор', fünfzehn: 'пятнадцать', mitfeiern: 'праздновать вместе', weiter: 'дальше (weitergehen — продолжаться)', macht: 'делает' },
+      gloss: { valentin: 'Валентин (имя)', tu: 'TU — технический университет', wien: 'Вена', pia: 'Пия (имя)', wg: 'WG — общая квартира (Wohngemeinschaft)', freitag: 'пятница', geburtstag: 'день рождения', party: 'вечеринка', fünfzig: 'пятьдесят', falco: 'Фалько (австрийский певец)', liebt: 'любит', österreich: 'Австрия', klopft: 'стучит', nachbarin: 'соседка', früh: 'рано', worauf: 'на чём', fernseher: 'телевизор', fünfzehn: 'пятнадцать', mitfeiern: 'праздновать вместе', weiter: 'дальше (weitergehen — продолжаться)', macht: 'делает' },
       questions: [
         { q: 'Worauf streamt Valentin die Lieder?', ru: 'На чём Валентин слушает песни онлайн?', options: ['Auf dem Handy', 'Auf dem Computer', 'Auf dem Fernseher'], answer: 'Auf dem Handy' },
         { q: 'Wie viele Lieder hat die Playlist?', ru: 'Сколько песен в плейлисте?', options: ['Fünfzig', 'Fünfzehn', 'Elf'], answer: 'Fünfzig' },

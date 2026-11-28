@@ -5,7 +5,7 @@ import type { Module } from '../types.ts';
 
 export const module: Module = {
   id: 'informatik-a21-07-datenbanken', sphere: 'informatik', level: 'A2.1',
-  title: 'Datenbanken', subtitle: 'Таблицы, записи, запросы и резервные копии на примере библиотеки.',
+  title: 'Datenbanken', subtitle: 'Таблицы, записи, запросы и резервные копии на примере школьной библиотеки.',
   words: [
     { id: 'inf-a21-07-datenbank', icon: 'Database', imageQuery: 'database server', de: 'Datenbank', pos: 'noun', article: 'die', plural: 'Datenbanken', ru: 'база данных', parts: ['Daten', 'bank'], collocation: { de: 'eine Datenbank anlegen', ru: 'создать базу данных', accept: ['eine Datenbank erstellen'] }, example: { de: 'Alle Bücher sind jetzt in der Datenbank.', ru: 'Все книги теперь в базе данных.', cloze: 'Datenbank' } },
     { id: 'inf-a21-07-tabelle', icon: 'Table', imageQuery: 'spreadsheet', de: 'Tabelle', pos: 'noun', article: 'die', plural: 'Tabellen', ru: 'таблица', collocation: { de: 'eine Tabelle anlegen', ru: 'создать таблицу', accept: ['eine Tabelle erstellen'] }, example: { de: 'Die Tabelle hat Spalten für Titel und Autor.', ru: 'В таблице есть столбцы для названия и автора.', cloze: 'Tabelle' } },
@@ -27,27 +27,36 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Ordnung in der Bibliothek',
-      de: `Felix macht in Bremen eine Ausbildung zum Fachinformatiker. Am Nachmittag hilft er in der Bibliothek seiner Berufsschule. Bis jetzt stehen alle Bücher in einer langen Liste. Die Liste ist nicht übersichtlich, und viele Bücher sind doppelt drin.
+      lesson: 0, title: 'Ordnung in der Schulbibliothek',
+      de: `Felix geht in eine HTL in Wien und hilft am Nachmittag in der Schulbibliothek. Bis jetzt stehen alle Bücher in einer langen Liste. Die Liste ist nicht übersichtlich, und viele Bücher sind doppelt drin.
 
-Deshalb baut Felix eine kleine Datenbank. Sie hat eine Tabelle für die Bücher und eine Tabelle für die Leser. Jedes Buch ist ein Eintrag mit Titel, Autor und Kategorie, zum Beispiel Krimi, Roman oder Informatik.
+Deshalb baut Felix eine kleine Datenbank. Sie hat eine Tabelle für die Bücher und eine Tabelle für die Schüler. Jedes Buch ist ein Eintrag mit Titel, Autor und Kategorie, zum Beispiel Krimi, Roman oder Informatik.
 
 Zwei Tage lang erfasst Felix alle Bücher. Danach zeigt das Programm alle Titel alphabetisch an. Die Bibliothekarin, Frau Novak, ist begeistert: „Endlich finde ich ein Buch in zehn Sekunden!“`,
-      ru: `Феликс учится в Бремене на IT-специалиста по программе профобучения. После обеда он помогает в библиотеке своего профучилища. До сих пор все книги записаны в одном длинном списке. Список неудобный, и многие книги в нём дважды.
+      ru: `Феликс учится в HTL (высшем техническом училище) в Вене и после обеда помогает в школьной библиотеке. До сих пор все книги записаны в одном длинном списке. Список не наглядный, и многие книги в нём повторяются дважды.
 
-Поэтому Феликс создаёт небольшую базу данных. В ней есть таблица для книг и таблица для читателей. Каждая книга — это запись с названием, автором и категорией, например детектив, роман или информатика.
+Поэтому Феликс делает небольшую базу данных. В ней есть таблица для книг и таблица для учеников. Каждая книга — это запись с названием, автором и категорией, например детектив, роман или информатика.
 
-Два дня Феликс вносит все книги. После этого программа показывает все названия по алфавиту. Библиотекарь, госпожа Новак, в восторге: «Наконец-то я нахожу книгу за десять секунд!»`,
-      gloss: { bremen: 'Бремен', fachinformatiker: 'IT-специалист (профессия с Ausbildung)', berufsschule: 'профессиональное училище', drin: 'внутри, там (разг.)', baut: 'строит, делает', leser: 'читатели', roman: 'роман', bibliothekarin: 'библиотекарь (женщина)', felix: 'Феликс (имя)', nachmittag: 'вторая половина дня', bibliothek: 'библиотека', bücher: 'книг', langen: 'длинный', titel: 'заголовок', autor: 'автор', krimi: 'детектив (книга)', informatik: 'информатика', novak: 'Новак (фамилия)', begeistert: 'в восторге', studium: 'учёба (в вузе)', praktikum: 'практика, стажировка', wien: 'Вена', farbe: 'цвет',},
+Два дня Феликс вносит книги. После этого программа показывает все названия по алфавиту. Библиотекарь, госпожа Новак, в восторге: «Наконец-то я нахожу книгу за десять секунд!»`,
+      gloss: {
+        felix: 'Феликс (имя)', htl: 'HTL — высшее техническое училище (Австрия)', wien: 'Вена', hilft: 'помогает', nachmittag: 'время после обеда', schulbibliothek: 'школьная библиотека',
+        bis: 'до (bis jetzt — до сих пор)', stehen: 'стоят, записаны', bücher: 'книги', buch: 'книга', langen: 'длинном', liste: 'список', drin: 'внутри, в нём (разг.)',
+        baut: 'строит, делает', kleine: 'небольшую', schüler: 'ученики, ученики (мн.)', titel: 'название, названия', autor: 'автор', zum: 'к (zum Beispiel — например)', beispiel: 'пример',
+        krimi: 'детектив (книга)', roman: 'роман', informatik: 'информатика', tage: 'дня', lang: 'долго (zwei Tage lang — два дня)',
+        zeigt: 'показывает (anzeigen)', an: '(приставка anzeigen); на, у, к', programm: 'программа', bibliothekarin: 'библиотекарь (женщина)', novak: 'Новак (фамилия)',
+        begeistert: 'в восторге', sekunden: 'секунды', computerraum: 'компьютерный класс', mensa: 'столовая', problem: 'проблема', alten: 'старым', waren: 'были', war: 'была',
+        server: 'сервер', hatte: 'имела', tabellen: 'таблицы', zwei: 'два', eine: 'одна', drei: 'три', kategorie: 'категория', nach: 'по',
+      },
       questions: [
-        { q: 'Was macht Felix in Bremen?', ru: 'Чем Феликс занимается в Бремене?', options: ['Eine Ausbildung zum Fachinformatiker', 'Ein Studium', 'Ein Praktikum in Wien'], answer: 'Eine Ausbildung zum Fachinformatiker' },
-        { q: 'Was ist das Problem mit der Liste?', ru: 'Какая проблема со списком?', options: ['Sie ist nicht übersichtlich.', 'Sie ist zu kurz.', 'Sie ist verloren.'], answer: 'Sie ist nicht übersichtlich.' },
-        { q: 'Wie zeigt das Programm die Titel an?', ru: 'Как программа показывает названия?', options: ['Alphabetisch', 'Nach Farbe', 'Zufällig'], answer: 'Alphabetisch' },
+        { q: 'Wo hilft Felix am Nachmittag?', ru: 'Где Феликс помогает после обеда?', options: ['In der Schulbibliothek', 'Im Computerraum', 'In der Mensa'], answer: 'In der Schulbibliothek' },
+        { q: 'Was war das Problem mit der alten Liste?', ru: 'В чём была проблема со старым списком?', options: ['Viele Bücher waren doppelt drin.', 'Die Liste war auf dem Server.', 'Die Liste hatte keine Titel.'], answer: 'Viele Bücher waren doppelt drin.' },
+        { q: 'Wie viele Tabellen hat die Datenbank?', ru: 'Сколько таблиц в базе данных?', options: ['Zwei', 'Eine', 'Drei'], answer: 'Zwei' },
+        { q: 'Wie zeigt das Programm die Titel an?', ru: 'Как программа показывает названия?', options: ['Alphabetisch', 'Nach Kategorie', 'Nach Autor'], answer: 'Alphabetisch' },
       ],
       translate: [
-        { de: 'Die Liste ist nicht übersichtlich.', ru: 'Список неудобный.', wrongRu: ['Список очень удобный.', 'Список пустой.'] },
-        { de: 'Jedes Buch ist ein Eintrag.', ru: 'Каждая книга — это запись.', wrongRu: ['Каждая книга — это таблица.', 'Каждая книга — это категория.'] },
-        { de: 'Das Programm sortiert die Titel alphabetisch.', ru: 'Программа сортирует названия по алфавиту.', wrongRu: ['Программа удаляет названия.', 'Программа сортирует названия по дате.'] },
+        { de: 'Jedes Buch ist ein Eintrag in der Tabelle.', ru: 'Каждая книга — это запись в таблице.', wrongRu: ['Каждый ученик — это запись в таблице.', 'Каждая книга — это категория в таблице.'] },
+        { de: 'Felix erfasst die Bücher.', ru: 'Феликс вносит книги в базу.', wrongRu: ['Феликс удаляет книги из базы.', 'Феликс читает книги.'] },
+        { de: 'Die Liste ist nicht übersichtlich.', ru: 'Список не наглядный.', wrongRu: ['Список наглядный.', 'Таблица не наглядная.'] },
       ],
     },
     {

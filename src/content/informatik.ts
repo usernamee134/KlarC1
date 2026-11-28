@@ -28,7 +28,7 @@ export const informatikA12: Module = {
 
 export const informatikA2: Module = {
   id: 'informatik-a2-software', sphere: 'informatik', level: 'A2.1',
-  title: 'Software und Netzwerke', subtitle: 'Установить, обновить, найти ошибку: язык IT-поддержки и первых рабочих задач.',
+  title: 'Software und Netzwerke', subtitle: 'Установить, обновить, найти ошибку: язык IT-поддержки и первых курсов.',
   readings: informatikA21Readings,
   words: [
     { id: 'inf-a2-netzwerk', icon: 'Network', imageQuery: 'network switch ethernet cables', de: 'Netzwerk', pos: 'noun', article: 'das', plural: 'Netzwerke', ru: 'сеть', parts: ['Netz', 'werk'], collocation: { de: 'sich mit dem Netzwerk verbinden', ru: 'подключиться к сети' }, example: { de: 'Alle Computer im Büro sind im Netzwerk.', ru: 'Все компьютеры в офисе в сети.', cloze: 'Netzwerk' } },

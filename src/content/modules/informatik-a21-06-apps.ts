@@ -8,7 +8,7 @@ export const module: Module = {
   title: 'Apps entwickeln', subtitle: 'От идеи и эскиза до первой версии в магазине приложений.',
   words: [
     { id: 'inf-a21-06-entwickler', icon: 'Laptop', imageQuery: 'software developer at computer', de: 'Entwickler', pos: 'noun', article: 'der', plural: 'Entwickler', ru: 'разработчик', note: 'Женский род: die Entwicklerin, мн. ч. die Entwicklerinnen.', example: { de: 'Der Entwickler arbeitet an einer neuen App.', ru: 'Разработчик работает над новым приложением.', cloze: 'Entwickler' } },
-    { id: 'inf-a21-06-zielgruppe', icon: 'Users', imageQuery: 'audience', de: 'Zielgruppe', pos: 'noun', article: 'die', plural: 'Zielgruppen', ru: 'целевая аудитория', parts: ['Ziel', 'gruppe'], collocation: { de: 'die Zielgruppe kennen', ru: 'знать целевую аудиторию' }, example: { de: 'Unsere Zielgruppe sind Pflegekräfte in Berlin.', ru: 'Наша целевая аудитория — медсёстры и медбратья в Берлине.', cloze: 'Zielgruppe' } },
+    { id: 'inf-a21-06-zielgruppe', icon: 'Users', imageQuery: 'audience', de: 'Zielgruppe', pos: 'noun', article: 'die', plural: 'Zielgruppen', ru: 'целевая аудитория', parts: ['Ziel', 'gruppe'], collocation: { de: 'die Zielgruppe kennen', ru: 'знать целевую аудиторию' }, example: { de: 'Unsere Zielgruppe sind Studierende in Wien.', ru: 'Наша целевая аудитория — студенты в Вене.', cloze: 'Zielgruppe' } },
     { id: 'inf-a21-06-funktion', icon: 'Puzzle', de: 'Funktion', pos: 'noun', article: 'die', plural: 'Funktionen', ru: 'функция (возможность программы)', collocation: { de: 'eine neue Funktion', ru: 'новая функция' }, example: { de: 'Die App hat nur wenige Funktionen.', ru: 'У приложения всего несколько функций.', cloze: 'Funktionen' } },
     { id: 'inf-a21-06-gestalten', icon: 'Palette', de: 'gestalten', pos: 'verb', ru: 'оформлять, создавать дизайн', forms: 'er gestaltet · hat gestaltet', note: '+ Akk; приставка ge- здесь часть корня, в Perfekt второго ge- нет.', collocation: { de: 'eine Seite gestalten', ru: 'оформить страницу', accept: ['die Seite gestalten'] }, example: { de: 'Clara gestaltet die Farben und die Schrift.', ru: 'Клара оформляет цвета и шрифт.', cloze: 'gestaltet' } },
     { id: 'inf-a21-06-skizze', icon: 'PencilRuler', imageQuery: 'app wireframe sketch on paper', de: 'Skizze', pos: 'noun', article: 'die', plural: 'Skizzen', ru: 'эскиз, набросок', collocation: { de: 'eine Skizze zeichnen', ru: 'нарисовать эскиз', accept: ['eine Skizze machen'] }, example: { de: 'Er zeichnet eine Skizze auf Papier.', ru: 'Он рисует эскиз на бумаге.', cloze: 'Skizze' } },
@@ -27,27 +27,36 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Eine App für die Kantine',
-      de: `Amir macht im Sommer ein Praktikum bei einer kleinen Firma in Hamburg. Das Team dort baut Apps, und Amir arbeitet mit Clara zusammen. Sie ist Entwicklerin, und Amir möchte später auch Entwickler werden. Ihr neues Projekt ist eine App für eine große Kantine: Die Mitarbeiter sollen sehen, welches Essen es heute gibt.
+      lesson: 0, title: 'Eine App für die Mensa',
+      de: `Amir macht im Sommer ein Praktikum bei einer kleinen Firma in Wien. Das Team dort baut Apps, und Amir arbeitet mit Clara zusammen. Sie ist Entwicklerin, und Amir möchte später auch Entwickler werden. Ihr neues Projekt ist eine App für die Mensa: Studierende sollen sehen, welches Essen es heute gibt.
 
-Zuerst sprechen sie über die Zielgruppe. Clara sagt: „Unsere Nutzer haben in der Mittagspause wenig Zeit. Die App muss benutzerfreundlich sein.“ Deshalb bekommt die App nur drei Funktionen.
+Zuerst sprechen sie über die Zielgruppe. Clara sagt: „Unsere Nutzer haben wenig Zeit. Die App muss benutzerfreundlich sein.“ Deshalb bekommt die App nur drei Funktionen.
 
-Amir zeichnet eine Skizze auf Papier. Danach gestalten sie zusammen das Layout und einen einfachen Prototyp am Computer. Am Freitag testen fünf Mitarbeiter der Kantine den Prototyp. Ihre Rückmeldung ist positiv, nur die Schrift ist zu klein.`,
-      ru: `Летом Амир проходит практику в небольшой фирме в Гамбурге. Команда там делает приложения, и Амир работает вместе с Кларой. Она разработчица, и Амир тоже хочет потом стать разработчиком. Их новый проект — приложение для большой столовой: сотрудники должны видеть, какая сегодня еда.
+Amir zeichnet eine Skizze auf Papier. Danach gestalten sie zusammen das Layout und einen einfachen Prototyp am Computer. Am Freitag testen fünf Studierende den Prototyp. Ihre Rückmeldung ist positiv, nur die Schrift ist zu klein.`,
+      ru: `Летом Амир проходит практику в небольшой фирме в Вене. Команда там делает приложения, и Амир работает вместе с Кларой. Она разработчица, и Амир тоже хочет потом стать разработчиком. Их новый проект — приложение для студенческой столовой: студенты должны видеть, какая еда сегодня есть.
 
-Сначала они говорят о целевой группе. Клара говорит: «У наших пользователей в обеденный перерыв мало времени. Приложение должно быть удобным». Поэтому у приложения будет только три функции.
+Сначала они говорят о целевой аудитории. Клара говорит: «У наших пользователей мало времени. Приложение должно быть удобным». Поэтому у приложения будет только три функции.
 
-Амир рисует эскиз на бумаге. Потом они вместе создают макет и простой прототип на компьютере. В пятницу пятеро сотрудников столовой тестируют прототип. Отзыв положительный, только шрифт слишком мелкий.`,
-      gloss: { baut: 'строит, делает', entwicklerin: 'разработчица', kantine: 'столовая (на работе)', mittagspause: 'обеденный перерыв', budget: 'бюджет', amir: 'Амир (имя)', sommer: 'лето', praktikum: 'практика, стажировка', kleinen: 'маленьких', hamburg: 'Гамбург', clara: 'Клара (имя)', nutzer: 'пользователи; пользователь', papier: 'бумага', einfachen: 'простой', freitag: 'пятница', farben: 'цвета',},
+Амир рисует эскиз на бумаге. После этого они вместе разрабатывают макет и простой прототип на компьютере. В пятницу пять студентов тестируют прототип. Их отзыв положительный, только шрифт слишком мелкий.`,
+      gloss: {
+        amir: 'Амир (имя)', amirs: 'Амира (чей?)', clara: 'Клара (имя)', sommer: 'лето', praktikum: 'практика, стажировка', kleinen: 'небольшой', firma: 'фирма', wien: 'Вена',
+        team: 'команда', baut: 'строит, делает', apps: 'приложения', app: 'приложение', entwicklerin: 'разработчица', werden: 'стать', projekt: 'проект', mensa: 'студенческая столовая',
+        studierende: 'студенты', studierenden: 'студентов', sollen: 'должны', welches: 'какое', essen: 'еда', sprechen: 'говорят', unsere: 'наши', nutzer: 'пользователи', haben: 'имеют (у них есть)',
+        bekommt: 'получает (здесь: у неё будет)', drei: 'три', zeichnet: 'рисует', papier: 'бумага', einfachen: 'простой', computer: 'компьютер', freitag: 'пятница',
+        testen: 'тестируют', positiv: 'положительный', rückmeldung: 'отзыв, обратная связь', schrift: 'шрифт', klein: 'мелкий, маленький', soll: 'должна', zeigen: 'показывать',
+        lernräume: 'учебные помещения', freie: 'свободные', noten: 'оценки', geld: 'деньги', programmieren: 'программировать', tabelle: 'таблица',
+        langsam: 'медленный', farben: 'цвета', hell: 'светлые', waren: 'были', war: 'был(а)', gezeichnet: 'нарисовал', prototyp: 'прототип',
+      },
       questions: [
-        { q: 'Wo macht Amir ein Praktikum?', ru: 'Где Амир проходит практику?', options: ['Bei einer Firma in Hamburg', 'An einer Schule', 'In einer Kantine'], answer: 'Bei einer Firma in Hamburg' },
-        { q: 'Warum bekommt die App nur drei Funktionen?', ru: 'Почему у приложения только три функции?', options: ['Die Nutzer haben wenig Zeit.', 'Clara hat keine Zeit.', 'Das Budget ist klein.'], answer: 'Die Nutzer haben wenig Zeit.' },
-        { q: 'Was ist das Problem beim Prototyp?', ru: 'Какая проблема у прототипа?', options: ['Die Schrift ist zu klein.', 'Die App ist zu langsam.', 'Die Farben sind schlecht.'], answer: 'Die Schrift ist zu klein.' },
+        { q: 'Was soll die App zeigen?', ru: 'Что должно показывать приложение?', options: ['Das Essen in der Mensa', 'Freie Lernräume an der Uni', 'Die Noten der Studierenden'], answer: 'Das Essen in der Mensa' },
+        { q: 'Warum bekommt die App nur drei Funktionen?', ru: 'Почему у приложения будет только три функции?', options: ['Die Nutzer haben wenig Zeit.', 'Das Team hat wenig Geld.', 'Amir kann nicht programmieren.'], answer: 'Die Nutzer haben wenig Zeit.' },
+        { q: 'Was hat Amir auf Papier gezeichnet?', ru: 'Что Амир нарисовал на бумаге?', options: ['Eine Skizze', 'Einen Prototyp', 'Eine Tabelle'], answer: 'Eine Skizze' },
+        { q: 'Was war das Problem beim Prototyp?', ru: 'В чём была проблема с прототипом?', options: ['Die Schrift war zu klein.', 'Die App war zu langsam.', 'Die Farben waren zu hell.'], answer: 'Die Schrift war zu klein.' },
       ],
       translate: [
-        { de: 'Die App muss benutzerfreundlich sein.', ru: 'Приложение должно быть удобным.', wrongRu: ['Приложение должно быть дешёвым.', 'Приложение должно быть сложным.'] },
-        { de: 'Wer ist unsere Zielgruppe?', ru: 'Кто наша целевая группа?', wrongRu: ['Где наш офис?', 'Что делает наша команда?'] },
-        { de: 'Die Rückmeldung ist positiv.', ru: 'Отзыв положительный.', wrongRu: ['Отзыв отрицательный.', 'Отзыва ещё нет.'] },
+        { de: 'Die App muss benutzerfreundlich sein.', ru: 'Приложение должно быть удобным для пользователя.', wrongRu: ['Приложение не должно быть удобным для пользователя.', 'Приложение может быть удобным для пользователя.'] },
+        { de: 'Wir gestalten einen einfachen Prototyp.', ru: 'Мы делаем дизайн простого прототипа.', wrongRu: ['Мы тестируем простой прототип.', 'Они делают дизайн простого прототипа.'] },
+        { de: 'Die Rückmeldung der Studierenden ist positiv.', ru: 'Отзыв студентов положительный.', wrongRu: ['Отзыв студентов отрицательный.', 'Отзыв преподавателей положительный.'] },
       ],
     },
     {

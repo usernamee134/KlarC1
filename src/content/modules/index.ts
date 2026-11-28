@@ -104,7 +104,7 @@ import { module as m100 } from './informatik-a21-06-apps.ts';
 import { module as m101 } from './informatik-a21-07-datenbanken.ts';
 import { module as m102 } from './informatik-a21-08-team.ts';
 import { module as m103 } from './informatik-a21-09-cloud.ts';
-import { module as m104 } from './informatik-a21-10-jobsuche.ts';
+import { module as m104 } from './informatik-a21-10-studium.ts';
 import { module as m105 } from './informatik-a22-02-datenstrukturen.ts';
 import { module as m106 } from './informatik-a22-03-objektorientierung.ts';
 import { module as m107 } from './informatik-a22-04-versionsverwaltung.ts';

@@ -4,7 +4,7 @@ import type { Module } from './types.ts';
 
 export const informatikA22: Module = {
   id: 'informatik-a22-code', sphere: 'informatik', level: 'A2.2',
-  title: 'Programmieren lernen', subtitle: 'Цикл, условие, тип данных, тесты: язык первой рабочей задачи по программированию.',
+  title: 'Programmieren lernen', subtitle: 'Цикл, условие, тип данных, тесты: язык первой лабораторной по программированию.',
   words: [
     { id: 'inf-a22-schleife', icon: 'Repeat', imageQuery: 'ribbon loop', de: 'Schleife', pos: 'noun', article: 'die', plural: 'Schleifen', ru: 'цикл (в программе); петля', collocation: { de: 'eine Schleife schreiben', ru: 'написать цикл', accept: ['die Schleife schreiben'] }, example: { de: 'Die Schleife läuft durch alle Elemente der Liste.', ru: 'Цикл проходит по всем элементам списка.', cloze: 'Schleife' } },
     { id: 'inf-a22-bedingung', icon: 'Split', de: 'Bedingung', pos: 'noun', article: 'die', plural: 'Bedingungen', ru: 'условие', collocation: { de: 'die Bedingung prüfen', ru: 'проверить условие', accept: ['eine Bedingung prüfen'] }, example: { de: 'Wenn die Bedingung wahr ist, läuft die Schleife weiter.', ru: 'Если условие истинно, цикл продолжается.', cloze: 'Bedingung' } },
@@ -26,27 +26,34 @@ export const informatikA22: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Die erste Aufgabe im Job',
-      de: `Andrij arbeitet seit zwei Wochen als Junior-Entwickler in Berlin. Diese Woche musste er sein erstes Programm für die Firma schreiben. Die Aufgabe war ein einfacher Algorithmus: Das Programm soll die größte Bestellung in einer Liste finden.
+      lesson: 0, title: 'Das erste Programm',
+      de: `Lena studiert im ersten Semester Informatik an der TU Wien. Diese Woche musste sie ihr erstes Programm in Python schreiben. Die Aufgabe war ein einfacher Algorithmus: Das Programm soll die größte Zahl in einer Liste finden.
 
-Zuerst hat Andrij eine Schleife geschrieben. Die Schleife geht durch alle Werte der Liste. In der Schleife steht eine Bedingung: Wenn ein Wert größer als das Maximum ist, wird er das neue Maximum.
+Zuerst hat Lena eine Schleife geschrieben. Die Schleife geht durch alle Werte der Liste. In der Schleife steht eine Bedingung: Wenn ein Wert größer als das Maximum ist, wird er das neue Maximum.
 
-Dann hat er im Terminal einen Befehl eingegeben und das Programm ausgeführt. Aber es gab einen Fehler, weil eine Zahl in der Liste als Text gespeichert war. Sein Kollege Paul hat den Quellcode gelesen und gesagt: „Der Datentyp ist falsch. Du musst den Text zuerst in eine Zahl umwandeln.“`,
-      ru: `Андрей уже две недели работает младшим разработчиком в Берлине. На этой неделе он должен был написать свою первую программу для фирмы. Задание было простым алгоритмом: программа должна найти самый крупный заказ в списке.
+Dann hat sie im Terminal einen Befehl eingegeben und das Programm ausgeführt. Aber es gab einen Fehler, weil eine Zahl in der Liste als Text gespeichert war. Ihr Tutor Paul hat den Quellcode gelesen und gesagt: „Der Datentyp ist falsch. Du musst den Text zuerst in eine Zahl umwandeln.“`,
+      ru: `Лена учится на первом семестре информатики в Венском техническом университете. На этой неделе ей нужно было написать свою первую программу на Python. Задание было простым алгоритмом: программа должна найти самое большое число в списке.
 
-Сначала Андрей написал цикл. Цикл проходит по всем значениям списка. В цикле есть условие: если значение больше максимума, оно становится новым максимумом.
+Сначала Лена написала цикл. Цикл проходит по всем значениям списка. В цикле стоит условие: если значение больше максимума, оно становится новым максимумом.
 
-Потом он ввёл команду в терминале и запустил программу. Но возникла ошибка, потому что одно число в списке было сохранено как текст. Его коллега Пауль прочитал исходный код и сказал: «Тип данных неправильный. Сначала нужно превратить текст в число».`,
-      gloss: { umwandeln: 'превратить, преобразовать', ältesten: 'самого старого', kleinsten: 'самую маленькую', andrij: 'Андрей (имя)', 'junior-entwickler': 'младший разработчик (junior)', berlin: 'Берлин', musste: 'пришлось, должен был', einfacher: 'простой', größte: 'наибольшую', bestellung: 'заказ', größer: 'больше', paul: 'Пауль (имя)',},
+Потом она ввела команду в терминале и запустила программу. Но возникла ошибка, потому что одно число в списке было сохранено как текст. Её тьютор Пауль прочитал исходный код и сказал: «Тип данных неправильный. Сначала тебе нужно преобразовать текст в число».`,
+      gloss: {
+        lena: 'Лена (имя)', lenas: 'Лены (чей?)', paul: 'Пауль (имя)', semester: 'семестр', informatik: 'информатика', tu: 'TU — технический университет', wien: 'Вена',
+        musste: 'должна была, пришлось', python: 'Python (язык программирования)', größte: 'самое большое', liste: 'список', geschrieben: 'написала',
+        geht: 'идёт, проходит', größer: 'больше', maximum: 'максимум', wird: 'становится', neue: 'новым', terminal: 'терминал',
+        eingegeben: 'ввела', gab: 'было, возникло (es gab — было)', text: 'текст', gespeichert: 'сохранено', tutor: 'тьютор, ассистент на практике',
+        gelesen: 'прочитал', umwandeln: 'преобразовать', kleinste: 'самое маленькое', professor: 'профессор', selbst: 'сам(а)', einfacher: 'простой',
+      },
       questions: [
-        { q: 'Was soll das Programm finden?', ru: 'Что должна найти программа?', options: ['Die größte Bestellung', 'Den ältesten Kunden', 'Den kleinsten Fehler'], answer: 'Die größte Bestellung' },
-        { q: 'Was steht in der Schleife?', ru: 'Что есть в цикле?', options: ['Eine Bedingung', 'Ein Bild', 'Eine E-Mail'], answer: 'Eine Bedingung' },
-        { q: 'Warum gab es einen Fehler?', ru: 'Почему возникла ошибка?', options: ['Eine Zahl war als Text gespeichert.', 'Das Terminal war kaputt.', 'Die Liste war leer.'], answer: 'Eine Zahl war als Text gespeichert.' },
+        { q: 'Was soll Lenas Programm finden?', ru: 'Что должна найти программа Лены?', options: ['Die größte Zahl in einer Liste', 'Die kleinste Zahl in einer Liste', 'Einen Fehler im Quellcode'], answer: 'Die größte Zahl in einer Liste' },
+        { q: 'Was steht in der Schleife?', ru: 'Что стоит в цикле?', options: ['Eine Bedingung', 'Ein Befehl für das Terminal', 'Eine neue Liste'], answer: 'Eine Bedingung' },
+        { q: 'Warum gab es einen Fehler?', ru: 'Почему возникла ошибка?', options: ['Eine Zahl war als Text gespeichert.', 'Die Schleife war zu lang.', 'Lena hat das Programm nicht ausgeführt.'], answer: 'Eine Zahl war als Text gespeichert.' },
+        { q: 'Wer hat den Quellcode gelesen?', ru: 'Кто прочитал исходный код?', options: ['Paul, der Tutor', 'Lenas Professor', 'Lena selbst'], answer: 'Paul, der Tutor' },
       ],
       translate: [
-        { de: 'Die Schleife geht durch alle Werte.', ru: 'Цикл проходит по всем значениям.', wrongRu: ['Цикл пропускает все значения.', 'Условие проверяет все файлы.'] },
-        { de: 'Der Datentyp ist falsch.', ru: 'Тип данных неправильный.', wrongRu: ['Тип данных правильный.', 'Команда неправильная.'] },
-        { de: 'Ich führe das Programm im Terminal aus.', ru: 'Я запускаю программу в терминале.', wrongRu: ['Я удаляю программу в терминале.', 'Я пишу программу на бумаге.'] },
+        { de: 'Die Schleife geht durch alle Werte.', ru: 'Цикл проходит по всем значениям.', wrongRu: ['Цикл проходит по некоторым значениям.', 'Условие проходит по всем значениям.'] },
+        { de: 'Sie hat das Programm ausgeführt.', ru: 'Она запустила программу.', wrongRu: ['Она написала программу.', 'Он запустил программу.', 'Она удалила программу.'] },
+        { de: 'Der Datentyp ist falsch.', ru: 'Тип данных неправильный.', wrongRu: ['Тип данных правильный.', 'Значение неправильное.'] },
       ],
     },
     {

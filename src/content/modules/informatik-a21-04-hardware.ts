@@ -27,17 +27,17 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Wir bauen einen Computer',
-      de: `Emre spielt gern am Computer, aber sein alter PC ist zu langsam. Sein Freund Lukas ist Systemadministrator und schlägt vor: „Wir bauen zusammen einen neuen Computer!“
+      de: `Emre spielt gern am Computer, aber sein alter PC ist zu langsam. Sein Freund Lukas studiert Technische Informatik und schlägt vor: „Wir bauen zusammen einen neuen Computer!“
 
 Am Samstag bestellen sie die Teile. Zuerst montieren sie den Prozessor und den Arbeitsspeicher auf der Hauptplatine. Dann setzen sie die Hauptplatine in das Gehäuse. Die Grafikkarte ist das teuerste Teil, weil Emre moderne Spiele spielen will.
 
 Zum Schluss schließen sie das Netzteil an alle Teile an. Emre drückt den Knopf, aber nichts passiert. Lukas sucht den Fehler und lacht: „Der Schalter am Netzteil ist aus!“ Endlich drehen sich die Lüfter, und die Hardware funktioniert.`,
-      ru: `Эмре любит играть на компьютере, но его старый ПК слишком медленный. Его друг Лукас — системный администратор, и он предлагает: «Давай вместе соберём новый компьютер!»
+      ru: `Эмре любит играть на компьютере, но его старый ПК слишком медленный. Его друг Лукас изучает техническую информатику и предлагает: «Давай вместе соберём новый компьютер!»
 
 В субботу они заказывают детали. Сначала они устанавливают процессор и оперативную память на материнскую плату. Потом ставят материнскую плату в корпус. Видеокарта — самая дорогая деталь, потому что Эмре хочет играть в современные игры.
 
 Под конец они подключают блок питания ко всем деталям. Эмре нажимает кнопку, но ничего не происходит. Лукас ищет ошибку и смеётся: «Выключатель на блоке питания выключен!» Наконец вентиляторы крутятся, и железо работает.`,
-      gloss: { systemadministrator: 'системный администратор', arbeit: 'работа',
+      gloss: {
         emre: 'Эмре (имя)', emres: 'Эмре (чей?)', lukas: 'Лукас (имя)', alter: 'старый', pc: 'ПК, персональный компьютер', technische: 'техническую', informatik: 'информатика',
         schlägt: 'предлагает (vorschlagen)', vor: '(vorschlagen) приставка; перед', bauen: 'строим, собираем', samstag: 'суббота', bestellen: 'заказывают', teile: 'детали', teil: 'деталь, часть',
         montieren: 'устанавливают, монтируют', setzen: 'ставят', teuerste: 'самая дорогая', moderne: 'современные', spiele: 'игры', schluss: 'конец (zum Schluss — под конец)',
@@ -45,7 +45,7 @@ Zum Schluss schließen sie das Netzteil an alle Teile an. Emre drückt den Knopf
         teure: 'дорогую', videos: 'видео', schneiden: 'монтировать (видео)', uni: 'университет',
       },
       questions: [
-        { q: 'Warum wollen Emre und Lukas einen neuen Computer bauen?', ru: 'Почему Эмре и Лукас хотят собрать новый компьютер?', options: ['Weil Emres alter PC zu langsam ist.', 'Weil Lukas einen PC für die Arbeit braucht.', 'Weil Emres Computer kaputt ist.'], answer: 'Weil Emres alter PC zu langsam ist.' },
+        { q: 'Warum wollen Emre und Lukas einen neuen Computer bauen?', ru: 'Почему Эмре и Лукас хотят собрать новый компьютер?', options: ['Weil Emres alter PC zu langsam ist.', 'Weil Lukas einen PC für die Uni braucht.', 'Weil Emres Computer kaputt ist.'], answer: 'Weil Emres alter PC zu langsam ist.' },
         { q: 'Was montieren sie zuerst auf der Hauptplatine?', ru: 'Что они сначала устанавливают на материнскую плату?', options: ['Den Prozessor und den Arbeitsspeicher', 'Die Grafikkarte und das Netzteil', 'Den Lüfter und das Gehäuse'], answer: 'Den Prozessor und den Arbeitsspeicher' },
         { q: 'Warum kaufen sie eine teure Grafikkarte?', ru: 'Почему они покупают дорогую видеокарту?', options: ['Weil Emre moderne Spiele spielen will.', 'Weil Lukas Videos schneiden will.', 'Weil der Prozessor zu schwach ist.'], answer: 'Weil Emre moderne Spiele spielen will.' },
         { q: 'Warum funktioniert der Computer zuerst nicht?', ru: 'Почему компьютер сначала не работает?', options: ['Der Schalter am Netzteil ist aus.', 'Der Lüfter ist kaputt.', 'Die Grafikkarte fehlt.'], answer: 'Der Schalter am Netzteil ist aus.' },
@@ -57,18 +57,18 @@ Zum Schluss schließen sie das Netzteil an alle Teile an. Emre drückt den Knopf
       ],
     },
     {
-      lesson: 1, title: 'Ein Laptop für die Arbeit',
-      de: `Emres Schwester Derya beginnt im Herbst eine neue Stelle als Beraterin. Sie braucht ein neues Gerät, das sie jeden Tag ins Büro und zu Kunden mitnehmen kann. Emre will ihr einen Gaming-Laptop empfehlen, aber Derya sagt: „Ich brauche keine riesige Leistung. Die Akkulaufzeit ist mir viel wichtiger.“
+      lesson: 1, title: 'Ein Laptop für das Studium',
+      de: `Emres Schwester Derya beginnt im Herbst ihr Studium an der TU Wien. Sie braucht ein neues Gerät, das sie jeden Tag in die Uni mitnehmen kann. Emre will ihr einen Gaming-Laptop empfehlen, aber Derya sagt: „Ich brauche keine riesige Leistung. Die Akkulaufzeit ist mir viel wichtiger.“
 
 Im Geschäft vergleichen sie drei Laptops. Der erste ist sehr leistungsstark, aber schwer. Der zweite hat zu wenige Anschlüsse, und man kann keinen Monitor anschließen. Der dritte ist leicht, hält zehn Stunden und hat genug Anschlüsse.
 
 Derya nimmt den dritten. Der Verkäufer erklärt, dass man den Arbeitsspeicher später aufrüsten kann. „Super“, sagt Derya, „dann kann ich diese Komponente in zwei Jahren einfach tauschen.“`,
-      ru: `Сестра Эмре Дерья осенью выходит на новую работу консультантом. Ей нужно новое устройство, которое она сможет каждый день брать с собой в офис и к клиентам. Эмре хочет посоветовать ей игровой ноутбук, но Дерья говорит: «Мне не нужна огромная производительность. Время работы от батареи для меня гораздо важнее».
+      ru: `Сестра Эмре Дерья осенью начинает учёбу в Венском техническом университете. Ей нужно новое устройство, которое она сможет каждый день брать с собой в университет. Эмре хочет посоветовать ей игровой ноутбук, но Дерья говорит: «Мне не нужна огромная производительность. Время работы от батареи для меня гораздо важнее».
 
 В магазине они сравнивают три ноутбука. Первый очень мощный, но тяжёлый. У второго слишком мало разъёмов, и к нему нельзя подключить монитор. Третий лёгкий, держит заряд десять часов и имеет достаточно разъёмов.
 
 Дерья берёт третий. Продавец объясняет, что оперативную память можно будет потом расширить. «Супер, — говорит Дерья, — тогда через два года я просто заменю этот компонент».`,
-      gloss: { beraterin: 'консультант (женщина)', büro: 'офис',
+      gloss: {
         emre: 'Эмре (имя)',
         emres: 'Эмре (чей?)', derya: 'Дерья (имя)', herbst: 'осень (im Herbst — осенью)', studium: 'учёба в вузе', tu: 'TU — Технический университет', wien: 'Вена',
         das: 'которое; артикль ср. р.; это', mitnehmen: 'брать с собой', 'gaming-laptop': 'игровой ноутбук', empfehlen: 'посоветовать, порекомендовать', riesige: 'огромная',

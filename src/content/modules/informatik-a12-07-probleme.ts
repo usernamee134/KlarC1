@@ -27,16 +27,16 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Der Computer hängt',
-      de: `Felix arbeitet im Homeoffice und schreibt am Computer einen Bericht. Plötzlich hängt der Computer. Die Maus geht nicht und die Tastatur auch nicht. Felix ruft seine Frau: „Hilfe! Mein Computer ist kaputt!“
+      de: `Felix macht am Computer eine Hausübung für Informatik. Plötzlich hängt der Computer. Die Maus geht nicht und die Tastatur auch nicht. Felix ruft seinen Vater: „Hilfe! Mein Computer ist kaputt!“
 
-Seine Frau sagt: „Starte den Computer neu. Das ist oft die Lösung.“ Felix startet den Computer neu, aber das Problem bleibt.
+Der Vater sagt: „Starte den Computer neu. Das ist oft die Lösung.“ Felix startet den Computer neu, aber das Problem bleibt.
 
-Am Montag geht Felix zu Herrn Huber. Er ist Techniker in der Firma. Herr Huber findet das Problem schnell: Ein Programm ist zu alt. Er repariert den Computer in zehn Minuten. Felix ist froh. Zum Glück hat er die Datei gespeichert!`,
-      ru: `Феликс работает из дома и пишет на компьютере отчёт. Вдруг компьютер зависает. Мышь не работает, и клавиатура тоже. Феликс зовёт жену: «Помогите! Мой компьютер сломался!»
+Am Montag geht Felix zu Herrn Huber. Er ist Techniker in der Schule. Herr Huber findet das Problem schnell: Ein Programm ist zu alt. Er repariert den Computer in zehn Minuten. Felix ist froh. Zum Glück hat er die Datei gespeichert!`,
+      ru: `Феликс делает на компьютере домашнее задание по информатике. Вдруг компьютер зависает. Мышь не работает, и клавиатура тоже. Феликс зовёт папу: «Помогите! Мой компьютер сломался!»
 
-Жена говорит: «Перезагрузи компьютер. Часто это и есть решение». Феликс перезагружает компьютер, но проблема остаётся.
+Папа говорит: «Перезагрузи компьютер. Часто это и есть решение». Феликс перезагружает компьютер, но проблема остаётся.
 
-В понедельник Феликс идёт к господину Хуберу. Он техник на фирме. Господин Хубер быстро находит проблему: одна программа слишком старая. Он чинит компьютер за десять минут. Феликс рад. К счастью, он сохранил файл!`,
+В понедельник Феликс идёт к господину Хуберу. Он техник в школе. Господин Хубер быстро находит проблему: одна программа слишком старая. Он чинит компьютер за десять минут. Феликс рад. К счастью, он сохранил файл!`,
       gloss: {
         felix: 'Феликс (имя)', hausübung: 'домашнее задание (австр.)', informatik: 'информатика', hängt: 'зависает', geht: 'идёт; (о технике) работает',
         ruft: 'зовёт', starte: 'запусти; (starte … neu) перезагрузи', startet: 'запускает; (startet … neu) перезагружает', neu: 'новый; (neu starten) заново',
@@ -44,9 +44,9 @@ Am Montag geht Felix zu Herrn Huber. Er ist Techniker in der Firma. Herr Huber f
         spiel: 'игра', video: 'видео', kauf: 'купи!', an: 'на; (ruf … an) приставка от anrufen', ruf: 'позвони (anrufen)',
       },
       questions: [
-        { q: 'Was macht Felix am Computer?', ru: 'Что Феликс делает на компьютере?', options: ['Einen Bericht', 'Ein Spiel', 'Ein Video'], answer: 'Einen Bericht' },
-        { q: 'Was sagt seine Frau?', ru: 'Что говорит жена?', options: ['Starte den Computer neu.', 'Kauf einen neuen Computer.', 'Ruf den Techniker an.'], answer: 'Starte den Computer neu.' },
-        { q: 'Wer repariert den Computer?', ru: 'Кто чинит компьютер?', options: ['Herr Huber', 'Seine Frau', 'Felix'], answer: 'Herr Huber' },
+        { q: 'Was macht Felix am Computer?', ru: 'Что Феликс делает на компьютере?', options: ['Eine Hausübung', 'Ein Spiel', 'Ein Video'], answer: 'Eine Hausübung' },
+        { q: 'Was sagt der Vater?', ru: 'Что говорит папа?', options: ['Starte den Computer neu.', 'Kauf einen neuen Computer.', 'Ruf den Techniker an.'], answer: 'Starte den Computer neu.' },
+        { q: 'Wer repariert den Computer?', ru: 'Кто чинит компьютер?', options: ['Herr Huber', 'Der Vater', 'Felix'], answer: 'Herr Huber' },
       ],
       translate: [
         { de: 'Mein Computer hängt schon wieder.', ru: 'Мой компьютер опять завис.', wrongRu: ['Мой компьютер опять сломался.', 'Мой телефон опять завис.'] },

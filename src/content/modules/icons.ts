@@ -103,7 +103,7 @@ import { icons as i100 } from './informatik-a21-06-apps.icons.ts';
 import { icons as i101 } from './informatik-a21-07-datenbanken.icons.ts';
 import { icons as i102 } from './informatik-a21-08-team.icons.ts';
 import { icons as i103 } from './informatik-a21-09-cloud.icons.ts';
-import { icons as i104 } from './informatik-a21-10-jobsuche.icons.ts';
+import { icons as i104 } from './informatik-a21-10-studium.icons.ts';
 import { icons as i105 } from './informatik-a22-02-datenstrukturen.icons.ts';
 import { icons as i106 } from './informatik-a22-03-objektorientierung.icons.ts';
 import { icons as i107 } from './informatik-a22-04-versionsverwaltung.icons.ts';

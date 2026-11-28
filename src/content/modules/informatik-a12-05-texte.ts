@@ -26,24 +26,24 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Ein Text über Hamburg',
-      de: `Jonas arbeitet in Hamburg im Marketing. Heute schreibt er für die Webseite der Firma einen Text über seine Stadt. Er öffnet ein neues Dokument am Computer und tippt langsam.
+      lesson: 0, title: 'Ein Text über Wien',
+      de: `Jonas geht in Wien in die Schule. Heute schreibt er einen Text über seine Stadt. Er öffnet ein neues Dokument am Computer und tippt langsam.
 
-Der Text hat drei Absätze. Im ersten Absatz schreibt Jonas über den Hafen. In der ersten Zeile fehlt ein Buchstabe. Das Wort heißt nicht „Stat“, sondern „Stadt“. Jonas korrigiert das Wort und liest den Satz noch einmal.
+Der Text hat drei Absätze. Im ersten Absatz schreibt Jonas über den Prater. In der ersten Zeile fehlt ein Buchstabe. Das Wort heißt nicht „Stat“, sondern „Stadt“. Jonas korrigiert das Wort und liest den Satz noch einmal.
 
-Am Ende hat das Dokument zwei Seiten. Die Chefin liest den Text und sagt: „Der Text ist gut, aber das Wort ‚super‘ steht zu oft da!“ Jonas lacht.`,
-      ru: `Йонас работает в Гамбурге в отделе маркетинга. Сегодня он пишет для сайта фирмы текст о своём городе. Он открывает новый документ на компьютере и медленно печатает.
+Am Ende hat das Dokument zwei Seiten. Die Lehrerin liest den Text und sagt: „Der Text ist gut, aber das Wort ‚super‘ steht zu oft da!“ Jonas lacht.`,
+      ru: `Йонас ходит в школу в Вене. Сегодня он пишет текст о своём городе. Он открывает новый документ на компьютере и медленно печатает.
 
-В тексте три абзаца. В первом абзаце Йонас пишет о порте. В первой строке не хватает буквы. Слово не «Стат», а «Штадт» (город). Йонас исправляет слово и ещё раз читает предложение.
+В тексте три абзаца. В первом абзаце Йонас пишет о Пратере. В первой строке не хватает буквы. Слово не «Стат», а «Штадт» (город). Йонас исправляет слово и ещё раз читает предложение.
 
-В конце в документе две страницы. Начальница читает текст и говорит: «Текст хороший, но слово „супер“ встречается слишком часто!» Йонас смеётся.`,
-      gloss: { marketing: 'маркетинг', hafen: 'порт, гавань', hamburg: 'Гамбург', chefin: 'начальница',
+В конце в документе две страницы. Учительница читает текст и говорит: «Текст хороший, но слово „супер“ встречается слишком часто!» Йонас смеётся.`,
+      gloss: {
         jonas: 'Йонас (имя)', wien: 'Вена', geht: 'идёт; (in die Schule gehen) ходит в школу', stadt: 'город', prater: 'Пратер (парк в Вене)', stat: 'ошибка: правильно «Stadt»',
         korrigiert: 'исправляет', super: 'супер', lacht: 'смеётся', tippt: 'печатает, набирает', absätze: 'абзацы', seiten: 'страницы',
         worüber: 'о чём', schule: 'школа', seinen: 'его, свой (вин. м. р.)', viele: 'много, сколько (wie viele)',
       },
       questions: [
-        { q: 'Worüber schreibt Jonas?', ru: 'О чём пишет Йонас?', options: ['Über seine Stadt', 'Über seine Firma', 'Über seinen Computer'], answer: 'Über seine Stadt' },
+        { q: 'Worüber schreibt Jonas?', ru: 'О чём пишет Йонас?', options: ['Über seine Stadt', 'Über seine Schule', 'Über seinen Computer'], answer: 'Über seine Stadt' },
         { q: 'Was fehlt in der ersten Zeile?', ru: 'Чего не хватает в первой строке?', options: ['Ein Buchstabe', 'Ein Wort', 'Ein Absatz'], answer: 'Ein Buchstabe' },
         { q: 'Wie viele Seiten hat das Dokument am Ende?', ru: 'Сколько страниц в документе в конце?', options: ['Zwei', 'Drei', 'Eine'], answer: 'Zwei' },
       ],

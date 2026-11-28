@@ -4,7 +4,7 @@ import type { Module } from '../types.ts';
 
 export const module: Module = {
   id: 'informatik-a22-09-softwareprojekt', sphere: 'informatik', level: 'A2.2',
-  title: 'Softwareprojekt', subtitle: 'Требование, эскиз, спринт, приёмка: язык проекта с настоящим заказчиком.',
+  title: 'Softwareprojekt', subtitle: 'Требование, эскиз, спринт, приёмка: язык учебного проекта с настоящим заказчиком.',
   words: [
     { id: 'inf-a22-09-anforderung', icon: 'ListChecks', imageQuery: 'requirements document', de: 'Anforderung', pos: 'noun', article: 'die', plural: 'Anforderungen', ru: 'требование', note: 'Anforderungen an + Akk: Anforderungen an die Software.', collocation: { de: 'Anforderungen sammeln', ru: 'собирать требования', accept: ['die Anforderungen sammeln'] }, example: { de: 'Der Kunde hat eine neue Anforderung.', ru: 'У клиента новое требование.', cloze: 'Anforderung' } },
     { id: 'inf-a22-09-entwurf', icon: 'PencilRuler', imageQuery: 'UML diagram', de: 'Entwurf', pos: 'noun', article: 'der', plural: 'Entwürfe', ru: 'эскиз, проект; проектирование (системы)', collocation: { de: 'einen Entwurf machen', ru: 'сделать эскиз', accept: ['einen Entwurf erstellen'] }, example: { de: 'Wir besprechen den Entwurf mit dem Team.', ru: 'Мы обсуждаем эскиз с командой.', cloze: 'Entwurf' } },
@@ -27,41 +27,50 @@ export const module: Module = {
   readings: [
     {
       lesson: 0, title: 'Eine App für die Bäckerei',
-      de: `Selin arbeitet jetzt in einer kleinen Agentur in Berlin. Ihr Team hat einen neuen Kunden: Herr Berger hat eine kleine Bäckerei in Neukölln und möchte eine App für Bestellungen.
+      de: `Im dritten Semester gibt es an der TU Wien eine Lehrveranstaltung, in der Studierende ein echtes Softwareprojekt machen. Selins Gruppe hat einen Kunden: Herr Berger hat eine kleine Bäckerei in Ottakring und möchte eine App für Bestellungen.
 
-Beim ersten Treffen sammelte das Team alle Anforderungen. Herr Berger wollte vieles, aber nicht alles war wichtig. Deshalb beschrieb das Team jeden Anwendungsfall genau, zum Beispiel: „Ein Kunde bestellt Brot für Samstag.“ Alles kam in ein Lastenheft.
+Beim ersten Treffen sammelte die Gruppe alle Anforderungen. Herr Berger wollte vieles, aber nicht alles war wichtig. Deshalb beschrieben die Studierenden jeden Anwendungsfall genau, zum Beispiel: „Ein Kunde bestellt Brot für Samstag.“ Alles kam in ein Lastenheft.
 
 Danach legten sie die Architektur fest und machten einen Entwurf der Oberfläche. Nach zwei Wochen zeigten sie Herrn Berger einen einfachen Prototyp. Er war zufrieden: „Genau so habe ich mir das vorgestellt. Können Sie das bis Juni umsetzen?“`,
-      ru: `Селин теперь работает в небольшом агентстве в Берлине. У её команды новый клиент: у господина Бергера маленькая пекарня в Нойкёльне, и он хочет приложение для заказов.
+      ru: `На третьем семестре в Венском техническом университете есть курс, на котором студенты делают настоящий программный проект. У группы Селин есть заказчик: у господина Бергера маленькая пекарня в Оттакринге, и он хочет приложение для заказов.
 
-На первой встрече команда собрала все требования. Господин Бергер хотел многого, но не всё было важным. Поэтому команда подробно описала каждый сценарий использования, например: «Клиент заказывает хлеб на субботу». Всё попало в техническое задание.
+На первой встрече группа собрала все требования. Господин Бергер хотел многого, но не всё было важно. Поэтому студенты подробно описали каждый вариант использования, например: «Клиент заказывает хлеб на субботу». Всё вошло в техническое задание.
 
-Потом они определили архитектуру и сделали эскиз интерфейса. Через две недели они показали господину Бергеру простой прототип. Он был доволен: «Именно так я это себе и представлял. Сможете реализовать это к июню?»`,
-      gloss: { neukölln: 'Нойкёльн (район Берлина)', sammelte: 'собрала', vieles: 'многое', legten: '(legten fest) определили', zeigten: 'показали', fertige: 'готовая', selin: 'Селин (имя)', kleinen: 'маленьких', agentur: 'агентство', berlin: 'Берлин', berger: 'Бергер (фамилия)', bestellungen: 'заказы', beschrieb: 'описал', samstag: 'суббота', kam: 'попало', architektur: 'архитектура', machten: 'сделали', herrn: 'господину (дат.)', einfachen: 'простой', zufrieden: 'довольный, довольны', juni: 'июнь', kamen: 'попали', zeigte: 'показал(а)',},
+После этого они определили архитектуру и сделали эскиз интерфейса. Через две недели они показали господину Бергеру простой прототип. Он был доволен: «Именно так я это себе и представлял. Вы сможете реализовать это до июня?»`,
+      gloss: {
+        studierenden: 'студенты, студентов',
+        dritten: 'третьем', semester: 'семестр', tu: 'TU — технический университет', wien: 'Вена', lehrveranstaltung: 'учебный курс (в вузе)', studierende: 'студенты', echtes: 'настоящий', softwareprojekt: 'программный проект',
+        selins: 'Селин (чья?)', selin: 'Селин (имя)', gruppe: 'группа', berger: 'Бергер (фамилия)', bergers: 'Бергера', bäckerei: 'пекарня', ottakring: 'Оттакринг (район Вены)', app: 'приложение', bestellungen: 'заказы',
+        treffen: 'встрече, встреча', sammelte: 'собрала', wollte: 'хотел', vieles: 'многое', beschrieben: 'описали', zum: 'к; (zum Beispiel — например)', bestellt: 'заказывает', brot: 'хлеб', samstag: 'суббота',
+        kam: 'попало, вошло', legten: 'положили (legten fest — определили)', architektur: 'архитектура', machten: 'сделали', oberfläche: 'интерфейс, оболочка', wochen: 'недели', zeigten: 'показали', herrn: 'господину',
+        einfachen: 'простой', zufrieden: 'доволен', vorgestellt: 'представлял (sich vorstellen)', juni: 'июнь', sie: 'Вы; они', gemeinsam: 'вместе', besitzer: 'владелец', professor: 'профессор', firma: 'фирма',
+        fertige: 'готовая', graz: 'Грац (город)', mail: 'письмо', wohin: 'куда', kamen: 'попали', anwendungsfälle: 'варианты использования', job: 'работа', große: 'большая',
+      },
       questions: [
-        { q: 'Was möchte Herr Berger?', ru: 'Чего хочет господин Бергер?', options: ['Eine App für Bestellungen', 'Eine neue Bäckerei', 'Einen Kredit'], answer: 'Eine App für Bestellungen' },
-        { q: 'Wohin kamen alle Anforderungen?', ru: 'Куда попали все требования?', options: ['In ein Lastenheft', 'In eine E-Mail', 'Auf einen Zettel'], answer: 'In ein Lastenheft' },
-        { q: 'Was zeigte das Team nach zwei Wochen?', ru: 'Что команда показала через две недели?', options: ['Einen einfachen Prototyp', 'Die fertige App', 'Eine Rechnung'], answer: 'Einen einfachen Prototyp' },
+        { q: 'Was möchte Herr Berger?', ru: 'Чего хочет господин Бергер?', options: ['Eine App für Bestellungen', 'Eine neue Bäckerei', 'Einen Job an der TU Wien'], answer: 'Eine App für Bestellungen' },
+        { q: 'Wer ist der Kunde von Selins Gruppe?', ru: 'Кто заказчик группы Селин?', options: ['Der Besitzer einer Bäckerei', 'Ein Professor der TU Wien', 'Eine große Firma in Graz'], answer: 'Der Besitzer einer Bäckerei' },
+        { q: 'Wohin kamen alle Anwendungsfälle?', ru: 'Куда попали все варианты использования?', options: ['In ein Lastenheft', 'In den Prototyp', 'In eine E-Mail'], answer: 'In ein Lastenheft' },
+        { q: 'Was zeigten die Studierenden nach zwei Wochen?', ru: 'Что показали студенты через две недели?', options: ['Einen einfachen Prototyp', 'Die fertige App', 'Die Architektur der Bäckerei'], answer: 'Einen einfachen Prototyp' },
       ],
       translate: [
-        { de: 'Wir sammeln alle Anforderungen.', ru: 'Мы собираем все требования.', wrongRu: ['Мы удаляем все требования.', 'Мы собираем все заказы.'] },
-        { de: 'Ein Kunde bestellt Brot für Samstag.', ru: 'Клиент заказывает хлеб на субботу.', wrongRu: ['Клиент печёт хлеб в субботу.', 'Пекарня закрыта в субботу.'] },
-        { de: 'Können Sie das bis Juni umsetzen?', ru: 'Сможете реализовать это к июню?', wrongRu: ['Можете начать в июне?', 'Можете показать это в июне?'] },
+        { de: 'Die Gruppe sammelte alle Anforderungen.', ru: 'Группа собрала все требования.', wrongRu: ['Группа собрала некоторые требования.', 'Группа выполнила все требования.', 'Клиент собрал все требования.'] },
+        { de: 'Der Kunde war mit dem Prototyp zufrieden.', ru: 'Клиент был доволен прототипом.', wrongRu: ['Клиент не был доволен прототипом.', 'Клиент доволен прототипом.'] },
+        { de: 'Wir legen die Anforderungen gemeinsam fest.', ru: 'Мы вместе определяем требования.', wrongRu: ['Мы вместе собираем требования.', 'Я один определяю требования.'] },
       ],
     },
     {
       lesson: 1, title: 'Sprint für Sprint',
-      de: `Das Team arbeitete in Sprints von zwei Wochen. Am Anfang schätzten alle den Aufwand für jede Funktion. Oft war die Schätzung zu optimistisch, und manche Aufgaben dauerten doppelt so lange.
+      de: `Die Gruppe arbeitete in Sprints von zwei Wochen. Am Anfang schätzten alle den Aufwand für jede Funktion. Oft war die Schätzung zu optimistisch, und manche Aufgaben dauerten doppelt so lange.
 
 Nach jedem Sprint gab Herr Berger eine Rückmeldung. Einmal sagte er: „Die Schrift ist zu klein, meine Kunden sind nicht mehr jung.“ So wurde die App Schritt für Schritt besser.
 
-Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschrieb das Protokoll. Dann konnte das Team die App ausliefern. Zum Schluss schrieb Selin die Dokumentation, denn die Wartung übernimmt im nächsten Jahr ein anderes Team. Ohne gute Dokumentation versteht niemand den Code.`,
-      ru: `Команда работала спринтами по две недели. В начале все оценивали трудозатраты на каждую функцию. Часто оценка оказывалась слишком оптимистичной, и некоторые задачи занимали вдвое больше времени.
+Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschrieb das Protokoll. Dann konnte die Gruppe die App ausliefern. Zum Schluss schrieb Selin die Dokumentation, denn die Wartung übernimmt im nächsten Jahr eine andere Gruppe. Ohne gute Dokumentation versteht niemand den Code.`,
+      ru: `Группа работала спринтами по две недели. В начале все оценивали трудозатраты на каждую функцию. Часто оценка оказывалась слишком оптимистичной, и некоторые задачи занимали вдвое больше времени.
 
 После каждого спринта господин Бергер давал обратную связь. Однажды он сказал: «Шрифт слишком мелкий, мои клиенты уже не молоды». Так приложение шаг за шагом становилось лучше.
 
-В июне была приёмка. Господин Бергер протестировал все варианты использования и подписал акт. После этого команда смогла выпустить приложение. В конце Селин написала документацию, потому что в следующем году сопровождение берёт на себя другая команда. Без хорошей документации никто не поймёт код.`,
-      gloss: { chefin: 'начальница',
+В июне была приёмка. Господин Бергер протестировал все варианты использования и подписал акт. После этого группа смогла выпустить приложение. В конце Селин написала документацию, потому что в следующем году сопровождение берёт на себя другая группа. Без хорошей документации никто не поймёт код.`,
+      gloss: {
         gruppe: 'группа', arbeitete: 'работала', wochen: 'недели', anfang: 'начало', schätzten: 'оценивали', funktion: 'функция', schätzung: 'оценка', optimistisch: 'оптимистичный', aufgaben: 'задачи',
         dauerten: 'длились, занимали', doppelt: 'вдвое', berger: 'Бергер (фамилия)', einmal: 'однажды', sagte: 'сказал', schrift: 'шрифт', jung: 'молодой', wurde: 'становилась', app: 'приложение',
         schritt: 'шаг', besser: 'лучше', juni: 'июнь', testete: 'протестировал', anwendungsfälle: 'варианты использования', unterschrieb: 'подписал', protokoll: 'протокол, акт (документ)', konnte: 'смогла',
@@ -72,7 +81,7 @@ Im Juni war die Abnahme. Herr Berger testete alle Anwendungsfälle und unterschr
         { q: 'Wie lange dauerte ein Sprint?', ru: 'Сколько длился спринт?', options: ['Zwei Wochen', 'Einen Monat', 'Drei Tage'], answer: 'Zwei Wochen' },
         { q: 'Was war oft das Problem mit der Schätzung?', ru: 'В чём часто была проблема с оценкой?', options: ['Sie war zu optimistisch.', 'Sie war zu pessimistisch.', 'Herr Berger hat sie nicht verstanden.'], answer: 'Sie war zu optimistisch.' },
         { q: 'Was sagte Herr Berger über die Schrift?', ru: 'Что господин Бергер сказал о шрифте?', options: ['Sie ist zu klein.', 'Sie ist zu groß.', 'Sie ist zu bunt.'], answer: 'Sie ist zu klein.' },
-        { q: 'Warum schrieb Selin die Dokumentation?', ru: 'Почему Селин написала документацию?', options: ['Ein anderes Team übernimmt die Wartung.', 'Herr Berger wollte sie lesen.', 'Die Chefin hat sie vergessen.'], answer: 'Ein anderes Team übernimmt die Wartung.' },
+        { q: 'Warum schrieb Selin die Dokumentation?', ru: 'Почему Селин написала документацию?', options: ['Eine andere Gruppe übernimmt die Wartung.', 'Herr Berger wollte sie lesen.', 'Die Professorin hat sie vergessen.'], answer: 'Eine andere Gruppe übernimmt die Wartung.' },
       ],
       translate: [
         { de: 'Wir schätzen den Aufwand für jede Funktion.', ru: 'Мы оцениваем трудозатраты на каждую функцию.', wrongRu: ['Мы уменьшаем трудозатраты на каждую функцию.', 'Мы оценивали трудозатраты на каждую функцию.'] },
