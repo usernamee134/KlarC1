@@ -1,4 +1,5 @@
-import { displayWord, type Reading, type Word } from '../content/index.ts';
+import { displayWord, LESSON_SIZE, contentLevels, moduleOfWord, type Reading, type Word } from '../content/index.ts';
+import { listeningOff, isListening } from './listening.ts';
 import { trCollocation, trExample, trReading, trWord } from '../content/translate.ts';
 import { dict } from '../i18n/runtime.ts';
 
@@ -35,6 +36,9 @@ type Base = {
   optionsLang?: 'de' | 'tr';
   /** Options stay locked until `audio` was played at least once (listening exercises). */
   listenFirst?: boolean;
+  /** German text the learner may listen to on request; `listenReveals` — hearing it gives the answer away (counts as a hint). */
+  listen?: string;
+  listenReveals?: boolean;
 };
 export type ChoiceExercise = Base & { kind: 'choice'; options: string[]; answer: string };
 export type TypeExercise = Base & { kind: 'type'; answer: string; accept: string[]; loose?: boolean };
@@ -87,11 +91,29 @@ export function available(word: Word, type: ExerciseType): boolean {
   }
 }
 
-/** Up to `count` distinct values from other words, never equal to `exclude`. */
+/**
+ * How close `other` is to `word` as a distractor: same lesson first, then the rest of the module (same topic),
+ * then earlier modules of the level, then the sphere. Distractors from far away are guessed by topic alone.
+ */
+function distance(word: Word, other: Word): number {
+  const a = moduleOfWord(word.id), b = moduleOfWord(other.id);
+  if (!a || !b) return 9;
+  if (a === b) {
+    const la = Math.floor(a.words.indexOf(word) / LESSON_SIZE), lb = Math.floor(b.words.indexOf(other) / LESSON_SIZE);
+    return la === lb ? 0 : lb < la ? 1 : 2;
+  }
+  if (a.sphere !== b.sphere) return 8;
+  const levelA = contentLevels.indexOf(a.level), levelB = contentLevels.indexOf(b.level);
+  if (levelA === levelB) return b.id < a.id ? 3 : 4;
+  return levelB < levelA ? 5 : 6;
+}
+/** Up to `count` distinct values from other words, never equal to `exclude`; closest words (and same part of speech) first. */
 function distractors(pool: Word[], word: Word, value: (w: Word) => string, count: number, random: Rng) {
   const own = value(word).toLowerCase();
   const seen = new Set([own]); const out: string[] = [];
-  for (const other of shuffle(pool.filter(w => w.id !== word.id), random)) {
+  const rank = (w: Word) => distance(word, w) + (w.pos === word.pos ? 0 : 0.5);
+  const ordered = shuffle(pool.filter(w => w.id !== word.id), random).map(w => ({ w, r: rank(w) })).sort((x, y) => x.r - y.r).map(x => x.w);
+  for (const other of ordered) {
     const v = value(other); if (!v || seen.has(v.toLowerCase())) continue;
     seen.add(v.toLowerCase()); out.push(v); if (out.length === count) break;
   }
@@ -163,11 +185,11 @@ export function makeExercise(word: Word, type: WordExerciseType, pool: Word[], r
     case 'article':
       return choice({ ...base, prompt: `___ ${word.de}`, hint: trWord(word), audio: undefined, answer: word.article! }, (['der', 'die', 'das'] as const).filter(a => a !== word.article), random);
     case 'cloze-bank':
-      return choice({ ...base, prompt: t.clozeBank, sentence: gapped(word), hint: trExample(word), answer: word.example.cloze }, distractors(pool, word, w => w.example.cloze, 3, random), random);
+      return choice({ ...base, prompt: t.clozeBank, sentence: gapped(word), hint: trExample(word), listen: word.example.de, listenReveals: true, answer: word.example.cloze }, distractors(pool, word, w => w.example.cloze, 3, random), random);
     case 'plural':
       return { ...base, kind: 'type', prompt: t.plural(displayWord(word)), hint: trWord(word), answer: word.plural!, accept: [`die ${word.plural}`] };
     case 'cloze-typed':
-      return { ...base, kind: 'type', prompt: t.clozeTyped, sentence: gapped(word), hint: `${trExample(word)}${word.example.cloze.toLowerCase() !== word.de.toLowerCase() ? t.baseForm(word.de) : ''}`, answer: word.example.cloze, accept: [] };
+      return { ...base, kind: 'type', prompt: t.clozeTyped, sentence: gapped(word), hint: `${trExample(word)}${word.example.cloze.toLowerCase() !== word.de.toLowerCase() ? t.baseForm(word.de) : ''}`, listen: word.example.de, listenReveals: true, answer: word.example.cloze, accept: [] };
     case 'collocation':
       return { ...base, kind: 'type', prompt: t.collocation(trCollocation(word)!), hint: t.wordLabel(displayWord(word)), answer: word.collocation!.de, accept: word.collocation!.accept || [] };
     case 'dictation':
@@ -184,7 +206,7 @@ export function makeExercise(word: Word, type: WordExerciseType, pool: Word[], r
 
 /** A random exercise of the tier, avoiding `avoid` types when there is an alternative. */
 export function exerciseForTier(word: Word, tier: Tier, pool: Word[], random: Rng, avoid: ExerciseType[] = []): Exercise {
-  const types = tierTypes[tier].filter(t => available(word, t));
+  const types = tierTypes[tier].filter(t => available(word, t) && !(listeningOff() && isListening(t)));
   const fresh = types.filter(t => !avoid.includes(t));
   return makeExercise(word, pick(fresh.length ? fresh : types, random), pool, random);
 }
@@ -206,7 +228,7 @@ export function readingExercises(reading: Reading, others: Reading[], random: Rn
   const t = dict().exercise; const tr = trReading(reading);
   const base = { tier: 'text' as const, gloss: tr.gloss };
   const questions: Exercise[] = reading.questions.map((q, i) => choice({
-    ...base, id: id('comprehension', i), type: 'comprehension', prompt: t.comprehension, de: q.q, deRu: tr.questions[i], answer: q.answer, optionsLang: 'de',
+    ...base, id: id('comprehension', i), type: 'comprehension', prompt: t.comprehension, de: q.q, deRu: tr.questions[i], listen: q.q, answer: q.answer, optionsLang: 'de',
   }, q.options.filter(o => o !== q.answer), random));
   // Sentences with their translations in the interface language; the other readings give extra tiles and options.
   const pairs = (r: Reading) => { const rt = r === reading ? tr : trReading(r); return r.translate.map((item, i) => ({ de: item.de, ...rt.translate[i] })); };
@@ -223,7 +245,7 @@ export function readingExercises(reading: Reading, others: Reading[], random: Rn
     const filler = shuffle(items.filter(o => o !== item && !near.includes(o.tr) && o.tr !== item.tr).map(o => o.tr), random);
     return choice({ ...base, id: id('translate-to-ru', i), type: 'translate-to-ru', prompt: t.translateChoose, de: item.de, audio: item.de, answer: item.tr, glossAfterAnswer: true, optionsLang: 'tr' }, [...near, ...filler].slice(0, 3), random);
   });
-  return [...questions, ...textListening(reading, others, random, key), ...translations];
+  return [...questions, ...(listeningOff() ? [] : textListening(reading, others, random, key)), ...translations];
 }
 
 /** Sentences of the reading worth listening to: no digits or formulas, not too short or long. */
@@ -247,7 +269,8 @@ export function textListening(reading: Reading, others: Reading[], random: Rng, 
 }
 
 // ---------- answer checking ----------
-export type Check = { correct: boolean; note?: string };
+/** `typo` — accepted with a small slip in a long word; `typoTokens` — indices of the answer words with the slip. */
+export type Check = { correct: boolean; note?: string; typo?: boolean; typoTokens?: number[] };
 const QUOTES = /[„“”"«»‚‘’']/g;
 function normalize(text: string, loose: boolean, keepCase = false) {
   let t = text.normalize('NFC').replace(QUOTES, '').replace(/\s+/g, ' ').trim();
@@ -267,7 +290,37 @@ export function checkTyped(exercise: TypeExercise, input: string): Check {
     return { correct: true, note: sameCase ? undefined : dict().exercise.caseNote };
   }
   if (all.map(t => transliterate(normalize(t, loose))).includes(transliterate(given))) return { correct: true, note: dict().exercise.umlautNote };
+  for (const target of all) {
+    const typoTokens = typos(transliterate(normalize(target, loose)), transliterate(given), loose);
+    if (typoTokens) return { correct: true, typo: true, typoTokens, note: dict().exercise.typoNote };
+  }
   return { correct: false };
+}
+
+function editDistance(a: string, b: string) {
+  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prev = row[0]; row[0] = i;
+    for (let j = 1; j <= b.length; j++) { const tmp = row[j]; row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = tmp; }
+  }
+  return row[b.length];
+}
+/**
+ * A slip, not a grammar mistake: same words, each differing word is at least 5 letters long, differs by one letter
+ * and keeps its ending (`kommt` / `kommen` and `eine` / `einen` stay wrong). One such word, two in a sentence.
+ * Returns the indices of the slipped words, or null.
+ */
+function typos(target: string, given: string, sentence: boolean): number[] | null {
+  const a = target.split(' '), b = given.split(' ');
+  if (a.length !== b.length) return null;
+  const slipped: number[] = [];
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === b[i]) continue;
+    const ok = a[i].length >= 5 && editDistance(a[i], b[i]) === 1 && a[i].slice(-2) === b[i].slice(-2);
+    if (!ok) return null;
+    slipped.push(i);
+  }
+  return slipped.length && slipped.length <= (sentence ? 2 : 1) ? slipped : null;
 }
 export const checkChoice = (exercise: ChoiceExercise, option: string): Check => ({ correct: option === exercise.answer });
 export const checkTiles = (exercise: TilesExercise, order: string[]): Check => ({ correct: order.join(exercise.joiner) === exercise.answer.join(exercise.joiner) });

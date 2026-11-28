@@ -1,3 +1,4 @@
+import { isListening, LISTEN_TYPES } from './listening.ts';
 import { BLOCK_SIZE, getWord, lessonWords, modules, readingFor, type Module, type Word } from '../content/index.ts';
 import { exerciseForTier, isWordExercise, readingExercises, rng, shuffle, type ExerciseType, type Step, type Tier } from './exercises.ts';
 import type { Stage } from './srs.ts';
@@ -100,6 +101,21 @@ export function answerStep(run: Run, correct: boolean): Run {
   const retry = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 1), [step.type]);
   const rounds = run.rounds.map((r, i) => i === run.round ? [...r, retry] : r);
   return { ...next, rounds, requeued: { ...run.requeued, [key]: (run.requeued[key] || 0) + 1 } };
+}
+
+/**
+ * «Не могу слушать» on the current step: a word exercise is swapped for another exercise of the same tier
+ * without listening; a listening task about the text is skipped. Nothing is scored.
+ */
+export function skipListening(run: Run): Run {
+  const step = currentStep(run);
+  if (!step || step.kind === 'intro' || step.kind === 'reading' || !isListening(step.type)) return run;
+  if (!isWordExercise(step)) return advance(run);
+  const word = getWord(step.wordId)!;
+  const replacement = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 7), [...LISTEN_TYPES] as ExerciseType[]);
+  if (isListening(replacement.type)) return advance(run);
+  const rounds = run.rounds.map((r, i) => i === run.round ? r.map((s, j) => j === run.index ? replacement : s) : r);
+  return { ...run, rounds };
 }
 
 export function advance(run: Run): Run {
