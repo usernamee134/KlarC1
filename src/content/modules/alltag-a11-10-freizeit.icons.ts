@@ -1,2 +1,2 @@
-import { Smile, Palette, Dumbbell, Volleyball, Waves, BookOpen, Music, Clapperboard, Trees, Footprints, Users, Handshake, Heart, Bike, CookingPot, Gamepad2 } from 'lucide-react';
-export const icons = { Smile, Palette, Dumbbell, Volleyball, Waves, BookOpen, Music, Clapperboard, Trees, Footprints, Users, Handshake, Heart, Bike, CookingPot, Gamepad2 };
+import { Bike, BookOpen, Clapperboard, CookingPot, Dumbbell, Footprints, Gamepad2, Handshake, Heart, Music, Palette, Smile, Trees, Users, Volleyball, Waves } from 'lucide-react';
+export const icons = { Bike, BookOpen, Clapperboard, CookingPot, Dumbbell, Footprints, Gamepad2, Handshake, Heart, Music, Palette, Smile, Trees, Users, Volleyball, Waves };

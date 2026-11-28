@@ -15,10 +15,10 @@ export const module: Module = {
     { id: 'all-a11-03-tochter', icon: 'User', de: 'Tochter', pos: 'noun', article: 'die', plural: 'Töchter', ru: 'дочь', example: { de: 'Unsere Tochter geht in die Schule.', ru: 'Наша дочь ходит в школу.', cloze: 'Tochter' } },
     { id: 'all-a11-03-geschwister', icon: 'Users', de: 'Geschwister', pos: 'noun', article: 'die', pluralOnly: true, ru: 'братья и сёстры', example: { de: 'Hast du Geschwister?', ru: 'У тебя есть братья или сёстры?', cloze: 'Geschwister' } },
 
-    { id: 'all-a11-03-bruder', icon: 'User', de: 'Bruder', pos: 'noun', article: 'der', plural: 'Brüder', ru: 'брат', example: { de: 'Mein Bruder wohnt in Berlin.', ru: 'Мой брат живёт в Берлине.', cloze: 'Bruder' } },
+    { id: 'all-a11-03-bruder', icon: 'User', de: 'Bruder', pos: 'noun', article: 'der', plural: 'Brüder', ru: 'брат', example: { de: 'Mein Bruder wohnt noch in Kiew.', ru: 'Мой брат ещё живёт в Киеве.', cloze: 'Bruder' } },
     { id: 'all-a11-03-schwester', icon: 'User', de: 'Schwester', pos: 'noun', article: 'die', plural: 'Schwestern', ru: 'сестра', note: 'В больнице раньше так называли медсестру (Krankenschwester).', example: { de: 'Ich habe zwei Schwestern.', ru: 'У меня две сестры.', cloze: 'Schwestern' } },
     { id: 'all-a11-03-mann', icon: 'UserRound', de: 'Mann', pos: 'noun', article: 'der', plural: 'Männer', ru: 'муж; мужчина', example: { de: 'Das ist mein Mann.', ru: 'Это мой муж.', cloze: 'Mann' } },
-    { id: 'all-a11-03-frau', icon: 'UserRound', de: 'Frau', pos: 'noun', article: 'die', plural: 'Frauen', ru: 'жена; женщина; госпожа', example: { de: 'Meine Frau kommt auch aus Syrien.', ru: 'Моя жена тоже из Сирии.', cloze: 'Frau' } },
+    { id: 'all-a11-03-frau', icon: 'UserRound', de: 'Frau', pos: 'noun', article: 'die', plural: 'Frauen', ru: 'жена; женщина; госпожа', example: { de: 'Meine Frau kommt aus Graz.', ru: 'Моя жена из Граца.', cloze: 'Frau' } },
     { id: 'all-a11-03-baby', icon: 'Baby', de: 'Baby', pos: 'noun', article: 'das', plural: 'Babys', ru: 'младенец', example: { de: 'Das Baby schläft.', ru: 'Малыш спит.', cloze: 'Baby' } },
     { id: 'all-a11-03-grosseltern', icon: 'Users', de: 'Großeltern', pos: 'noun', article: 'die', pluralOnly: true, ru: 'бабушка и дедушка', parts: ['Groß', 'eltern'], example: { de: 'Die Großeltern besuchen uns oft.', ru: 'Бабушка с дедушкой часто нас навещают.', cloze: 'Großeltern' } },
     { id: 'all-a11-03-oma', icon: 'UserRound', de: 'Oma', pos: 'noun', article: 'die', plural: 'Omas', ru: 'бабушка', note: 'Официально — die Großmutter.', example: { de: 'Meine Oma kocht sehr gut.', ru: 'Моя бабушка очень хорошо готовит.', cloze: 'Oma' } },
@@ -26,51 +26,51 @@ export const module: Module = {
   ],
   readings: [
     {
-      lesson: 0, title: 'Amirs Familie',
-      de: `Amir zeigt Frau Schulz ein Foto. „Das ist meine Familie. Das ist meine Frau Leyla. Und das sind unsere Kinder: unser Sohn Karim und unsere Tochter Nour.“
+      lesson: 0, title: 'Dmytros Familie',
+      de: `Dmytro zeigt Lena ein Foto. „Das ist meine Familie in Kiew. Das sind meine Eltern. Meine Mutter ist Lehrerin, mein Vater ist Ingenieur.“
 
-„Wie alt sind die Kinder?“ – „Karim ist fünf und Nour ist acht.“
+„Hast du Geschwister?“, fragt Lena. – „Ja, einen Bruder und eine Schwester. Meine Eltern haben also drei Kinder: zwei Söhne und eine Tochter. Mein Bruder Maksym ist fünfzehn. Er ist noch ein Kind und spielt den ganzen Tag Fußball.“
 
-„Und Ihre Eltern?“ – „Meine Eltern wohnen noch in Syrien. Mein Vater ist sechzig, meine Mutter ist fünfundfünfzig.“`,
-      ru: `Амир показывает госпоже Шульц фото. «Это моя семья. Это моя жена Лейла. А это наши дети: сын Карим и дочь Нур».
+Lena lacht: „Ich habe keine Geschwister. Ich bin die einzige Tochter.“`,
+      ru: `Дмитро показывает Лене фото. «Это моя семья в Киеве. Это мои родители. Моя мама учительница, мой папа инженер».
 
-«Сколько лет детям?» — «Кариму пять, а Нур восемь».
+«У тебя есть братья или сёстры?» — спрашивает Лена. — «Да, брат и сестра. То есть у моих родителей трое детей: два сына и дочь. Моему брату Максиму пятнадцать. Он ещё ребёнок и целый день играет в футбол».
 
-«А ваши родители?» — «Мои родители ещё живут в Сирии. Отцу шестьдесят, маме пятьдесят пять».`,
-      gloss: { fünfundfünfzig: 'пятьдесят пять', leipzig: 'Лейпциг', berlin: 'Берлин', amirs: 'Амира (чей?)', amir: 'Амир (имя)', schulz: 'Шульц (фамилия)', leyla: 'Лейла (имя)', karim: 'Карим (имя)', nour: 'Нур (имя)', foto: 'фото', syrien: 'Сирия' },
+Лена смеётся: «А у меня нет ни братьев, ни сестёр. Я единственная дочь».`,
+      gloss: { wien: "Вена", lwiw: "Львов", ingenieurin: "инженер (женщина)", ärztin: "врач (женщина)", dmytros: 'Дмитро (чей? — Дмитро)', dmytro: 'Дмитро (имя)', lena: 'Лена (имя)', zeigt: 'показывает', foto: 'фото', kiew: 'Киев', lehrerin: 'учительница', ingenieur: 'инженер', hast: '(ты) имеешь; hast du — у тебя есть', also: 'то есть, значит', söhne: 'сыновья', maksym: 'Максим (имя)', fünfzehn: 'пятнадцать', spielt: 'играет', ganzen: 'целый', fußball: 'футбол', lacht: 'смеётся', keine: 'никаких, нет', einzige: 'единственная' },
       questions: [
-        { q: 'Wie heißt Amirs Tochter?', ru: 'Как зовут дочь Амира?', options: ['Nour', 'Leyla', 'Karim'], answer: 'Nour' },
-        { q: 'Wie alt ist Karim?', ru: 'Сколько лет Кариму?', options: ['Fünf', 'Acht', 'Sechzig'], answer: 'Fünf' },
-        { q: 'Wo wohnen Amirs Eltern?', ru: 'Где живут родители Амира?', options: ['In Syrien', 'In Leipzig', 'In Berlin'], answer: 'In Syrien' },
+        { q: 'Wo wohnt Dmytros Familie?', ru: 'Где живёт семья Дмитро?', options: ['In Kiew', 'In Wien', 'In Lwiw'], answer: 'In Kiew' },
+        { q: 'Was ist Dmytros Mutter von Beruf?', ru: 'Кто по профессии мама Дмитро?', options: ['Lehrerin', 'Ingenieurin', 'Ärztin'], answer: 'Lehrerin' },
+        { q: 'Wie viele Kinder haben Dmytros Eltern?', ru: 'Сколько детей у родителей Дмитро?', options: ['Drei', 'Zwei', 'Eins'], answer: 'Drei' },
       ],
       translate: [
-        { de: 'Das ist meine Familie.', ru: 'Это моя семья.', wrongRu: ['Это его семья.', 'Это мой дом.'] },
-        { de: 'Haben Sie Kinder?', ru: 'У вас есть дети?', wrongRu: ['У вас есть братья?', 'Сколько у вас детей?'] },
-        { de: 'Meine Eltern wohnen in Syrien.', ru: 'Мои родители живут в Сирии.', wrongRu: ['Мои дети живут в Сирии.', 'Мои родители живут в Лейпциге.'] },
+        { de: 'Das sind meine Eltern.', ru: 'Это мои родители.', wrongRu: ['Это мои дети.', 'Это мои бабушка и дедушка.'] },
+        { de: 'Hast du Geschwister?', ru: 'У тебя есть братья или сёстры?', wrongRu: ['У тебя есть дети?', 'У тебя есть родители?'] },
+        { de: 'Ich bin die einzige Tochter.', ru: 'Я единственная дочь.', wrongRu: ['Я старшая дочь.', 'У меня есть дочь.'] },
       ],
     },
     {
-      lesson: 1, title: 'Frau Schulz erzählt',
-      de: `Frau Schulz erzählt auch von ihrer Familie. „Mein Mann ist schon tot. Ich habe einen Sohn und eine Tochter. Mein Sohn wohnt in Berlin.“
+      lesson: 1, title: 'Ein Anruf am Sonntag',
+      de: `Am Sonntag ruft Dmytro seine Schwester an. Olha wohnt mit ihrem Mann in Graz. Ihr Mann heißt Markus, er ist Österreicher. Sie haben ein Baby, die kleine Sofia.
 
-„Haben Sie Geschwister?“, fragt Amir. „Ja, einen Bruder und eine Schwester.“
+Markus sagt: „Komm doch bald nach Graz! Meine Frau vermisst dich.“ Dmytro sagt: „Gern, vielleicht im Mai.“
 
-„Und Enkel?“ – „Ja! Meine Tochter hat ein Baby. Jetzt bin ich Oma!“ Frau Schulz lacht. „Ihre Kinder haben hier keine Großeltern. Ich kann für Karim und Nour eine Oma sein.“`,
-      ru: `Госпожа Шульц тоже рассказывает о своей семье. «Мой муж уже умер. У меня сын и дочь. Сын живёт в Берлине».
+Dann ruft Dmytro auch seine Großeltern an. Oma und Opa wohnen in einem Dorf bei Kiew. Die Oma fragt: „Isst du genug?“ Der Opa lacht: „Lern fleißig Deutsch!“`,
+      ru: `В воскресенье Дмитро звонит сестре. Ольга живёт с мужем в Граце. Её мужа зовут Маркус, он австриец. У них есть малышка, маленькая София.
 
-«У вас есть братья или сёстры?» — спрашивает Амир. «Да, брат и сестра».
+Маркус говорит: «Приезжай скорее в Грац! Моя жена по тебе скучает». Дмитро говорит: «С удовольствием, может быть, в мае».
 
-«А внуки?» — «Да! У дочери малыш. Теперь я бабушка!» Госпожа Шульц смеётся. «У ваших детей здесь нет бабушки и дедушки. Я могу быть бабушкой для Карима и Нур».`,
-      gloss: { lacht: 'смеётся', leipzig: 'Лейпциг', syrien: 'Сирия', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', amir: 'Амир (имя)', karim: 'Карим (имя)', nour: 'Нур (имя)', erzählt: 'рассказывает', tot: 'мёртвый; (ist tot) умер', enkel: 'внуки', berlin: 'Берлин' },
+Потом Дмитро звонит ещё бабушке и дедушке. Бабушка и дедушка живут в селе под Киевом. Бабушка спрашивает: «Ты достаточно ешь?» Дедушка смеётся: «Учи немецкий старательно!»`,
+      gloss: { wien: "Вена", lena: "Лена (имя)", dmytro: 'Дмитро (имя)', sonntag: 'воскресенье', ruft: '(ruft an) звонит', an: 'у, на; (anrufen) звонить', olha: 'Ольга (имя)', ihrem: 'её', graz: 'Грац (город в Австрии)', markus: 'Маркус (имя)', österreicher: 'австриец', kleine: 'маленькая', sofia: 'София (имя)', komm: 'приезжай, приходи', doch: '(усиление) же, всё-таки', bald: 'скоро', vermisst: 'скучает (по)', dich: 'тебя', gern: 'охотно', vielleicht: 'может быть', mai: 'май', dorf: 'деревня, село', bei: 'возле, под', kiew: 'Киев', isst: 'ешь, ест', genug: 'достаточно', lacht: 'смеётся', lern: 'учи', fleißig: 'старательно', deutsch: 'немецкий', dann: 'потом', auch: 'также, ещё' },
       questions: [
-        { q: 'Wo wohnt der Sohn von Frau Schulz?', ru: 'Где живёт сын госпожи Шульц?', options: ['In Berlin', 'In Leipzig', 'In Syrien'], answer: 'In Berlin' },
-        { q: 'Wer hat ein Baby?', ru: 'У кого малыш?', options: ['Die Tochter von Frau Schulz', 'Leyla', 'Der Bruder'], answer: 'Die Tochter von Frau Schulz' },
-        { q: 'Was möchte Frau Schulz für Karim und Nour sein?', ru: 'Кем госпожа Шульц хочет быть для Карима и Нур?', options: ['Eine Oma', 'Eine Lehrerin', 'Eine Schwester'], answer: 'Eine Oma' },
+        { q: 'Wo wohnt Olha?', ru: 'Где живёт Ольга?', options: ['In Graz', 'In Kiew', 'In Wien'], answer: 'In Graz' },
+        { q: 'Wie heißt das Baby?', ru: 'Как зовут малышку?', options: ['Sofia', 'Olha', 'Lena'], answer: 'Sofia' },
+        { q: 'Wo wohnen die Großeltern?', ru: 'Где живут бабушка и дедушка?', options: ['In einem Dorf bei Kiew', 'In Graz', 'In Wien'], answer: 'In einem Dorf bei Kiew' },
       ],
       translate: [
-        { de: 'Hast du Geschwister?', ru: 'У тебя есть братья или сёстры?', wrongRu: ['У тебя есть дети?', 'У тебя есть родители?'] },
-        { de: 'Jetzt bin ich Oma.', ru: 'Теперь я бабушка.', wrongRu: ['Теперь я мама.', 'Теперь он дедушка.'] },
-        { de: 'Mein Bruder wohnt in Berlin.', ru: 'Мой брат живёт в Берлине.', wrongRu: ['Моя сестра живёт в Берлине.', 'Мой брат работает в Берлине.'] },
+        { de: 'Meine Schwester wohnt in Graz.', ru: 'Моя сестра живёт в Граце.', wrongRu: ['Мой брат живёт в Граце.', 'Моя сестра работает в Граце.'] },
+        { de: 'Sie haben ein Baby.', ru: 'У них есть малыш.', wrongRu: ['У неё есть малыш.', 'У них нет детей.'] },
+        { de: 'Oma und Opa wohnen in einem Dorf.', ru: 'Бабушка и дедушка живут в деревне.', wrongRu: ['Бабушка и дедушка живут в городе.', 'Мама и папа живут в деревне.'] },
       ],
     },
   ],

@@ -1,2 +1,2 @@
-import { Hand, MessageCircle, IdCard, Plane, Globe, Home, Languages, MessagesSquare, Heart, User, Cake, Briefcase, BookOpen, GraduationCap, Smile } from 'lucide-react';
-export const icons = { Hand, MessageCircle, IdCard, Plane, Globe, Home, Languages, MessagesSquare, Heart, User, Cake, Briefcase, BookOpen, GraduationCap, Smile };
+import { BookOpen, Briefcase, Cake, Globe, GraduationCap, Hand, Heart, Home, IdCard, Languages, MessageCircle, MessagesSquare, Plane, Smile, User } from 'lucide-react';
+export const icons = { BookOpen, Briefcase, Cake, Globe, GraduationCap, Hand, Heart, Home, IdCard, Languages, MessageCircle, MessagesSquare, Plane, Smile, User };

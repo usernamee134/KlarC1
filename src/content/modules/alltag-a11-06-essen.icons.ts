@@ -1,2 +1,2 @@
-import { Croissant, Coffee, Wheat, Pizza, Beef, Egg, Utensils, UtensilsCrossed, Moon, Apple, Carrot, Fish, Smile } from 'lucide-react';
-export const icons = { Croissant, Coffee, Wheat, Pizza, Beef, Egg, Utensils, UtensilsCrossed, Moon, Apple, Carrot, Fish, Smile };
+import { Apple, Beef, Carrot, Coffee, Croissant, Egg, Fish, Moon, Pizza, Smile, Utensils, UtensilsCrossed, Wheat } from 'lucide-react';
+export const icons = { Apple, Beef, Carrot, Coffee, Croissant, Egg, Fish, Moon, Pizza, Smile, Utensils, UtensilsCrossed, Wheat };

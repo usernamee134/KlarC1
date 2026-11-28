@@ -1,2 +1,2 @@
-import { Building, DoorOpen, CookingPot, Bath, BedDouble, Sofa, Fence, Sun, Maximize2, Minimize2, Euro, Layers, Home, Users, Key, Armchair } from 'lucide-react';
-export const icons = { Building, DoorOpen, CookingPot, Bath, BedDouble, Sofa, Fence, Sun, Maximize2, Minimize2, Euro, Layers, Home, Users, Key, Armchair };
+import { Armchair, Bath, BedDouble, Building, CookingPot, DoorOpen, Euro, Fence, Home, Key, Layers, Maximize2, Minimize2, Sofa, Sun, Users } from 'lucide-react';
+export const icons = { Armchair, Bath, BedDouble, Building, CookingPot, DoorOpen, Euro, Fence, Home, Key, Layers, Maximize2, Minimize2, Sofa, Sun, Users };

@@ -61,7 +61,7 @@ In Riesa laufen sie schnell zum anderen Gleis. Sie erreichen den Zug gerade noch
 В расписании указано: в Ризе нужно пересесть. Пересадка короткая, всего пять минут. Лейла спрашивает мужчину: «Это место ещё свободно?» — «Да, пожалуйста».
 
 В Ризе они быстро бегут на другой путь. Они едва успевают на поезд! «Успели!» — говорит Нур.`,
-      gloss: { laufen: 'бежать, идти пешком', berlin: 'Берлин', leyla: 'Лейла (имя)', nour: 'Нур (имя)', dresden: 'Дрезден', riesa: 'Риза (город)', halle: 'Галле (город)', damit: 'с ним', regionalzügen: 'региональных поездах', knapp: 'впритык, мало (времени)', anderen: 'другой', gerade: '(gerade noch) едва', geschafft: 'успели, справились' },
+      gloss: { fahrkarte: "билет", laufen: 'бежать, идти пешком', berlin: 'Берлин', leyla: 'Лейла (имя)', nour: 'Нур (имя)', dresden: 'Дрезден', riesa: 'Риза (город)', halle: 'Галле (город)', damit: 'с ним', regionalzügen: 'региональных поездах', knapp: 'впритык, мало (времени)', anderen: 'другой', gerade: '(gerade noch) едва', geschafft: 'успели, справились' },
       questions: [
         { q: 'Warum kauft Leyla keine Fahrkarte?', ru: 'Почему Лейла не покупает билет?', options: ['Sie hat ein Deutschlandticket.', 'Nour fährt allein.', 'Der Zug ist kostenlos.'], answer: 'Sie hat ein Deutschlandticket.' },
         { q: 'Wo müssen sie umsteigen?', ru: 'Где им нужно пересесть?', options: ['In Riesa', 'In Halle', 'In Berlin'], answer: 'In Riesa' },

@@ -1,2 +1,2 @@
-import { Hash, Phone, MapPin, Home, Mail, Type, AtSign, Tag, Euro, Coins, Banknote, CircleHelp, TrendingDown, TrendingUp, CreditCard } from 'lucide-react';
-export const icons = { Hash, Phone, MapPin, Home, Mail, Type, AtSign, Tag, Euro, Coins, Banknote, CircleHelp, TrendingDown, TrendingUp, CreditCard };
+import { AtSign, Banknote, CircleHelp, Coins, CreditCard, Euro, Hash, Home, Mail, MapPin, Phone, Tag, TrendingDown, TrendingUp, Type } from 'lucide-react';
+export const icons = { AtSign, Banknote, CircleHelp, Coins, CreditCard, Euro, Hash, Home, Mail, MapPin, Phone, Tag, TrendingDown, TrendingUp, Type };

@@ -1,2 +1,2 @@
-import { CloudSun, Sun, CloudRain, Snowflake, ThermometerSnowflake, ThermometerSun, Thermometer, Shirt, HardHat, Footprints, Umbrella } from 'lucide-react';
-export const icons = { CloudSun, Sun, CloudRain, Snowflake, ThermometerSnowflake, ThermometerSun, Thermometer, Shirt, HardHat, Footprints, Umbrella };
+import { CloudRain, CloudSun, Footprints, HardHat, Shirt, Snowflake, Sun, Thermometer, ThermometerSnowflake, ThermometerSun, Umbrella } from 'lucide-react';
+export const icons = { CloudRain, CloudSun, Footprints, HardHat, Shirt, Snowflake, Sun, Thermometer, ThermometerSnowflake, ThermometerSun, Umbrella };

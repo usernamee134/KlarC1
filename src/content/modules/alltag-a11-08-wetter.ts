@@ -18,59 +18,59 @@ export const module: Module = {
     { id: 'all-a11-08-jacke', icon: 'Shirt', imageQuery: 'winter jacket', de: 'Jacke', pos: 'noun', article: 'die', plural: 'Jacken', ru: 'куртка', example: { de: 'Zieh deine Jacke an!', ru: 'Надень куртку!', cloze: 'Jacke' } },
     { id: 'all-a11-08-mantel', icon: 'Shirt', imageQuery: 'winter coat', de: 'Mantel', pos: 'noun', article: 'der', plural: 'Mäntel', ru: 'пальто', example: { de: 'Der Mantel ist sehr warm.', ru: 'Пальто очень тёплое.', cloze: 'Mantel' } },
     { id: 'all-a11-08-pullover', icon: 'Shirt', imageQuery: 'knit sweater', de: 'Pullover', pos: 'noun', article: 'der', plural: 'Pullover', ru: 'свитер', note: 'Разговорно: der Pulli.', example: { de: 'Ich trage einen dicken Pullover.', ru: 'Я ношу толстый свитер.', cloze: 'Pullover' } },
-    { id: 'all-a11-08-muetze', icon: 'HardHat', imageQuery: 'winter hat', de: 'Mütze', pos: 'noun', article: 'die', plural: 'Mützen', ru: 'шапка', example: { de: 'Ohne Mütze ist es zu kalt.', ru: 'Без шапки слишком холодно.', cloze: 'Mütze' } },
-    { id: 'all-a11-08-schuh', icon: 'Footprints', imageQuery: 'winter boots', de: 'Schuh', pos: 'noun', article: 'der', plural: 'Schuhe', ru: 'ботинок, туфля', example: { de: 'Die Kinder brauchen Winterschuhe.', ru: 'Детям нужна зимняя обувь.', cloze: 'schuhe' } },
+    { id: 'all-a11-08-haube', icon: 'HardHat', imageQuery: 'winter hat', de: 'Haube', pos: 'noun', article: 'die', plural: 'Hauben', ru: 'шапка (австр.)', note: 'В Германии — die Mütze.', example: { de: 'Ohne Haube ist es zu kalt.', ru: 'Без шапки слишком холодно.', cloze: 'Haube' } },
+    { id: 'all-a11-08-schuh', icon: 'Footprints', imageQuery: 'winter boots', de: 'Schuh', pos: 'noun', article: 'der', plural: 'Schuhe', ru: 'ботинок, туфля', example: { de: 'Ich brauche neue Schuhe für den Winter.', ru: 'Мне нужна новая обувь на зиму.', cloze: 'Schuhe' } },
     { id: 'all-a11-08-hose', icon: 'Shirt', de: 'Hose', pos: 'noun', article: 'die', plural: 'Hosen', ru: 'брюки, штаны', example: { de: 'Die Hose ist zu kurz.', ru: 'Брюки слишком короткие.', cloze: 'Hose' } },
     { id: 'all-a11-08-regenschirm', icon: 'Umbrella', imageQuery: 'umbrella rain', de: 'Regenschirm', pos: 'noun', article: 'der', plural: 'Regenschirme', ru: 'зонт', parts: ['Regen', 'schirm'], example: { de: 'Nimm einen Regenschirm mit!', ru: 'Возьми с собой зонт!', cloze: 'Regenschirm' } },
-    { id: 'all-a11-08-tragen', icon: 'Shirt', de: 'tragen', pos: 'verb', ru: 'носить (одежду); нести', forms: 'er trägt · hat getragen', example: { de: 'Im Winter trage ich eine Mütze.', ru: 'Зимой я ношу шапку.', cloze: 'trage' } },
+    { id: 'all-a11-08-tragen', icon: 'Shirt', de: 'tragen', pos: 'verb', ru: 'носить (одежду); нести', forms: 'er trägt · hat getragen', example: { de: 'Im Winter trage ich eine Haube.', ru: 'Зимой я ношу шапку.', cloze: 'trage' } },
   ],
   readings: [
     {
-      lesson: 0, title: 'Der erste Winter',
-      de: `Es ist November in Leipzig. Das Wetter ist schlecht. Es regnet fast jeden Tag, und es ist kalt. Die Sonne sieht man selten.
+      lesson: 0, title: 'Winter in Wien',
+      de: `Im Herbst war das Wetter in Wien schön. Die Sonne hat oft geschienen, und es war warm. Nur im November gab es viel Regen. Aber jetzt ist Jänner.
 
-In Syrien ist es im November noch warm, über zwanzig Grad. Hier sind es nur fünf Grad.
+Heute ist es kalt, es sind minus fünf Grad. Gestern hat es geregnet, und heute liegt Schnee. Der Wind ist sehr stark.
 
-Im Dezember kommt der erste Schnee. Karim und Nour sind sehr froh. Sie spielen im Schnee. Amir sagt: „Brr, minus drei Grad!“`,
-      ru: `Ноябрь в Лейпциге. Погода плохая. Почти каждый день идёт дождь, и холодно. Солнце видно редко.
+„In Kiew ist es noch kälter“, sagt Dmytro zu Lena. „Minus fünfzehn Grad und viel Schnee!“ – „Dann ist das hier für dich ja Frühling“, lacht Lena.`,
+      ru: `Осенью погода в Вене была хорошая. Часто светило солнце, и было тепло. Только в ноябре было много дождей. Но теперь январь.
 
-В Сирии в ноябре ещё тепло, больше двадцати градусов. А здесь всего пять градусов.
+Сегодня холодно, минус пять градусов. Вчера шёл дождь, а сегодня лежит снег. Ветер очень сильный.
 
-В декабре выпадает первый снег. Карим и Нур очень рады. Они играют в снегу. Амир говорит: «Брр, минус три!»`,
-      gloss: { regnerisch: 'дождливый', sonnig: 'солнечный', schneit: 'идёт снег', mai: 'май', winter: 'зима', leipzig: 'Лейпциг', syrien: 'Сирия', karim: 'Карим (имя)', nour: 'Нур (имя)', amir: 'Амир (имя)', november: 'ноябрь', dezember: 'декабрь', fast: 'почти', selten: 'редко', über: 'больше, свыше', zwanzig: 'двадцать', minus: 'минус', brr: 'брр', spielen: 'играют', froh: 'рады', erste: 'первый', man: '(sieht man) видно' },
+«В Киеве ещё холоднее, — говорит Дмитро Лене. — Минус пятнадцать градусов и много снега!» — «Тогда здесь для тебя прямо весна», — смеётся Лена.`,
+      gloss: { nass: "мокрый, сыро", geschneit: "шёл снег", graz: "Грац", nur: 'только', november: 'ноябрь', gab: '(es gab) было', herbst: 'осень', war: 'было', wien: 'Вена', schön: 'хороший, красивый', oft: 'часто', geschienen: 'светило', aber: 'но', jetzt: 'сейчас', jänner: 'январь (австр.)', heute: 'сегодня', minus: 'минус', fünf: 'пять', gestern: 'вчера', geregnet: 'шёл дождь', liegt: 'лежит', wind: 'ветер', stark: 'сильный', kiew: 'Киев', noch: 'ещё', kälter: 'холоднее', dmytro: 'Дмитро (имя)', lena: 'Лена (имя)', fünfzehn: 'пятнадцать', viel: 'много', dann: 'тогда', dich: 'тебя', ja: '(усиление) же, прямо', frühling: 'весна', lacht: 'смеётся' },
       questions: [
-        { q: 'Wie ist das Wetter im November?', ru: 'Какая погода в ноябре?', options: ['Kalt und regnerisch', 'Warm und sonnig', 'Es schneit.'], answer: 'Kalt und regnerisch' },
-        { q: 'Wie warm ist es im November in Syrien?', ru: 'Насколько тепло в ноябре в Сирии?', options: ['Über zwanzig Grad', 'Fünf Grad', 'Minus drei Grad'], answer: 'Über zwanzig Grad' },
-        { q: 'Wann kommt der erste Schnee?', ru: 'Когда выпадает первый снег?', options: ['Im Dezember', 'Im November', 'Im Mai'], answer: 'Im Dezember' },
+        { q: 'Wie war das Wetter im Herbst?', ru: 'Какая была погода осенью?', options: ['Schön und warm', 'Kalt und nass', 'Es hat geschneit.'], answer: 'Schön und warm' },
+        { q: 'Wie kalt ist es heute in Wien?', ru: 'Насколько холодно сегодня в Вене?', options: ['Minus fünf Grad', 'Minus fünfzehn Grad', 'Plus fünf Grad'], answer: 'Minus fünf Grad' },
+        { q: 'Wo ist es noch kälter?', ru: 'Где ещё холоднее?', options: ['In Kiew', 'In Wien', 'In Graz'], answer: 'In Kiew' },
       ],
       translate: [
-        { de: 'Es regnet fast jeden Tag.', ru: 'Почти каждый день идёт дождь.', wrongRu: ['Почти каждый день идёт снег.', 'Дождь идёт редко.'] },
-        { de: 'Im Winter ist es kalt.', ru: 'Зимой холодно.', wrongRu: ['Летом холодно.', 'Зимой тепло.'] },
-        { de: 'Die Kinder spielen im Schnee.', ru: 'Дети играют в снегу.', wrongRu: ['Дети играют в парке.', 'Дети не любят снег.'] },
+        { de: 'Heute ist es kalt.', ru: 'Сегодня холодно.', wrongRu: ['Сегодня тепло.', 'Вчера было холодно.'] },
+        { de: 'Gestern hat es geregnet.', ru: 'Вчера шёл дождь.', wrongRu: ['Вчера шёл снег.', 'Сегодня идёт дождь.'] },
+        { de: 'Heute liegt Schnee.', ru: 'Сегодня лежит снег.', wrongRu: ['Сегодня нет снега.', 'Вчера лежал снег.'] },
       ],
     },
     {
-      lesson: 1, title: 'Warme Kleidung',
-      de: `Die Kinder brauchen warme Kleidung. Leyla und Frau Schulz gehen zusammen einkaufen. Karim braucht eine Jacke, eine Mütze und Winterschuhe. Nour braucht einen Pullover und eine warme Hose.
+      lesson: 1, title: 'Was ziehe ich an?',
+      de: `Dmytro hat keine warme Kleidung. Er trägt nur eine dünne Jacke, eine Hose und alte Schuhe. Er friert.
 
-Amir hat keinen Mantel. „Ich trage meine Jacke“, sagt er. Frau Schulz lacht: „Im Januar sind es minus zehn Grad. Da brauchen Sie einen Mantel!“
+Am Samstag geht er mit Lena einkaufen. Er kauft einen warmen Pullover, einen langen Mantel und eine Haube. „In Wien sagt man Haube, nicht Mütze“, erklärt Lena.
 
-Am Ende kaufen sie auch einen Regenschirm. In Leipzig braucht man immer einen.`,
-      ru: `Детям нужна тёплая одежда. Лейла и госпожа Шульц вместе идут за покупками. Кариму нужны куртка, шапка и зимние ботинки. Нур нужны свитер и тёплые брюки.
+„Und einen Regenschirm brauchst du auch“, sagt sie. „Im Frühling regnet es in Wien oft.“`,
+      ru: `У Дмитро нет тёплой одежды. На нём только тонкая куртка, брюки и старые ботинки. Он мёрзнет.
 
-У Амира нет пальто. «Я ношу свою куртку», — говорит он. Госпожа Шульц смеётся: «В январе будет минус десять. Тогда вам понадобится пальто!»
+В субботу он идёт с Леной за покупками. Он покупает тёплый свитер, длинное пальто и шапку. «В Вене говорят Haube, а не Mütze», — объясняет Лена.
 
-В конце они покупают ещё и зонт. В Лейпциге он нужен всегда.`,
-      gloss: { lacht: 'смеётся', nimm: 'возьми!', leyla: 'Лейла (имя)', schulz: 'Шульц (фамилия)', karim: 'Карим (имя)', nour: 'Нур (имя)', amir: 'Амир (имя)', leipzig: 'Лейпциг', kinder: 'дети', warme: 'тёплая', kleidung: 'одежда', einkaufen: 'за покупками', winterschuhe: 'зимняя обувь', januar: 'январь', minus: 'минус', zehn: 'десять', da: 'тогда', kaufen: 'покупают', immer: 'всегда', man: '(braucht man) нужно', einen: 'один' },
+«И зонт тебе тоже нужен, — говорит она. — Весной в Вене часто идут дожди».`,
+      gloss: { offen: "открыто", winter: "зима", ziehe: '(ziehe an) надеваю', an: 'на; (anziehen) надевать', dmytro: 'Дмитро (имя)', keine: 'никакой, нет', warme: 'тёплую', kleidung: 'одежда', trägt: 'носит, на нём', nur: 'только', dünne: 'тонкую', alte: 'старые', friert: 'мёрзнет', samstag: 'суббота', geht: 'идёт', lena: 'Лена (имя)', einkaufen: '(einkaufen gehen) идти за покупками', kauft: 'покупает', warmen: 'тёплый', langen: 'длинный', wien: 'Вена', sagt: 'говорит', man: '(безличное) говорят', mütze: 'шапка (в Германии)', erklärt: 'объясняет', brauchst: 'нужен (тебе)', frühling: 'весна', regnet: 'идёт дождь', oft: 'часто' },
       questions: [
-        { q: 'Was braucht Karim?', ru: 'Что нужно Кариму?', options: ['Eine Jacke, eine Mütze und Winterschuhe', 'Einen Mantel', 'Einen Regenschirm'], answer: 'Eine Jacke, eine Mütze und Winterschuhe' },
-        { q: 'Was hat Amir nicht?', ru: 'Чего нет у Амира?', options: ['Einen Mantel', 'Eine Jacke', 'Schuhe'], answer: 'Einen Mantel' },
-        { q: 'Was kaufen sie am Ende?', ru: 'Что они покупают в конце?', options: ['Einen Regenschirm', 'Eine Mütze', 'Eine Hose'], answer: 'Einen Regenschirm' },
+        { q: 'Warum friert Dmytro?', ru: 'Почему Дмитро мёрзнет?', options: ['Er hat keine warme Kleidung.', 'Er ist krank.', 'Das Fenster ist offen.'], answer: 'Er hat keine warme Kleidung.' },
+        { q: 'Was kauft Dmytro nicht?', ru: 'Чего Дмитро не покупает?', options: ['Schuhe', 'Einen Pullover', 'Eine Haube'], answer: 'Schuhe' },
+        { q: 'Wann regnet es in Wien oft?', ru: 'Когда в Вене часто идёт дождь?', options: ['Im Frühling', 'Im Winter', 'Nie'], answer: 'Im Frühling' },
       ],
       translate: [
-        { de: 'Die Kinder brauchen warme Kleidung.', ru: 'Детям нужна тёплая одежда.', wrongRu: ['Детям нужна летняя одежда.', 'Детям не нужна одежда.'] },
-        { de: 'Ich trage meine Jacke.', ru: 'Я ношу свою куртку.', wrongRu: ['Я покупаю куртку.', 'Я ношу пальто.'] },
-        { de: 'Nimm einen Regenschirm mit!', ru: 'Возьми с собой зонт!', wrongRu: ['Купи зонт!', 'Возьми с собой шапку!'] },
+        { de: 'Er trägt eine dünne Jacke.', ru: 'На нём тонкая куртка.', wrongRu: ['На нём тёплая куртка.', 'Он покупает тонкую куртку.'] },
+        { de: 'Er kauft einen warmen Pullover.', ru: 'Он покупает тёплый свитер.', wrongRu: ['Он покупает тонкий свитер.', 'Он носит тёплый свитер.'] },
+        { de: 'Du brauchst einen Regenschirm.', ru: 'Тебе нужен зонт.', wrongRu: ['Тебе не нужен зонт.', 'У тебя есть зонт.'] },
       ],
     },
   ],

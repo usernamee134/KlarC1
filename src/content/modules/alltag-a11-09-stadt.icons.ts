@@ -1,2 +1,2 @@
-import { Route, TrainFront, Signpost, ArrowLeft, ArrowRight, ArrowUp, TrafficCone, CornerDownRight, Bus, TramFront, Ticket, Car, LogIn, LogOut, MoveHorizontal } from 'lucide-react';
-export const icons = { Route, TrainFront, Signpost, ArrowLeft, ArrowRight, ArrowUp, TrafficCone, CornerDownRight, Bus, TramFront, Ticket, Car, LogIn, LogOut, MoveHorizontal };
+import { ArrowLeft, ArrowRight, ArrowUp, Bus, Car, CornerDownRight, LogIn, LogOut, MoveHorizontal, Route, Signpost, Ticket, TrafficCone, TrainFront, TramFront } from 'lucide-react';
+export const icons = { ArrowLeft, ArrowRight, ArrowUp, Bus, Car, CornerDownRight, LogIn, LogOut, MoveHorizontal, Route, Signpost, Ticket, TrafficCone, TrainFront, TramFront };
