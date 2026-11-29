@@ -39,7 +39,7 @@ export default function Roadmap({ progress, level, onSphere, onLesson, onTest }:
         })}
       </div>
     </section>)}
-    <p className="notice">{r.ready} {profile && profile.level !== 'A1' && profile.level !== 'A2' ? r.later : r.more}</p>
+    <p className="notice">{r.ready} {r.more}</p>
     <details className="home-more"><summary>{ad.summary}</summary>{profile?.studyStage !== 'master' && <><p><a href="https://www.tuwien.at/studium/studienangebot/bachelorstudien/technische-mathematik/technische-mathematik" target="_blank" rel="noreferrer">{ad.mathBachelor}</a>{ad.mathBachelorText}</p><p><a href="https://www.tuwien.at/studium/studienangebot/bachelorstudien/informatik-und-wirtschaftsinformatik/informatik" target="_blank" rel="noreferrer">{ad.infBachelor}</a>{ad.infBachelorText}</p></>}{profile?.studyStage !== 'bachelor' && <><p><a href="https://www.tuwien.at/studium/studienangebot/masterstudien/mathematik-und-geoinformation/technische-mathematik" target="_blank" rel="noreferrer">{ad.mathMaster}</a>{ad.and}<a href="https://informatics.tuwien.ac.at/master/" target="_blank" rel="noreferrer">{ad.infMaster}</a>{ad.masterText}</p></>}<p>{ad.disclaimer}</p></details>
   </>;
 }

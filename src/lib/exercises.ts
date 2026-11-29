@@ -205,8 +205,11 @@ export function makeExercise(word: Word, type: WordExerciseType, pool: Word[], r
 }
 
 /** A random exercise of the tier, avoiding `avoid` types when there is an alternative. */
+/** Exercise types of the tier that fit the word (listening ones only while listening is on). */
+export const typesFor = (word: Word, tier: Tier) => tierTypes[tier].filter(t => available(word, t) && !(listeningOff() && isListening(t)));
+
 export function exerciseForTier(word: Word, tier: Tier, pool: Word[], random: Rng, avoid: ExerciseType[] = []): Exercise {
-  const types = tierTypes[tier].filter(t => available(word, t) && !(listeningOff() && isListening(t)));
+  const types = typesFor(word, tier);
   const fresh = types.filter(t => !avoid.includes(t));
   return makeExercise(word, pick(fresh.length ? fresh : types, random), pool, random);
 }

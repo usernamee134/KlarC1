@@ -1,6 +1,6 @@
 import { isListening, LISTEN_TYPES } from './listening.ts';
 import { BLOCK_SIZE, getWord, lessonWords, modules, readingFor, type Module, type Word } from '../content/index.ts';
-import { exerciseForTier, isWordExercise, readingExercises, rng, shuffle, type ExerciseType, type Step, type Tier } from './exercises.ts';
+import { exerciseForTier, isWordExercise, readingExercises, rng, shuffle, typesFor, type ExerciseType, type Step, type Tier } from './exercises.ts';
 import type { Stage } from './srs.ts';
 import { dict } from '../i18n/runtime.ts';
 
@@ -35,6 +35,9 @@ export const poolFor = (words: Word[]) => {
   const spheres = new Set(words.map(w => modules.find(m => m.words.includes(w))?.sphere));
   return modules.filter(m => spheres.has(m.sphere)).flatMap(m => m.words);
 };
+/** Exercise types the word already had in these rounds. */
+const usedTypes = (rounds: Step[][], wordId: string): ExerciseType[] =>
+  rounds.flat().filter(s => isWordExercise(s) && s.wordId === wordId).map(s => (s as { type: ExerciseType }).type);
 const chunk = <T,>(items: T[], size: number) => Array.from({ length: Math.ceil(items.length / size) }, (_, i) => items.slice(i * size, (i + 1) * size));
 const emptyRun = (mode: RunMode, title: string, seed: number, now: number, rounds: Step[][], extra: Partial<Run> = {}): Run =>
   ({ mode, title, seed, rounds: rounds.filter(r => r.length), round: 0, index: 0, results: {}, requeued: {}, answered: 0, startedAt: now, finished: rounds.every(r => !r.length), ...extra });
@@ -51,9 +54,13 @@ export function buildLessonRun(module: Module, lesson: number, seed = Date.now()
     rounds.push(block.map(w => ({ id: `${w.id}:intro`, kind: 'intro', wordId: w.id })));
     for (const tier of ['recognize', 'recall', 'use'] as Tier[]) rounds.push(shuffle(block, random).map(w => exerciseForTier(w, tier, pool, random)));
   }
-  const used = new Map<string, ExerciseType[]>();
-  for (const step of rounds.flat()) if (isWordExercise(step)) used.set(step.wordId, [...(used.get(step.wordId) || []), step.type]);
-  rounds.push(shuffle(words, random).map(w => exerciseForTier(w, random() < .5 ? 'recall' : 'use', pool, random, used.get(w.id))));
+  // Final round: a task type the word has not had in this lesson yet; a word with none left sits it out (no repeats).
+  rounds.push(shuffle(words, random).flatMap(w => {
+    const done = usedTypes(rounds, w.id);
+    const tiers: Tier[] = random() < .5 ? ['recall', 'use'] : ['use', 'recall'];
+    const tier = tiers.find(t => typesFor(w, t).some(type => !done.includes(type)));
+    return tier ? [exerciseForTier(w, tier, pool, random, done)] : [];
+  }));
   const reading = readingFor(module, lesson);
   if (reading) {
     const exercises = readingExercises(reading, (module.readings || []).filter(r => r !== reading), random, `${module.id}:${lesson}`);
@@ -98,7 +105,8 @@ export function answerStep(run: Run, correct: boolean): Run {
   const key = `${run.round}:${step.wordId}`;
   if ((run.requeued[key] || 0) >= MAX_REQUEUE) return next;
   const word = getWord(step.wordId)!;
-  const retry = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 1), [step.type]);
+  // A new kind of task for the word when the tier has one left; the same kind again only as a last resort.
+  const retry = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 1), usedTypes(run.rounds, word.id));
   const rounds = run.rounds.map((r, i) => i === run.round ? [...r, retry] : r);
   return { ...next, rounds, requeued: { ...run.requeued, [key]: (run.requeued[key] || 0) + 1 } };
 }
@@ -112,7 +120,10 @@ export function skipListening(run: Run): Run {
   if (!step || step.kind === 'intro' || step.kind === 'reading' || !isListening(step.type)) return run;
   if (!isWordExercise(step)) return advance(run);
   const word = getWord(step.wordId)!;
-  const replacement = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 7), [...LISTEN_TYPES] as ExerciseType[]);
+  const listenFree = typesFor(word, step.tier).filter(t => !isListening(t));
+  const done = usedTypes(run.rounds, word.id);
+  const avoid = [...LISTEN_TYPES, ...(listenFree.some(t => !done.includes(t)) ? done : [])] as ExerciseType[];
+  const replacement = exerciseForTier(word, step.tier, poolFor([word]), rng(run.seed + run.answered + 7), avoid);
   if (isListening(replacement.type)) return advance(run);
   const rounds = run.rounds.map((r, i) => i === run.round ? r.map((s, j) => j === run.index ? replacement : s) : r);
   return { ...run, rounds };

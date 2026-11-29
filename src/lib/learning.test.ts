@@ -2,25 +2,28 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { getModule, modules, modulesFor } from '../content/index.ts';
 import { advance, answerStep, buildLessonRun, buildReviewRun, buildTestRun, currentStep, type Run } from './lesson.ts';
-import { applyFlashcards, applyLesson, applyReview, applyTest, contentLevelFor, dueWords, initialProgress, nextStep, placement, placementLevel, restoreProgress, stageCounts, updateProfile, type Profile } from './learning.ts';
+import { applyFlashcards, applyLesson, applyReview, applyTest, contentLevelFor, dueWords, levelReady, levels, initialProgress, nextStep, placement, placementLevel, restoreProgress, stageCounts, updateProfile, type Profile } from './learning.ts';
 
-const profile: Profile = { name: 'Мила', level: 'A2', track: 'Informatik', exam: 'ÖSD C1', date: '2027-09-01', vwuEnrolled: false };
+const profile: Profile = { name: 'Мила', level: 'A2.1', track: 'Informatik', exam: 'ÖSD C1', date: '2027-09-01', vwuEnrolled: false };
 const module = getModule('cyber-a2-angriffe')!;
 const DAY = 86400000;
 const solve = (run: Run, wrong = new Set<string>()) => { while (!run.finished) { const s = currentStep(run)!; if (s.kind !== 'intro' && s.kind !== 'reading') run = answerStep(run, !wrong.has(s.wordId ?? ''));  run = advance(run); } return run; };
 
-test('screening distinguishes a beginner and never certifies C1', () => {
-  assert.equal(placementLevel([]), 'A1');
-  assert.equal(placementLevel(placement.map(q => q.correct)), 'B2');
-  assert.equal(placementLevel(placement.map((q, i) => i < 4 ? q.correct : -1)), 'A2');
+test('screening distinguishes a beginner and never suggests a level without modules', () => {
+  assert.equal(placementLevel([]), 'A1.1');
+  assert.equal(placementLevel(placement.map(q => q.correct)), 'A2.2');
+  assert.equal(placementLevel(placement.map((q, i) => i < 4 ? q.correct : -1)), 'A2.1');
 });
 
-test('A1 learners start with A1.1, A2 with A2.1, B1 and above with A2.2', () => {
-  assert.equal(contentLevelFor('A1'), 'A1.1');
+test('the chosen level is the level shown; levels without modules cannot be chosen', () => {
+  for (const l of ['A1.1', 'A1.2', 'A2.1', 'A2.2'] as const) { assert.equal(contentLevelFor(l), l); assert.ok(levelReady(l)); }
   assert.equal(contentLevelFor(undefined), 'A1.1');
-  assert.equal(contentLevelFor('A2'), 'A2.1');
-  assert.equal(contentLevelFor('B1'), 'A2.2');
-  assert.equal(contentLevelFor('C1'), 'A2.2');
+  assert.deepEqual(levels.filter(l => !levelReady(l)), ['B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1.1', 'C1.2']);
+  // Old saves with A1 … C1 keep working.
+  assert.equal(restoreProgress({ profile: { ...profile, level: 'A2' } }).profile?.level, 'A2.1');
+  assert.equal(restoreProgress({ profile: { ...profile, level: 'B1' } }).profile?.level, 'A2.2');
+  assert.equal(restoreProgress({ profile: { ...profile, level: 'A1.2' } }).profile?.level, 'A1.2');
+  assert.equal(restoreProgress({ profile: { ...profile, level: 'toString' } }).profile, null);
 });
 
 test('next step walks lessons, then the module test, then the next level', () => {
@@ -120,4 +123,26 @@ test('flashcards: self-assessment moves stages by one, never to learned, and sch
   p = applyFlashcards(p, { 'all-a11-01-heissen': true }, 'K', now, now + 2000);
   assert.equal(p.words['all-a11-01-heissen'].stage, 3, 'self-assessment stops below learned');
   assert.equal(applyFlashcards(p, {}, 'K', now, now), p, 'nothing answered → unchanged');
+});
+
+test('a lesson never gives the same word the same kind of task twice', () => {
+  for (const m of modules) for (let lesson = 0; lesson * 8 < m.words.length; lesson++) {
+    const run = buildLessonRun(m, lesson, lesson + 1, 0);
+    const seen = new Set<string>();
+    for (const s of run.rounds.flat()) {
+      if (s.kind === 'intro' || s.kind === 'reading' || !s.wordId) continue;
+      const key = `${s.wordId}:${s.type}`;
+      assert.ok(!seen.has(key), `${m.id} lesson ${lesson}: ${key} twice`); seen.add(key);
+    }
+  }
+});
+
+test('a retry after a mistake is a new kind of task when one is left', () => {
+  let run = buildLessonRun(module, 0, 5, 0);
+  while (currentStep(run)?.kind === 'intro') run = advance(run);
+  const step = currentStep(run)!; assert.ok(step.kind !== 'intro' && step.kind !== 'reading');
+  run = answerStep(run, false);
+  const retry = run.rounds[run.round].at(-1)!;
+  assert.equal(retry.wordId, step.wordId);
+  assert.notEqual((retry as { type: string }).type, (step as { type: string }).type);
 });

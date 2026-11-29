@@ -4,8 +4,10 @@ import { firstTryScore, PASS_SCORE, type Run } from './lesson.ts';
 import { clampStage, lessonGrade, newCard, Rating, rate, readCard, type Stage, type WordProgress } from './srs.ts';
 import { dict } from '../i18n/runtime.ts';
 
-export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
-export const levels: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
+/** Every CEFR sub-level from A1.1 to C1.2; only those with modules (`contentLevels`) can be chosen so far. */
+export type Level = ContentLevel | 'B1.1' | 'B1.2' | 'B2.1' | 'B2.2' | 'C1.1' | 'C1.2';
+export const levels: Level[] = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1.1', 'C1.2'];
+export const levelReady = (level: Level): level is ContentLevel => (contentLevels as string[]).includes(level);
 export type Profile = { name: string; level: Level; track: string; exam: string; date: string; vwuEnrolled?: boolean; studyStage?: StudyStage };
 export type ModuleProgress = { lessons: number[]; test?: { best: number; passed: boolean; date: string } };
 export type SessionResult = { date: string; minutes: number; title: string; kind: 'lesson' | 'review' | 'test'; score?: number };
@@ -22,8 +24,11 @@ export type { WordProgress };
 export const initialProgress: Progress = { profile: null, sphere: 'cyber', words: {}, modules: {}, sessions: [], skills: [0, 0, 0, 0, 0, 0] };
 export const skillNames = ['Lesen', 'Hören', 'Schreiben', 'Sprechen', 'Grammatik', 'Wortschatz'];
 
-/** Content exists up to A2.2 so far: A1 → A1.1, A2 → A2.1, B1 and above start with A2.2 until new modules arrive. */
-export const contentLevelFor = (level: Level | undefined): ContentLevel => !level || level === 'A1' ? 'A1.1' : level === 'A2' ? 'A2.1' : 'A2.2';
+/** Saves before sub-levels stored A1 … C1. */
+const legacyLevels: Record<string, ContentLevel> = { A1: 'A1.1', A2: 'A2.1', B1: 'A2.2', B2: 'A2.2', C1: 'A2.2' };
+/** The chosen level as it is; a level without modules yet (never selectable) falls back to the highest ready one. */
+export const contentLevelFor = (level: string | undefined): ContentLevel =>
+  !level ? 'A1.1' : levelReady(level as Level) ? level as ContentLevel : legacyLevels[level] ?? (levels.includes(level as Level) ? contentLevels[contentLevels.length - 1] : 'A1.1');
 
 /** C1 certificates TU Wien accepts for German-taught programmes (check the programme page before applying). */
 export const studyExams = ['ÖSD C1', 'Goethe-Zertifikat C1', 'telc Deutsch C1 Hochschule', 'TestDaF TDN 4', 'DSH-2'];
@@ -41,9 +46,10 @@ export const placement = [
   { question: 'Welche Formulierung passt in einen wissenschaftlichen Text?', options: ['Das ist halt so.', 'Die Ergebnisse deuten darauf hin, dass …', 'Ich finde das mega.'], correct: 1 },
   { question: '„Ungeachtet der methodischen Einschränkungen sind die Befunde konsistent.“ bedeutet:', options: ['Die Einschränkungen widerlegen die Befunde.', 'Trotz Einschränkungen stimmen die Ergebnisse überein.', 'Die Methode ist uneingeschränkt gültig.'], correct: 1 },
 ];
-export function placementLevel(answers: number[]): Level {
+/** Suggests one of the levels that have modules: the screening cannot place anyone above the course. */
+export function placementLevel(answers: number[]): ContentLevel {
   const score = placement.reduce((n, q, i) => n + Number(q.correct === answers[i]), 0);
-  return score <= 2 ? 'A1' : score <= 4 ? 'A2' : score <= 6 ? 'B1' : 'B2';
+  return score <= 1 ? 'A1.1' : score <= 2 ? 'A1.2' : score <= 4 ? 'A2.1' : 'A2.2';
 }
 
 export function updateProfile(progress: Progress, profile: Profile): Progress {
@@ -158,8 +164,8 @@ function number(value: unknown, fallback = 0) { return typeof value === 'number'
  */
 export function restoreProgress(value: unknown): Progress {
   const source = record(value); const rawProfile = record(source.profile);
-  const profile: Profile | null = typeof rawProfile.name === 'string' && levels.includes(rawProfile.level as Level) ? {
-    name: rawProfile.name, level: rawProfile.level as Level, track: text(rawProfile.track, defaultStudyTrack), exam: rawProfile.vwuEnrolled === true ? VWU_EXAM : text(rawProfile.exam, defaultStudyExam), date: /^\d{4}-\d{2}-\d{2}$/.test(text(rawProfile.date)) ? text(rawProfile.date) : '', vwuEnrolled: rawProfile.vwuEnrolled === true, studyStage: normalizeStudyStage(rawProfile.studyStage),
+  const profile: Profile | null = typeof rawProfile.name === 'string' && typeof rawProfile.level === 'string' && (levels.includes(rawProfile.level as Level) || Object.hasOwn(legacyLevels, rawProfile.level)) ? {
+    name: rawProfile.name, level: contentLevelFor(rawProfile.level), track: text(rawProfile.track, defaultStudyTrack), exam: rawProfile.vwuEnrolled === true ? VWU_EXAM : text(rawProfile.exam, defaultStudyExam), date: /^\d{4}-\d{2}-\d{2}$/.test(text(rawProfile.date)) ? text(rawProfile.date) : '', vwuEnrolled: rawProfile.vwuEnrolled === true, studyStage: normalizeStudyStage(rawProfile.studyStage),
   } : null;
   const sphere = spheres.some(s => s.id === source.sphere) ? source.sphere as Sphere : initialProgress.sphere;
   const words: Record<string, WordProgress> = {};

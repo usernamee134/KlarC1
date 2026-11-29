@@ -52,6 +52,8 @@ function ExerciseBody({ exercise, onAnswer, onNext, onCantListen }: { exercise: 
   const helped = hintLetters > 0 || peeked;
   const tone = !result ? '' : !result.correct ? 'bad' : result.typo || helped ? 'warn' : 'ok';
   const answer = answerText(exercise);
+  /** Plurals are stored without the article: `Rechner` alone reads like the singular, so the answer is shown as `die Rechner`. */
+  const shownAnswer = exercise.type === 'plural' ? `die ${answer}` : answer;
   const hintShown = answer.split('').map((c, i) => i < hintLetters || c === ' ' ? c : '_').join('');
   const insert = (char: string) => { const el = inputRef.current; if (!el) { setInput(v => v + char); return; } const s = el.selectionStart ?? input.length, e = el.selectionEnd ?? input.length; setInput(input.slice(0, s) + char + input.slice(e)); requestAnimationFrame(() => { el.focus(); el.setSelectionRange(s + 1, s + 1); }); };
   const showAudio = exercise.audio && exercise.type !== 'meaning' && !exercise.listenFirst;
@@ -98,8 +100,8 @@ function ExerciseBody({ exercise, onAnswer, onNext, onCantListen }: { exercise: 
 
     {result && <div className={`exercise-feedback ${tone}`} role="status">
       <strong>{tone === 'ok' ? <><Check size={18} /> Richtig!</> : tone === 'warn' ? <><CircleAlert size={18} /> {result.typo ? e.typoTitle : e.hintTitle}</> : <><X size={18} /> {e.rightAnswer}</>}</strong>
-      {!result.correct && <p lang="de" className="right-answer">{answer}</p>}
-      {result.typo && <p lang="de" className="right-answer typo-diff">{answer.split(/\s+/).map((w, i) => <span key={i}>{i ? ' ' : ''}{result.typoTokens?.includes(i) ? <mark>{w}</mark> : w}</span>)}</p>}
+      {(!result.correct || (exercise.type === 'plural' && !result.typo)) && <p lang="de" className="right-answer">{shownAnswer}</p>}
+      {result.typo && <p lang="de" className="right-answer typo-diff">{exercise.type === 'plural' ? 'die ' : ''}{answer.split(/\s+/).map((w, i) => <span key={i}>{i ? ' ' : ''}{result.typoTokens?.includes(i) ? <mark>{w}</mark> : w}</span>)}</p>}
       {result.correct && !result.typo && helped && <p>{e.hintNote}</p>}
       {result.note && !result.typo && <p>{result.note}</p>}
       {word && <WordCard word={word} compact />}
