@@ -290,3 +290,7 @@ body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(saf
 .hint-letters{font-family:ui-monospace,monospace;letter-spacing:.08em;color:var(--muted)}
 .ai-check{margin-top:14px;display:grid;gap:10px}
 .ai-check pre{white-space:pre-wrap;font:inherit;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px}
+.install-app { margin-bottom: 14px; }
+.install-app .button { width: 100%; gap: 10px; min-height: 42px; font-size: 15px; }
+.install-app p { display: flex; gap: 6px; align-items: flex-start; margin-top: 8px; line-height: 1.5; }
+.install-app p svg { margin-top: 3px; }

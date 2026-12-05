@@ -11,6 +11,7 @@ import { browserPath, viewFromPath, type View } from '@/lib/views';
 import SphereTabs from './screens/sphere-tabs';
 import { LanguageSwitcher, useI18n } from '@/i18n/client';
 import { useCourseTranslations } from '@/i18n/use-course-translations';
+import { InstallApp, useOnline, useServiceWorker } from './pwa';
 
 const Roadmap = dynamic(() => import('./screens/roadmap'));
 const Words = dynamic(() => import('./screens/words'));
@@ -31,6 +32,7 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
   const store = useLocalProgress();
   const { t } = useI18n(); const a = t.app, m = t.modal;
   const courseReady = useCourseTranslations();
+  useServiceWorker(); const online = useOnline();
   const data = store.progress; const loaded = store.ready;
   const setData = store.update;
 
@@ -93,12 +95,13 @@ export default function KlarApp({ initialView = 'home' }: { initialView?: View }
       <a className="brand" href="#" onClick={e => { e.preventDefault(); go('home'); }}><span className="brand-mark"><Leaf size={22} /></span>Klar C1</a>
       <div className="sidebar-caption">{a.caption}</div>
       <nav aria-label={t.common.mainNav}>{nav.map(n => <button key={n.id} onClick={() => go(n.id)} aria-current={view === n.id ? 'page' : undefined} className={`nav-item ${view === n.id ? 'active' : ''}`}><n.icon size={19} />{t.nav[n.id]}{n.id === 'review' && due.length > 0 && <span className="count">{due.length}</span>}{n.id === 'session' && run && !run.finished && <span className="count">•</span>}</button>)}</nav>
-      <div className="sidebar-bottom"><div className="profile"><span className="avatar">{(data.profile?.name || 'K').slice(0, 1).toUpperCase()}</span><span><strong>{data.profile?.name || a.startProfile}</strong><small>{data.profile ? `${data.profile.level} · ${sphereLabel}` : a.setLevelGoal}</small></span><button className="icon-button" aria-label={a.editPlan} onClick={() => setOnboard(true)}><Settings2 size={17} /></button></div><LanguageSwitcher className="sidebar-language" /></div>
+      <div className="sidebar-bottom"><InstallApp /><div className="profile"><span className="avatar">{(data.profile?.name || 'K').slice(0, 1).toUpperCase()}</span><span><strong>{data.profile?.name || a.startProfile}</strong><small>{data.profile ? `${data.profile.level} · ${sphereLabel}` : a.setLevelGoal}</small></span><button className="icon-button" aria-label={a.editPlan} onClick={() => setOnboard(true)}><Settings2 size={17} /></button></div><LanguageSwitcher className="sidebar-language" /></div>
     </aside>
     <div className="workspace">
       <header className="topbar"><div><button className="mobile-menu icon-button" aria-label={a.openMenu} onClick={() => setMobile(!mobile)}>{mobile ? <X /> : <Menu />}</button><span>{a.topbar}</span></div><div className="topbar-right"><span className="top-level">{level}</span></div></header>
       <main>
         {store.error && <div className="notice" role="alert"><p>{a.storageFailed}</p></div>}
+        {!online && <div className="notice" role="status"><p>{t.pwa.offline}</p></div>}
 
         {view === 'home' && <>
           <div className="page-heading"><div><h1>{data.profile ? a.greeting(data.profile.name) : a.homeTitle}</h1><p>{a.homeText}</p></div></div>

@@ -151,6 +151,10 @@ const en: Dict = {
     doneTitle: 'Deck finished', doneText: (k, n) => `Known: ${k} of ${n}. Unknown words come back for review sooner.`,
     again: n => `Unknown ones again (${n})`,
   },
+  pwa: {
+    install: 'Install the app', iosHint: 'In Safari tap “Share” → “Add to Home Screen”.',
+    offline: 'No internet. Everything works and progress is saved on this device. Audio plays only for words you have already listened to.',
+  },
   progress: {
     label: 'YOUR PROGRESS', title: 'How many words are already yours',
     text: 'Word stages come from your answers, not from self-assessment. The skills map is an honest self-assessment.',
